@@ -1,0 +1,227 @@
+{
+    "request": {
+        "name": "Atiq Ahmed",
+        "title": "Politician",
+        "year": 1962,
+        "month": 8,
+        "day": 10,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 25.44478,
+        "longitude": 81.84322,
+        "location": "Prayagraj",
+        "gender": "male",
+        "dod": "15/04/2024",
+        "agyat_rating": "AX",
+        "related": ["gangster", "politician"],
+        "advanced": "encounter, death by shooting, legal issues, detention, convict",
+        "about": "Atiq Ahmed (also spelled as Atique Ahmed; 10 August 1962 – 15 April 2023) was a notorious Indian gangster, criminal and politician. He served as a member of the Indian Parliament and the Uttar Pradesh Legislative Assembly from the Samajwadi Party. Ahmed had more than 160 criminal cases registered against him and contested several elections while being imprisoned. As of March 2023, the Uttar Pradesh Police had seized properties worth 1100 crore belonging to Ahmed and his family. In 2019, he was convicted of kidnapping a witness who had testified against him regarding the 2005 murder of his political rival Raju Pal. Ahmed remained in jail until his assassination by three gunmen on his way to a court-mandated medical checkup on 15 April 2023"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 199.09904879843003,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 317.04441622977885,
+                "cusp_degree": 17.044416229778847,
+                "motion_speed": -0.11062935738990688,
+                "zodiac": 11,
+                "house": 5,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 113.82402542435592,
+                "cusp_degree": 23.824025424355924,
+                "motion_speed": 0.959041233106439,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 222.30298904482032,
+                "cusp_degree": 12.302989044820322,
+                "motion_speed": 12.702596713024677,
+                "zodiac": 8,
+                "house": 2,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 158.3524438063601,
+                "cusp_degree": 8.3524438063601,
+                "motion_speed": 1.0811629500338995,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 58.68244398614928,
+                "cusp_degree": 28.68244398614928,
+                "motion_speed": 0.6631397935983625,
+                "zodiac": 2,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 125.67984748768964,
+                "cusp_degree": 5.679847487689642,
+                "motion_speed": 1.8361924726643797,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 284.03507962276285,
+                "cusp_degree": 14.03507962276285,
+                "motion_speed": -0.07268384785356763,
+                "zodiac": 10,
+                "house": 4,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 105.58373221322901,
+                "cusp_degree": 15.583732213229013,
+                "motion_speed": 0.008980266128151395,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 104.96469819520541,
+                "cusp_degree": 14.964698195205415,
+                "motion_speed": -0.05299200746349388,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 284.9646981952054,
+                "motion_speed": -0.05299200746349388,
+                "cusp_degree": 14.964698195205415,
+                "zodiac": 10,
+                "house": 4,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 285.58373221322904,
+                "motion_speed": 0.008980266128151395,
+                "cusp_degree": 15.583732213229041,
+                "zodiac": 10,
+                "house": 4,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1962-08-10",
+        "latitude": 25.44478,
+        "longitude": 81.84322,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2437886.5,
+        "solar_longitude": 113.56429360654904,
+        "lunar_longitude": 218.87529784394565,
+        "lunar_latitude": 4.856109888163478,
+        "sunrise": [
+            2437886.7341327746,
+            [
+                5,
+                37,
+                9
+            ],
+            [
+                1962,
+                8,
+                10,
+                5.619186591356993
+            ]
+        ],
+        "sunset": [
+            2437887.2767599407,
+            [
+                18,
+                38,
+                32
+            ],
+            [
+                1962,
+                8,
+                10,
+                18.642238575965166
+            ]
+        ],
+        "moonrise": [
+            2437887.0773265446,
+            [
+                13,
+                51,
+                21
+            ],
+            [
+                1962,
+                8,
+                10,
+                13.855837069451809
+            ]
+        ],
+        "moonset": [
+            2437886.5000693905,
+            [
+                0,
+                0,
+                6
+            ],
+            [
+                1962,
+                8,
+                10,
+                0.0016653724014759064
+            ]
+        ],
+        "tithi": [
+            9,
+            [
+                11,
+                8,
+                20
+            ]
+        ],
+        "nakshatra": [
+            "Swati",
+            15,
+            [
+                13,
+                56,
+                50
+            ]
+        ],
+        "yoga": [
+            "Indra",
+            25
+        ],
+        "karana": [
+            18,
+            -0.0482020262323033
+        ],
+        "vaara": "Shukrvara",
+        "lunar_phase": 105.3110042373966,
+        "masa": [
+            "Ashadha",
+            4,
+            false
+        ],
+        "ahargana": 1849421,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 35,
+        "day_duration": [
+            13.023051984608173,
+            [
+                13,
+                1,
+                23
+            ]
+        ]
+    }
+}

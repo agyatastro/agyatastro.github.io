@@ -1,0 +1,227 @@
+{
+    "request": {
+        "name": "Mukhtar Ansari",
+        "title": "Politician",
+        "year": 1963,
+        "month": 6,
+        "day": 30,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 25.58333,
+        "longitude": 83.58526,
+        "location": "Ghazipur",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "dod": "28/03/2024",
+        "related": ["politician", "gangster"],
+        "advanced": "legal issue, convict, detention, death by disease, heart attack",
+        "about": "Mukhtar Ansari (30 June 1963 – 28 March 2024) was an Indian gangster and politician, based in Uttar Pradesh. He was elected as a Member of the Legislative Assembly from the Mau constituency five times, including twice as a Bahujan Samaj Party candidate."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 164.5000548135876,
+            "ascendant": 6
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 353.60134645490706,
+                "cusp_degree": 23.60134645490706,
+                "motion_speed": 0.11984319761178847,
+                "zodiac": 12,
+                "house": 7,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 74.42515068723189,
+                "cusp_degree": 14.425150687231891,
+                "motion_speed": 0.9532860290140559,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 180.07832395099982,
+                "cusp_degree": 0.07832395099981682,
+                "motion_speed": 11.89805730625537,
+                "zodiac": 7,
+                "house": 2,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 57.87366751220455,
+                "cusp_degree": 27.87366751220455,
+                "motion_speed": 1.2188633644185203,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 140.99898923814678,
+                "cusp_degree": 20.998989238146777,
+                "motion_speed": 0.559244487706524,
+                "zodiac": 5,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 59.14885003521554,
+                "cusp_degree": 29.14885003521554,
+                "motion_speed": 1.8658388070334708,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 299.19673254798215,
+                "cusp_degree": 29.19673254798215,
+                "motion_speed": -0.041453182275797355,
+                "zodiac": 10,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 87.18034674434729,
+                "cusp_degree": 27.18034674434729,
+                "motion_speed": -0.01390175592935939,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 87.79527449683549,
+                "cusp_degree": 27.79527449683549,
+                "motion_speed": -0.05299200666713553,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 267.7952744968355,
+                "motion_speed": -0.05299200666713553,
+                "cusp_degree": 27.795274496835475,
+                "zodiac": 9,
+                "house": 4,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 267.1803467443473,
+                "motion_speed": -0.01390175592935939,
+                "cusp_degree": 27.180346744347275,
+                "zodiac": 9,
+                "house": 4,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1963-06-30",
+        "latitude": 25.58333,
+        "longitude": 83.58526,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2438210.5,
+        "solar_longitude": 74.16696471555274,
+        "lunar_longitude": 176.85355601992285,
+        "lunar_latitude": 5.266577832202616,
+        "sunrise": [
+            2438210.716359811,
+            [
+                5,
+                11,
+                33
+            ],
+            [
+                1963,
+                6,
+                30,
+                5.192635461688042
+            ]
+        ],
+        "sunset": [
+            2438211.2822702043,
+            [
+                18,
+                46,
+                28
+            ],
+            [
+                1963,
+                6,
+                30,
+                18.774484902620316
+            ]
+        ],
+        "moonrise": [
+            2438211.0499733724,
+            [
+                13,
+                11,
+                58
+            ],
+            [
+                1963,
+                6,
+                30,
+                13.199360936880112
+            ]
+        ],
+        "moonset": [
+            2438210.513048574,
+            [
+                0,
+                18,
+                47
+            ],
+            [
+                1963,
+                6,
+                30,
+                0.3131657727062702
+            ]
+        ],
+        "tithi": [
+            9,
+            [
+                16,
+                50,
+                26
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Phalguni",
+            12,
+            [
+                18,
+                35,
+                51
+            ]
+        ],
+        "yoga": [
+            "Shiva",
+            19
+        ],
+        "karana": [
+            17,
+            -3.056885023168121
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 102.68659130437011,
+        "masa": [
+            "Jyeshtha",
+            3,
+            false
+        ],
+        "ahargana": 1849745,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 36,
+        "day_duration": [
+            13.581849440932274,
+            [
+                13,
+                34,
+                55
+            ]
+        ]
+    }
+}

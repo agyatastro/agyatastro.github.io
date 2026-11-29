@@ -1,0 +1,227 @@
+{
+    "request": {
+        "name": "Nana Patekar",
+        "title": "Actor",
+        "year": 1951,
+        "month": 1,
+        "day": 1,
+        "hour": 21,
+        "minute": 50,
+        "second": 0,
+        "latitude": 18.32817,
+        "longitude": 72.9621,
+        "location": "Murud",
+        "gender": "male",
+        "agyat_rating": "AA",
+        "advanced": "death by hearth attack, legal",
+        "related": ["actor"],
+        "dod": "08/10/2026",
+        "about": "<p>Vishwanath \"Nana\" Patekar (1 January 1951 – 8 October 2026) was an Indian actor, writer, filmmaker, singer, soldier and shooter who mainly worked in Hindi and Marathi cinema. Widely regarded as one of the greatest and most influential actors in Indian Cinema, Patekar was recipient of the three National Film Awards, four Filmfare Awards, two Maharashtra State Film Awards and two Filmfare Awards Marathi for his acting performances. He was bestowed with the Padma Shri award in 2013 for his contribution to cinema and arts industry.</p><p>After making his acting debut in Bollywood with the 1978 drama Gaman, Patekar acted in a few Marathi films and some Bollywood films. After starring in the Academy Award-nominated Salaam Bombay in 1988, he won the National Film Award for Best Supporting Actor and the Filmfare Award for Best Supporting Actor for his performance in the crime drama Parinda (1989). He then starred in his directorial debut, Prahaar: The Final Attack (1991). Patekar starred in and received critical acclaim for his performance in several commercially successful films of the 1990s, including Raju Ban Gaya Gentleman (1992); Angaar (1992), for which he won the Filmfare Award for Best Villain; Tirangaa (1993) and Krantiveer (1994), for which he won the National Film Award for Best Actor and the Filmfare Award for Best Actor. Further acclaim came his way for Agni Sakshi (1996), for which he won his second National Film Award for Best Supporting Actor; and Khamoshi: The Musical (1996).</p><p>During the early 2000s, he received praise for his performances in Shakti: The Power (2002), Ab Tak Chhappan (2004) and Apaharan (2005); the latter of which earned him his second Filmfare Award for Best Villain, and Taxi No. 9211 (2006). Patekar received widespread praise for playing a good-hearted gangster Uday Shetty in the comedy Welcome (2007) and its sequel Welcome Back (2015), and a politician in the political thriller Raajneeti (2010). In 2016, he starred in the critically and commercially successful Marathi film Natsamrat, in which he portrayed a retired stage actor. He won the Filmfare Award for Best Actor for his performance in the film</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 127.04553497899332,
+            "ascendant": 5
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 311.6454386568196,
+                "cusp_degree": 11.645438656819579,
+                "motion_speed": 0.18725807549744042,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 257.27411979743533,
+                "cusp_degree": 17.274119797435333,
+                "motion_speed": 1.0193048267231983,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 173.1354538143937,
+                "cusp_degree": 23.135453814393713,
+                "motion_speed": 13.717092821861623,
+                "zodiac": 6,
+                "house": 2,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 269.04250365125154,
+                "cusp_degree": 29.042503651251536,
+                "motion_speed": 1.2554837123584135,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 290.3941180873677,
+                "cusp_degree": 20.3941180873677,
+                "motion_speed": 0.7864296085002264,
+                "zodiac": 10,
+                "house": 6,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 257.69241614984173,
+                "cusp_degree": 17.692416149841733,
+                "motion_speed": -1.3581386618945757,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 159.09251690597821,
+                "cusp_degree": 9.092516905978215,
+                "motion_speed": 0.018947154550200327,
+                "zodiac": 6,
+                "house": 2,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 328.715778074242,
+                "cusp_degree": 28.715778074241996,
+                "motion_speed": -0.008837803998914604,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 329.5763038657912,
+                "cusp_degree": 29.576303865791203,
+                "motion_speed": -0.052992018725247114,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 149.5763038657912,
+                "motion_speed": -0.052992018725247114,
+                "cusp_degree": 29.576303865791203,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 148.715778074242,
+                "motion_speed": -0.008837803998914604,
+                "cusp_degree": 28.715778074241996,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1951-01-01",
+        "latitude": 18.32817,
+        "longitude": 72.9621,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2433647.5,
+        "solar_longitude": 256.58045155105657,
+        "lunar_longitude": 163.88764638751948,
+        "lunar_latitude": -1.3258377355583735,
+        "sunrise": [
+            2433647.8012155606,
+            [
+                7,
+                13,
+                45
+            ],
+            [
+                1951,
+                1,
+                1,
+                7.229173455387354
+            ]
+        ],
+        "sunset": [
+            2433648.25631291,
+            [
+                18,
+                9,
+                5
+            ],
+            [
+                1951,
+                1,
+                1,
+                18.1515098400414
+            ]
+        ],
+        "moonrise": [
+            2433647.5118275634,
+            [
+                0,
+                17,
+                2
+            ],
+            [
+                1951,
+                1,
+                1,
+                0.28386152163147926
+            ]
+        ],
+        "moonset": [
+            2433648.0224821023,
+            [
+                12,
+                32,
+                22
+            ],
+            [
+                1951,
+                1,
+                1,
+                12.539570454508066
+            ]
+        ],
+        "tithi": [
+            23,
+            [
+                23,
+                47,
+                22
+            ]
+        ],
+        "nakshatra": [
+            "Purva Phalguni",
+            11,
+            [
+                16,
+                2,
+                49
+            ]
+        ],
+        "yoga": [
+            "Sobhana",
+            4
+        ],
+        "karana": [
+            45,
+            -1.071967009942398
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 267.30719483646294,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1845182,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 24,
+        "day_duration": [
+            10.922336384654045,
+            [
+                10,
+                55,
+                20
+            ]
+        ]
+    }
+}

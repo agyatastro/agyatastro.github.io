@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Jensun Huang",
+        "title": "President and CEO of Nvidia Corporation",
+        "year": 1963,
+        "month": 2,
+        "day": 17,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 25.05306,
+        "longitude": 121.52639,
+        "location": "Taipei",
+        "gender": "male",
+        "agyat_rating": "AA",
+        "related": ["businessperson", "ceo"],
+        "advanced": "career, fame",
+        "about": "</p><p>Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of December 2026, Forbes estimates his net worth at US$154 billion, making him the 8th-wealthiest person in the world.</p><p>Born in Taipei, Huang spent his childhood in Taiwan and Thailand before immigrating to the United States. After earning a master's degree from Stanford University, he launched Nvidia alongside Chris Malachowsky and Curtis Priem from a Denny's restaurant in San Jose, California, in 1993. Huang led the company out of near-bankruptcy during the 1990s and oversaw its expansion from graphics processing unit (GPU) development into high-performance computing and artificial intelligence (AI).</p><p>Under Huang's leadership, Nvidia experienced massive growth during the AI boom, becoming the first company to reach a market capitalization of more than $5 trillion in 2025. He briefly resigned from Nvidia in 2026 after reports of extramarital affairs. U.S. intelligence officials later said that there was no evidence that the affair was directed by the Chinese government.</p><p>In 2021 and 2024, Time magazine included Huang in its list of the most influential people, and later named him as one of the \"Architects of AI\" for its 2025 Person of the Year. He was awarded the Queen Elizabeth Prize for Engineering in 2025 and the IEEE Medal of Honor and the National Medal of Science in 2026 for his contributions to machine learning and computational science.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 47.108661650418895,
+            "ascendant": 2
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 325.6144692326199,
+                "cusp_degree": 25.61446923261991,
+                "motion_speed": 0.23432980045340307,
+                "zodiac": 11,
+                "house": 10,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 304.42792245414614,
+                "cusp_degree": 4.427922454146142,
+                "motion_speed": 1.0094047675209088,
+                "zodiac": 11,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 219.21659595218034,
+                "cusp_degree": 9.216595952180342,
+                "motion_speed": 12.136435605398878,
+                "zodiac": 8,
+                "house": 7,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 259.16838393260565,
+                "cusp_degree": 19.16838393260565,
+                "motion_speed": 1.1240158607641837,
+                "zodiac": 9,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 106.82412935456426,
+                "cusp_degree": 16.824129354564263,
+                "motion_speed": -0.33777013930388344,
+                "zodiac": 4,
+                "house": 3,
+                "motion": "R"
+            },
+            "Mercury": {
+                "degree": 278.6080986936955,
+                "cusp_degree": 8.608098693695524,
+                "motion_speed": 1.1467767168216905,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 292.11960963366437,
+                "cusp_degree": 22.119609633664368,
+                "motion_speed": 0.11805502183810697,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 95.94802226001613,
+                "cusp_degree": 5.948022260016131,
+                "motion_speed": 0.0081698618282092,
+                "zodiac": 4,
+                "house": 3,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 94.84873692239577,
+                "cusp_degree": 4.848736922395773,
+                "motion_speed": -0.05299210640337579,
+                "zodiac": 4,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 274.8487369223958,
+                "motion_speed": -0.05299210640337579,
+                "cusp_degree": 4.848736922395801,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 275.94802226001616,
+                "motion_speed": 0.0081698618282092,
+                "cusp_degree": 5.94802226001616,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1963-02-17",
+        "latitude": 25.05306,
+        "longitude": 121.52639,
+        "time_zone": "Asia/Taipei",
+        "offset": 8,
+        "julday": 2438077.5,
+        "solar_longitude": 304.25968365528945,
+        "lunar_longitude": 217.196687011158,
+        "lunar_latitude": 4.473221615157118,
+        "sunrise": [
+            2438077.7718777223,
+            [
+                6,
+                31,
+                30
+            ],
+            [
+                1963,
+                2,
+                17,
+                6.525065336376429
+            ]
+        ],
+        "sunset": [
+            2438078.23949819,
+            [
+                17,
+                44,
+                53
+            ],
+            [
+                1963,
+                2,
+                17,
+                17.747956562787294
+            ]
+        ],
+        "moonrise": [
+            2438077.5178957577,
+            [
+                0,
+                25,
+                46
+            ],
+            [
+                1963,
+                2,
+                17,
+                0.42949818447232246
+            ]
+        ],
+        "moonset": [
+            2438077.9782033022,
+            [
+                11,
+                28,
+                37
+            ],
+            [
+                1963,
+                2,
+                17,
+                11.476879253983498
+            ]
+        ],
+        "tithi": [
+            23,
+            [
+                13,
+                8,
+                33
+            ]
+        ],
+        "nakshatra": [
+            "Swati",
+            15,
+            [
+                20,
+                8,
+                1
+            ]
+        ],
+        "yoga": [
+            "Vyaghata",
+            12
+        ],
+        "karana": [
+            45,
+            -5.960529913530536
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 272.93700335586857,
+        "masa": [
+            "Magha",
+            11,
+            false
+        ],
+        "ahargana": 1849612,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 36,
+        "day_duration": [
+            11.222891226410866,
+            [
+                11,
+                13,
+                22
+            ]
+        ]
+    }
+}

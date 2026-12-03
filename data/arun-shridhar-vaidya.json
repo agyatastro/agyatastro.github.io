@@ -1,0 +1,227 @@
+{
+    "request": {
+        "name": "Arun Shridhar Vaidya",
+        "title": "Chief of Indian Army, General",
+        "year": 1925,
+        "month": 7,
+        "day": 27,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 18.64813,
+        "longitude": 72.87579,
+        "location": "Alibag",
+        "gender": "male",
+        "dod": "10/08/1986",
+        "agyat_rating": "AX",
+        "advanced": "death by violance, shot dead, army chief, pvsm, avsm, MVC",
+        "related": ["Army"],
+        "about": "<p>General Arunkumar Shridhar Vaidya PVSM, MVC & Bar, AVSM, ADC (27 July 1926 – 10 August 1986) was an Indian Army general. He served as the 12th Chief of the Army Staff from 1983 to 1986. Following his retirement, he was assassinated by Harjinder Singh Jinda and Sukhdev Singh Sukha in August 1986, for his role in Operation Blue Star in 1984.</p><p>As the principal organiser of Operation Blue Star, Vaidya was well aware of being a high-profile target for assassins, but never regretted his role, stating in a 1985 interview-\"I do not see any difference in taking up arms against a foreign enemy or an enemy from within...one who takes up arms against his own brother-citizens, against his own Constitution and legally-constituted government is enemy enough, deserving the most ruthless punishment.\"Following Vaidya's retirement, he took up residence in Pune, India, where he built a three-bedroom bungalow for his retirement. Just six months later, on 10 August 1986, he was shot dead in his car while driving home from the market on Rajendrasinhji Marg, at around 11:45 a.m. According to police, four reportedly clean-shaven men pulled up alongside the car on motorcycles, with the lead assassin firing three shots into Vaidya through the driver's-side window; the first two bullets penetrated his brain and killed him instantly. His car steered towards a cyclist named Digamber Gaikwad, and the cycle was crushed, though the cyclist escaped unharmed, the general's car stopping in front of a compound wall. A third bullet struck Vaidya in the shoulder, with another striking his wife Bhanumati in the neck. His bodyguard, who was also in the car, was wounded by four bullets in his back and thighs. The bleeding general was carried to the Command Hospital in a passing green matador van, and was declared brought dead. The witnesses who deposed in court said that the assailants were clean shaven, but later in turban and beard in court</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 180.6317939585094,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 262.708393047743,
+                "cusp_degree": 22.708393047743016,
+                "motion_speed": -0.11628160569321751,
+                "zodiac": 9,
+                "house": 3,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 100.87920220804376,
+                "cusp_degree": 10.879202208043765,
+                "motion_speed": 0.9557389395140223,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 171.85729180103496,
+                "cusp_degree": 21.85729180103496,
+                "motion_speed": 12.741971159615415,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 126.02657796687323,
+                "cusp_degree": 6.0265779668732335,
+                "motion_speed": 1.2153535532215058,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 116.67482724423962,
+                "cusp_degree": 26.674827244239623,
+                "motion_speed": 0.6318315670550584,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 127.99397296541397,
+                "cusp_degree": 7.993972965413974,
+                "motion_speed": 1.0162201728002658,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 195.00551542900695,
+                "cusp_degree": 15.005515429006948,
+                "motion_speed": 0.0250726278955815,
+                "zodiac": 7,
+                "house": 1,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 101.83692960390991,
+                "cusp_degree": 11.836929603909908,
+                "motion_speed": 0.0011109366982063544,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 101.84136642917908,
+                "cusp_degree": 11.841366429179075,
+                "motion_speed": -0.0529920763795406,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 281.84136642917906,
+                "motion_speed": -0.0529920763795406,
+                "cusp_degree": 11.841366429179061,
+                "zodiac": 10,
+                "house": 4,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 281.8369296039099,
+                "motion_speed": 0.0011109366982063544,
+                "cusp_degree": 11.83692960390988,
+                "zodiac": 10,
+                "house": 4,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1925-07-27",
+        "latitude": 18.64813,
+        "longitude": 72.87579,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2424358.5,
+        "solar_longitude": 100.6203608759333,
+        "lunar_longitude": 168.4176860430165,
+        "lunar_latitude": 4.864210830269789,
+        "sunrise": [
+            2424358.762192744,
+            [
+                6,
+                17,
+                33
+            ],
+            [
+                1925,
+                7,
+                27,
+                6.292625851929188
+            ]
+        ],
+        "sunset": [
+            2424359.299954057,
+            [
+                19,
+                11,
+                56
+            ],
+            [
+                1925,
+                7,
+                27,
+                19.198897372931242
+            ]
+        ],
+        "moonrise": [
+            2424358.973131086,
+            [
+                11,
+                21,
+                19
+            ],
+            [
+                1925,
+                7,
+                27,
+                11.355146069079638
+            ]
+        ],
+        "moonset": [
+            2424359.475430478,
+            [
+                23,
+                24,
+                37
+            ],
+            [
+                1925,
+                7,
+                27,
+                23.410331469029188
+            ]
+        ],
+        "tithi": [
+            6,
+            [
+                14,
+                51,
+                49
+            ]
+        ],
+        "nakshatra": [
+            "Purva Phalguni",
+            11,
+            [
+                7,
+                31,
+                12
+            ]
+        ],
+        "yoga": [
+            "Siddha",
+            20
+        ],
+        "karana": [
+            11,
+            -4.876261447656191
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 67.79732516708319,
+        "masa": [
+            "Ashadha",
+            4,
+            false
+        ],
+        "ahargana": 1835893,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 58,
+        "day_duration": [
+            12.906271521002054,
+            [
+                12,
+                54,
+                23
+            ]
+        ]
+    }
+}

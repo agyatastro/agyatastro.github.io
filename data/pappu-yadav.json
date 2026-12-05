@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Pappu Yadav (aka Rajesh Ranjan)",
+        "title": "Politician",
+        "year": 1967,
+        "month": 12,
+        "day": 24,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 20.18268,
+        "longitude": 85.61629,
+        "location": "Khurda",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "advanced": "convict, criminal, detention",
+        "related": ["politician", "gangster"],
+        "about": "<p>Rajesh Ranjan (born 24 December 1967), popularly known as Pappu Yadav, is an Indian politician from Bihar, and a member of Parliament (MP) representing Purnia constituency in Bihar.</p><p>Emerging from a background linked to crime, Pappu Yadav transitioned into politics in the 1990s. He has been elected to the Lok Sabha in 1991, 1996, 1999, 2004, 2014 and 2024, representing various constituencies in Bihar either independently or under different party banners including the Samajwadi Party, Lok Janshakti Party, and Rashtriya Janata Dal (RJD), but his electoral success has been largely independent of party affiliations.</p><p>In the 2015 Bihar elections he formed his own party, Jan Adhikar Party (Loktantrik) but failed to make any impact and could barely capture any votes. On 20 March 2024, he merged his party with the Indian National Congress (INC).</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 343.3506037113848,
+            "ascendant": 12
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 132.42770949275226,
+                "cusp_degree": 12.427709492752257,
+                "motion_speed": -0.006080043118364822,
+                "zodiac": 5,
+                "house": 6,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 248.34230757319457,
+                "cusp_degree": 8.342307573194574,
+                "motion_speed": 1.0187032268493617,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 156.05427529808264,
+                "cusp_degree": 6.0542752980826435,
+                "motion_speed": 13.80553269679524,
+                "zodiac": 6,
+                "house": 7,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 206.26893218654425,
+                "cusp_degree": 26.268932186544248,
+                "motion_speed": 1.183056648455153,
+                "zodiac": 7,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 294.00112828475164,
+                "cusp_degree": 24.001128284751644,
+                "motion_speed": 0.7793032988179333,
+                "zodiac": 10,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 245.66792941756546,
+                "cusp_degree": 5.66792941756546,
+                "motion_speed": 1.5785864346233933,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 342.4387578847662,
+                "cusp_degree": 12.438757884766176,
+                "motion_speed": 0.026814017755710077,
+                "zodiac": 12,
+                "house": 1,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 2.0117335856792122,
+                "cusp_degree": 2.0117335856792122,
+                "motion_speed": -0.0036768980935558606,
+                "zodiac": 1,
+                "house": 2,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 0.994301863020939,
+                "cusp_degree": 0.994301863020939,
+                "motion_speed": -0.05299196929628721,
+                "zodiac": 1,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 180.99430186302095,
+                "motion_speed": -0.05299196929628721,
+                "cusp_degree": 0.9943018630209508,
+                "zodiac": 7,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 182.01173358567922,
+                "motion_speed": -0.0036768980935558606,
+                "cusp_degree": 2.011733585679224,
+                "zodiac": 7,
+                "house": 8,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1967-12-24",
+        "latitude": 20.18268,
+        "longitude": 85.61629,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2439848.5,
+        "solar_longitude": 248.0664162082806,
+        "lunar_longitude": 152.32406306442593,
+        "lunar_latitude": 2.5195851185905185,
+        "sunrise": [
+            2439848.766192776,
+            [
+                6,
+                23,
+                19
+            ],
+            [
+                1967,
+                12,
+                24,
+                6.388626627624035
+            ]
+        ],
+        "sunset": [
+            2439849.2154157567,
+            [
+                17,
+                10,
+                12
+            ],
+            [
+                1967,
+                12,
+                24,
+                17.16997816041112
+            ]
+        ],
+        "moonrise": [
+            2439849.5031439937,
+            [
+                24,
+                4,
+                32
+            ],
+            [
+                1967,
+                12,
+                25,
+                0.07545584812760353
+            ]
+        ],
+        "moonset": [
+            2439848.983909256,
+            [
+                11,
+                36,
+                50
+            ],
+            [
+                1967,
+                12,
+                24,
+                11.613822139799595
+            ]
+        ],
+        "tithi": [
+            23,
+            [
+                28,
+                20,
+                6
+            ]
+        ],
+        "nakshatra": [
+            "Magha",
+            10,
+            [
+                13,
+                11,
+                49
+            ]
+        ],
+        "yoga": [
+            "Shubhagya",
+            3
+        ],
+        "karana": [
+            44,
+            -3.6526321815423444
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 264.25764685614536,
+        "masa": [
+            "Margsheersha",
+            9,
+            false
+        ],
+        "ahargana": 1851383,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 41,
+        "day_duration": [
+            10.781351532787085,
+            [
+                10,
+                46,
+                53
+            ]
+        ]
+    }
+}

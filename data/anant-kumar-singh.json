@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Anant Kumar Singh",
+        "title": "Politician",
+        "year": 1961,
+        "month": 1,
+        "day": 5,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 25.59408,
+        "longitude": 85.13563,
+        "location": "Patna",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["politician"],
+        "advanced": "gangster, convict, detention, legal-issues",
+        "about": "Anant Kumar Singh (born 5 January 1961), also known as Chhote Sarkar, is an Indian politician who has served, and is currently serving, as MLA from Mokama Assembly Constituency in the Bihar Legislative Assembly. In 2020, he left the Janata Dal (United) party after nearly 15 years to join the Rashtriya Janata Dal, but later rejoined the Janata Dal (United) in 2025 to contest Mokama in the most recent state election. He is facing 38 criminal charges including 7 murders, 11 attempt-to-murder, 4 cases of kidnapping and a rape case."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 0.0782309006814188,
+            "ascendant": 1
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 261.7735088416895,
+                "cusp_degree": 21.773508841689477,
+                "motion_speed": 0.23323483248158383,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 261.3832366297433,
+                "cusp_degree": 21.383236629743294,
+                "motion_speed": 1.0190390821506576,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 117.16776762827251,
+                "cusp_degree": 27.167767628272514,
+                "motion_speed": 11.822649007152604,
+                "zodiac": 4,
+                "house": 4,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 306.83013486195335,
+                "cusp_degree": 6.830134861953354,
+                "motion_speed": 1.130525153369096,
+                "zodiac": 11,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 73.16781543106747,
+                "cusp_degree": 13.167815431067467,
+                "motion_speed": -0.37468719160510866,
+                "zodiac": 3,
+                "house": 3,
+                "motion": "R"
+            },
+            "Mercury": {
+                "degree": 260.9672640724083,
+                "cusp_degree": 20.967264072408284,
+                "motion_speed": 1.6185508024030872,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 266.77477500445684,
+                "cusp_degree": 26.774775004456842,
+                "motion_speed": 0.11805587899191032,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 134.00422958400114,
+                "cusp_degree": 14.004229584001138,
+                "motion_speed": -0.048226272430227105,
+                "zodiac": 5,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 135.80607092050786,
+                "cusp_degree": 15.806070920507864,
+                "motion_speed": -0.052992075268591406,
+                "zodiac": 5,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 315.80607092050786,
+                "motion_speed": -0.052992075268591406,
+                "cusp_degree": 15.806070920507864,
+                "zodiac": 11,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 314.0042295840011,
+                "motion_speed": -0.048226272430227105,
+                "cusp_degree": 14.00422958400111,
+                "zodiac": 11,
+                "house": 11,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1961-01-05",
+        "latitude": 25.59408,
+        "longitude": 85.13563,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2437304.5,
+        "solar_longitude": 261.10724758046086,
+        "lunar_longitude": 113.96715564810785,
+        "lunar_latitude": -1.7598799241976584,
+        "sunrise": [
+            2437304.7783581223,
+            [
+                6,
+                40,
+                50
+            ],
+            [
+                1961,
+                1,
+                5,
+                6.680594936013222
+            ]
+        ],
+        "sunset": [
+            2437305.2144971536,
+            [
+                17,
+                8,
+                53
+            ],
+            [
+                1961,
+                1,
+                5,
+                17.147931687533855
+            ]
+        ],
+        "moonrise": [
+            2437305.3408014937,
+            [
+                20,
+                10,
+                45
+            ],
+            [
+                1961,
+                1,
+                5,
+                20.179235849529505
+            ]
+        ],
+        "moonset": [
+            2437304.8657101174,
+            [
+                8,
+                46,
+                37
+            ],
+            [
+                1961,
+                1,
+                5,
+                8.7770428173244
+            ]
+        ],
+        "tithi": [
+            18,
+            [
+                13,
+                39,
+                29
+            ]
+        ],
+        "nakshatra": [
+            "Punarvasu",
+            7,
+            [
+                10,
+                56,
+                26
+            ]
+        ],
+        "yoga": [
+            "Priti",
+            1
+        ],
+        "karana": [
+            35,
+            -5.865827186884246
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 212.85990806764698,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1848839,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 34,
+        "day_duration": [
+            10.467336751520634,
+            [
+                10,
+                28,
+                2
+            ]
+        ]
+    }
+}

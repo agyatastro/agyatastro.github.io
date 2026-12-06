@@ -1,0 +1,225 @@
+{
+    "request": {
+        "name": "Rinku Singh",
+        "title": "Sportsperson (Cricket)",
+        "year": 1996,
+        "month": 10,
+        "day": 12,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 27.88145,
+        "longitude": 78.07464,
+        "location": "Aligarh",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["cricketer", "sportsperson"],
+        "about": "Rinku Khanchand Singh (born 12 October 1997) is an Indian cricketer who plays for the Indian national team. He is a left-handed middle order batter and an occasional right-arm off break bowler. He represents Uttar Pradesh in domestic cricket and Kolkata Knight Riders in the Indian Premier League. Singh was a member of the Indian team that won the 2026 T20 World Cup, 2025 Asia Cup, and the gold medal at the 2022 Asian Games."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 249.35714650150354,
+            "ascendant": 9
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 256.29179765811034,
+                "cusp_degree": 16.29179765811034,
+                "motion_speed": 0.11374821456010789,
+                "zodiac": 9,
+                "house": 1,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 175.3983956834933,
+                "cusp_degree": 25.398395683493305,
+                "motion_speed": 0.9900464839173414,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 171.61894472812864,
+                "cusp_degree": 21.61894472812864,
+                "motion_speed": 12.695335470630578,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 135.66597713266913,
+                "cusp_degree": 15.665977132669127,
+                "motion_speed": 1.1748433795186428,
+                "zodiac": 5,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 115.89205772539721,
+                "cusp_degree": 25.89205772539721,
+                "motion_speed": 0.5858083872175224,
+                "zodiac": 4,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 161.13580245477266,
+                "cusp_degree": 11.135802454772659,
+                "motion_speed": 1.6343506003714225,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 338.97171673861016,
+                "cusp_degree": 8.971716738610155,
+                "motion_speed": -0.07310991112485714,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 164.2372084826621,
+                "cusp_degree": 14.237208482662112,
+                "motion_speed": -0.005763872098045516,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 163.51813730037216,
+                "cusp_degree": 13.51813730037216,
+                "motion_speed": -0.05299202211023231,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 343.51813730037213,
+                "motion_speed": -0.05299202211023231,
+                "cusp_degree": 13.518137300372132,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 344.23720848266214,
+                "motion_speed": -0.005763872098045516,
+                "cusp_degree": 14.23720848266214,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1996-10-12",
+        "latitude": 27.88145,
+        "longitude": 78.07464,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2450368.5,
+        "solar_longitude": 175.13027917956515,
+        "lunar_longitude": 168.18957303067967,
+        "lunar_latitude": 0.3638743167131729,
+        "sunrise": [
+            2450368.76392101,
+            [
+                6,
+                20,
+                3
+            ],
+            [
+                1996,
+                10,
+                12,
+                6.334104236215353
+            ]
+        ],
+        "sunset": [
+            2450369.2415878954,
+            [
+                17,
+                47,
+                53
+            ],
+            [
+                1996,
+                10,
+                12,
+                17.798109490424395
+            ]
+        ],
+        "moonrise": [
+            2450368.742498566,
+            [
+                5,
+                49,
+                12
+            ],
+            [
+                1996,
+                10,
+                12,
+                5.819965582340956
+            ]
+        ],
+        "moonset": [
+            2450369.2396139973,
+            [
+                17,
+                45,
+                3
+            ],
+            [
+                1996,
+                10,
+                12,
+                17.75073593482375
+            ]
+        ],
+        "tithi": [
+            30,
+            [
+                20,
+                32,
+                50
+            ]
+        ],
+        "nakshatra": [
+            "Purva Phalguni",
+            11,
+            [
+                9,
+                50,
+                34
+            ]
+        ],
+        "yoga": [
+            "Vaidhṛta",
+            26
+        ],
+        "karana": [
+            59,
+            -2.1396443978098887
+        ],
+        "vaara": "Shanivara",
+        "lunar_phase": 353.0592938511145,
+        "masa": [
+            "Ashwin",
+            7,
+            false
+        ],
+        "ahargana": 1861903,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 9,
+        "day_duration": [
+            11.464005254209042,
+            [
+                11,
+                27,
+                50
+            ]
+        ]
+    }
+}

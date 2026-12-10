@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Tina Ambani",
+        "title": "Actor, Activist, Philanthropist",
+        "year": 1957,
+        "month": 2,
+        "day": 11,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["ambani-family", "businessperson"],
+        "advanced": "fame, litigation, bankruptcycy, riches-to-rags",
+        "about": "</p><p>Tina Anil Ambani (born Nivruti Nandkumar Munim; 11 February 1957) is an Indian former actress. She is married to Anil Ambani, chairman of Reliance Group.</p><p>Tina Nandkumar Munim was born on 11 February 1957 in Bombay. She graduated from high school in 1975 from the MM Pupils Own School in Khar. The same year, she was crowned Femina Teen Princess India 1975 and represented India at the Miss Teenage Intercontinental contest in Aruba, where she was crowned second runner-up. She subsequently enrolled in Jai Hind College for a degree in arts. Later in the 70s, she joined the Hindi film industry and had a successful career as a leading actress for thirteen years.</p><p>She was in a relationship with her co-star Rajesh Khanna from 1984 to 1987. On 2 February 1991, she married Anil Ambani, the younger son of Indian business tycoon Dhirubhai Ambani who founded Reliance Industries. They have two sons, Jai Anmol (born in December 1991) and Jai Anshul (born in September 1995). The eldest, Jai Anmol, married Khrisha Shah on 20 February 2022. Tina's brother-in-law is Asia's richest man, Mukesh Ambani who is the chairman, managing director, and largest shareholder of Reliance Industries Ltd (RIL).</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 27.00048769643812,
+            "ascendant": 1
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 157.48640545851185,
+                "cusp_degree": 7.486405458511854,
+                "motion_speed": -0.07887742029119718,
+                "zodiac": 6,
+                "house": 6,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 299.0206713060834,
+                "cusp_degree": 29.020671306083386,
+                "motion_speed": 1.0111037947122004,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 70.86258580051503,
+                "cusp_degree": 10.862585800515035,
+                "motion_speed": 14.488483819429609,
+                "zodiac": 3,
+                "house": 3,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 283.52074470494557,
+                "cusp_degree": 13.520744704945571,
+                "motion_speed": 1.2496551964764138,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 15.125129170983008,
+                "cusp_degree": 15.125129170983008,
+                "motion_speed": 0.6178236331751803,
+                "zodiac": 1,
+                "house": 1,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 274.9968541215921,
+                "cusp_degree": 4.996854121592094,
+                "motion_speed": 1.2902855338516117,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 229.68975234927493,
+                "cusp_degree": 19.689752349274926,
+                "motion_speed": 0.06446815868758062,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 211.4311527111125,
+                "cusp_degree": 1.431152711112503,
+                "motion_speed": -0.08829439093276249,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 211.26675322197912,
+                "cusp_degree": 1.2667532219791156,
+                "motion_speed": -0.05299207912153479,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 31.266753221979116,
+                "motion_speed": -0.05299207912153479,
+                "cusp_degree": 1.2667532219791156,
+                "zodiac": 2,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 31.43115271111253,
+                "motion_speed": -0.08829439093276249,
+                "cusp_degree": 1.4311527111125315,
+                "zodiac": 2,
+                "house": 2,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1957-02-11",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2435880.5,
+        "solar_longitude": 298.7468140972541,
+        "lunar_longitude": 66.95594843959584,
+        "lunar_latitude": -2.92130845992687,
+        "sunrise": [
+            2435880.8005645107,
+            [
+                7,
+                12,
+                49
+            ],
+            [
+                1957,
+                2,
+                11,
+                7.213548257946968
+            ]
+        ],
+        "sunset": [
+            2435881.2729385216,
+            [
+                18,
+                33,
+                2
+            ],
+            [
+                1957,
+                2,
+                11,
+                18.55052451789379
+            ]
+        ],
+        "moonrise": [
+            2435881.1288620634,
+            [
+                15,
+                5,
+                34
+            ],
+            [
+                1957,
+                2,
+                11,
+                15.092689521610737
+            ]
+        ],
+        "moonset": [
+            2435880.657297944,
+            [
+                3,
+                46,
+                31
+            ],
+            [
+                1957,
+                2,
+                11,
+                3.7751506604254246
+            ]
+        ],
+        "tithi": [
+            11,
+            [
+                13,
+                58,
+                41
+            ]
+        ],
+        "nakshatra": [
+            "Rohini",
+            4,
+            [
+                21,
+                25,
+                51
+            ]
+        ],
+        "yoga": [
+            "Vishkumbha",
+            0
+        ],
+        "karana": [
+            22,
+            -0.24282165889738394
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 128.2091343423417,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1847415,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 30,
+        "day_duration": [
+            11.336976259946823,
+            [
+                11,
+                20,
+                13
+            ]
+        ]
+    }
+}

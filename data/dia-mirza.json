@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Dia Mirza",
+        "title": "Actor, Producer",
+        "year": 1981,
+        "month": 12,
+        "day": 9,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "location": "Hyderabad",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["cinema-producer", "actor"],
+        "advanced": "troubled career, short career",
+        "about": "</p><p>Dia Mirza Rekhi (born Dia Handrich; 9 December 1981) is an Indian actress who primarily works in Hindi films. She won the title of Miss Asia Pacific International in 2000 after being crowned Femina Miss India Asia Pacific 2000. Mirza made her acting debut with the Hindi film Rehnaa Hai Terre Dil Mein (2001).</p><p>Mirza went onto featured in films including Dus (2005), Lage Raho Munna Bhai (2006), Honeymoon Travels Pvt. Ltd. (2007), Shootout at Lokhandwala (2007), Kurbaan (2009), Sanju (2018) and Thappad (2020), with Sanju being her highest grossing release. She co-owned a production house, Born Free Entertainment, with her ex-husband Sahil Sangha. After their divorce, she launched her own production house, One India Stories, in 2019. She has since starred in the streaming series Kaafir (2019) and IC 814: The Kandahar Hijack (2024).</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 316.24377924324307,
+            "ascendant": 11
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 188.7139440043696,
+                "cusp_degree": 8.713944004369608,
+                "motion_speed": 0.18264403580559901,
+                "zodiac": 7,
+                "house": 9,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 233.501041000741,
+                "cusp_degree": 23.501041000740997,
+                "motion_speed": 1.0156405879742647,
+                "zodiac": 8,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 23.765340024599844,
+                "cusp_degree": 23.765340024599844,
+                "motion_speed": 15.076818253571835,
+                "zodiac": 1,
+                "house": 3,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 276.67456540773384,
+                "cusp_degree": 6.674565407733837,
+                "motion_speed": 0.6799576998597199,
+                "zodiac": 10,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 153.1602045228419,
+                "cusp_degree": 3.1602045228418945,
+                "motion_speed": 0.4905092541321035,
+                "zodiac": 6,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 232.75194539585638,
+                "cusp_degree": 22.75194539585638,
+                "motion_speed": 1.5704645099138974,
+                "zodiac": 8,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 176.28455338902174,
+                "cusp_degree": 26.284553389021738,
+                "motion_speed": 0.08396972737350626,
+                "zodiac": 6,
+                "house": 8,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 89.33972084739206,
+                "cusp_degree": 29.33972084739206,
+                "motion_speed": -0.09327668758703198,
+                "zodiac": 3,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 90.78789722644498,
+                "cusp_degree": 0.7878972264449828,
+                "motion_speed": -0.052992038596626746,
+                "zodiac": 4,
+                "house": 6,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 270.787897226445,
+                "motion_speed": -0.052992038596626746,
+                "cusp_degree": 0.7878972264450113,
+                "zodiac": 10,
+                "house": 12,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 269.3397208473921,
+                "motion_speed": -0.09327668758703198,
+                "cusp_degree": 29.339720847392073,
+                "zodiac": 9,
+                "house": 11,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1981-12-09",
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2444947.5,
+        "solar_longitude": 233.22597909478384,
+        "lunar_longitude": 19.692427707768985,
+        "lunar_latitude": -4.866648204967494,
+        "sunrise": [
+            2444947.776800024,
+            [
+                6,
+                38,
+                36
+            ],
+            [
+                1981,
+                12,
+                9,
+                6.643200572580099
+            ]
+        ],
+        "sunset": [
+            2444948.234896745,
+            [
+                17,
+                38,
+                15
+            ],
+            [
+                1981,
+                12,
+                9,
+                17.637521881610155
+            ]
+        ],
+        "moonrise": [
+            2444948.159907218,
+            [
+                15,
+                50,
+                16
+            ],
+            [
+                1981,
+                12,
+                9,
+                15.837773233652115
+            ]
+        ],
+        "moonset": [
+            2444947.6705994806,
+            [
+                4,
+                5,
+                40
+            ],
+            [
+                1981,
+                12,
+                9,
+                4.094387535005808
+            ]
+        ],
+        "tithi": [
+            13,
+            [
+                22,
+                53,
+                2
+            ]
+        ],
+        "nakshatra": [
+            "Revati",
+            27,
+            [
+                11,
+                44,
+                40
+            ]
+        ],
+        "yoga": [
+            "Shiva",
+            19
+        ],
+        "karana": [
+            25,
+            -0.3482026141255119
+        ],
+        "vaara": "Budhvara",
+        "lunar_phase": 146.46644861298515,
+        "masa": [
+            "Kartika",
+            8,
+            false
+        ],
+        "ahargana": 1856482,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 55,
+        "day_duration": [
+            10.994321309030056,
+            [
+                10,
+                59,
+                40
+            ]
+        ]
+    }
+}

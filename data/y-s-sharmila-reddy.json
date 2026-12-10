@@ -1,0 +1,224 @@
+{
+    "request": {
+        "name": "Y. S. Sharmila Reddy",
+        "title": "Politician",
+        "year": 1980,
+        "month": 12,
+        "day": 17,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "location": "Hyderabad",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "about": "<p>Yeduguri Sandinti Sharmila Reddy (born 17 December 1980), commonly referred to as Y. S. Sharmila, is an Indian politician serving as 24th and current president of the Andhra Pradesh Congress Committee, a unit of Indian National Congress political party. She is the younger sister of Y. S. Jagan Mohan Reddy and the daughter of Y. S. Rajasekhara Reddy and Y. S. Vijayamma.</p><p>Sharmila was born into a Reddy political-business family to Y. S. Rajasekhara Reddy and Vijayamma in Hyderabad. She second married Morusupalli Anil Kumar in 1995. Kumar, born into a Hindu Brahmin family in Telangana, converted to Christianity and now leads Anil World Evangelism. The couple have two children – a son and a daughter and resides in Hyderabad.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 326.3415547367351,
+            "ascendant": 11
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 164.55542795283887,
+                "cusp_degree": 14.555427952838869,
+                "motion_speed": 0.11133263395488317,
+                "zodiac": 6,
+                "house": 8,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 241.8991971304824,
+                "cusp_degree": 1.8991971304824062,
+                "motion_speed": 1.0175631078423537,
+                "zodiac": 9,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 0.9114216615725289,
+                "cusp_degree": 0.9114216615725289,
+                "motion_speed": 14.488972537255577,
+                "zodiac": 1,
+                "house": 3,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 215.17575192882708,
+                "cusp_degree": 5.175751928827083,
+                "motion_speed": 1.2451755532229458,
+                "zodiac": 8,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 265.7479577715545,
+                "cusp_degree": 25.747957771554525,
+                "motion_speed": 0.7764798890529023,
+                "zodiac": 9,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 234.01641538223427,
+                "cusp_degree": 24.01641538223427,
+                "motion_speed": 1.5525170987216637,
+                "zodiac": 8,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 165.26475509249644,
+                "cusp_degree": 15.264755092496443,
+                "motion_speed": 0.05606087453809907,
+                "zodiac": 6,
+                "house": 8,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 108.38836210347995,
+                "cusp_degree": 18.38836210347995,
+                "motion_speed": -0.0707318796317035,
+                "zodiac": 4,
+                "house": 6,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 109.7060525109039,
+                "cusp_degree": 19.706052510903902,
+                "motion_speed": -0.05299202295587854,
+                "zodiac": 4,
+                "house": 6,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 289.7060525109039,
+                "motion_speed": -0.05299202295587854,
+                "cusp_degree": 19.706052510903874,
+                "zodiac": 10,
+                "house": 12,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 288.38836210347995,
+                "motion_speed": -0.0707318796317035,
+                "cusp_degree": 18.38836210347995,
+                "zodiac": 10,
+                "house": 12,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1980-12-17",
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2444590.5,
+        "solar_longitude": 241.62361040251758,
+        "lunar_longitude": 356.9951685275428,
+        "lunar_latitude": -4.785282450702194,
+        "sunrise": [
+            2444590.7800795287,
+            [
+                6,
+                43,
+                19
+            ],
+            [
+                1980,
+                12,
+                17,
+                6.721908688545227
+            ]
+        ],
+        "sunset": [
+            2444591.237054302,
+            [
+                17,
+                41,
+                21
+            ],
+            [
+                1980,
+                12,
+                17,
+                17.689303245395422
+            ]
+        ],
+        "moonrise": [
+            2444591.079325905,
+            [
+                13,
+                54,
+                14
+            ],
+            [
+                1980,
+                12,
+                17,
+                13.903821721673012
+            ]
+        ],
+        "moonset": [
+            2444590.576780552,
+            [
+                1,
+                50,
+                34
+            ],
+            [
+                1980,
+                12,
+                17,
+                1.8427332490682602
+            ]
+        ],
+        "tithi": [
+            10,
+            [
+                14,
+                58,
+                27
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Bhadrapada",
+            26,
+            [
+                27,
+                24,
+                57
+            ]
+        ],
+        "yoga": [
+            "Parigha",
+            18
+        ],
+        "karana": [
+            19,
+            -5.136792792696184
+        ],
+        "vaara": "Budhvara",
+        "lunar_phase": 115.37155812502519,
+        "masa": [
+            "Margsheersha",
+            9,
+            false
+        ],
+        "ahargana": 1856125,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 54,
+        "day_duration": [
+            10.967394556850195,
+            [
+                10,
+                58,
+                3
+            ]
+        ]
+    }
+}

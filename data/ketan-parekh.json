@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Ketan Parekh",
+        "title": "Investor",
+        "year": 1963,
+        "month": 2,
+        "day": 15,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["investor"],
+        "advanced": "litigation, detention, convict",
+        "about": "<p>Ketan Parekh is a former stockbroker from Mumbai, who was convicted in 2008 for involvement in the Indian stock market manipulation scam that occurred from late 1998 to 2001. During this period, Parekh artificially rigged prices of certain chosen securities (informally referred to as K-10 stocks), using large sums of money borrowed from banks including the Madhavpura Mercantile Co-operative Bank, of which he himself was a director.</p><p>After many investigations by the Securities and Exchange Board of India, Parekh and his front entities were found guilty of rigging share prices of ten companies called K-10 and SEBI had banned Parekh and associated firms from trading in the market for 14 years.</p><p>In 2025, Parekh was banned from the market by the SEBI due to his alleged involvement in a front running scam</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 30.721643243094576,
+            "ascendant": 2
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 325.1713464019304,
+                "cusp_degree": 25.171346401930407,
+                "motion_speed": 0.2331271109035418,
+                "zodiac": 11,
+                "house": 10,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 302.5136514638064,
+                "cusp_degree": 2.5136514638064114,
+                "motion_speed": 1.0100440403975948,
+                "zodiac": 11,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 196.49052446849333,
+                "cusp_degree": 16.490524468493334,
+                "motion_speed": 11.886102913551328,
+                "zodiac": 7,
+                "house": 6,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 257.0426002406628,
+                "cusp_degree": 17.042600240662807,
+                "motion_speed": 1.1185072326636816,
+                "zodiac": 9,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 107.47989376860106,
+                "cusp_degree": 17.47989376860106,
+                "motion_speed": -0.353690178221139,
+                "zodiac": 4,
+                "house": 3,
+                "motion": "R"
+            },
+            "Mercury": {
+                "degree": 276.49852293036963,
+                "cusp_degree": 6.4985229303696315,
+                "motion_speed": 1.0771169211238614,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 291.8953643491484,
+                "cusp_degree": 21.895364349148394,
+                "motion_speed": 0.11849998467402664,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 95.96892675093207,
+                "cusp_degree": 5.96892675093207,
+                "motion_speed": -0.03096108927903298,
+                "zodiac": 4,
+                "house": 3,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 94.94920101409339,
+                "cusp_degree": 4.94920101409339,
+                "motion_speed": -0.052992106352486926,
+                "zodiac": 4,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 274.9492010140934,
+                "motion_speed": -0.052992106352486926,
+                "cusp_degree": 4.949201014093376,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 275.96892675093204,
+                "motion_speed": -0.03096108927903298,
+                "cusp_degree": 5.968926750932042,
+                "zodiac": 10,
+                "house": 9,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1963-02-15",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2438075.5,
+        "solar_longitude": 302.2400857707571,
+        "lunar_longitude": 193.27323111140626,
+        "lunar_latitude": 5.185463870855325,
+        "sunrise": [
+            2438075.799296762,
+            [
+                7,
+                10,
+                59
+            ],
+            [
+                1963,
+                2,
+                15,
+                7.183122284710407
+            ]
+        ],
+        "sunset": [
+            2438076.2740674512,
+            [
+                18,
+                34,
+                39
+            ],
+            [
+                1963,
+                2,
+                15,
+                18.577618829905987
+            ]
+        ],
+        "moonrise": [
+            2438076.510895578,
+            [
+                24,
+                15,
+                41
+            ],
+            [
+                1963,
+                2,
+                16,
+                0.26149387657642365
+            ]
+        ],
+        "moonset": [
+            2438075.9636793486,
+            [
+                11,
+                7,
+                42
+            ],
+            [
+                1963,
+                2,
+                15,
+                11.128304366022348
+            ]
+        ],
+        "tithi": [
+            21,
+            [
+                9,
+                19,
+                6
+            ]
+        ],
+        "nakshatra": [
+            "Hasta",
+            13,
+            [
+                12,
+                22,
+                23
+            ]
+        ],
+        "yoga": [
+            "Vriddhi",
+            10
+        ],
+        "karana": [
+            42,
+            -2.2864667748869465
+        ],
+        "vaara": "Shukrvara",
+        "lunar_phase": 251.03314534064916,
+        "masa": [
+            "Magha",
+            11,
+            false
+        ],
+        "ahargana": 1849610,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 36,
+        "day_duration": [
+            11.39449654519558,
+            [
+                11,
+                23,
+                40
+            ]
+        ]
+    }
+}

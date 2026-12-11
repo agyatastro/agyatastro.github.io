@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Gadi Eisenkot",
+        "title": "Prime Minister, Politician, Army Chief",
+        "year": 1960,
+        "month": 5,
+        "day": 19,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 32.79221,
+        "longitude": 35.53124,
+        "location": "Tiberias",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["prime-minister", "army-personnel", "politician"],
+        "advanced": "prolonged career",
+        "about": "<p>Gadi Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks. After resigning, he founded the Yashar party to contest the 2026 Knesset election.</p><p>Eisenkot grew up in Eilat and was drafted into the IDF's Golani Brigade. He served as Prime Minister Ehud Barak's military secretary and rose to become chief of staff. His tenure was marked by a focus on strengthening the ground forces and implementing the \"Gideon\" multiyear plan for force buildup. During his military career, Eisenkot earned a bachelor's degree in history from Tel Aviv University and a post-graduate degree in political science from Haifa University.</p><p>Emerging as the main challenger to incumbent premier Benjamin Netanyahu in the 2026 election, Eisenkot and his allies won 48 seats in the Knesset. He was tasked with forming the thirty-eighth government, and reached a coalition agreement with United Torah Judaism in exchange for preserving military service exemptions for full-time Torah students. His government was approved by the Knesset on 10 December.</p><p>Eisenkot advocates for a state rooted in Jewish national values but with equal rights for all citizens. He opposes a two-state solution with Palestinians, prioritizing retention of the Jordan Valley and settlement blocs, and advocates a long-term ceasefire and demilitarization in the Gaza Strip. Eisenkot has emphasized the need for a robust security policy and internal unity in Israel, viewing domestic polarization as a significant threat. He advocates for reforms to strengthen the separation of powers in the Israeli government.</p><p>Married with five children, Eisenkot resides in Herzliya. One of his sons, Gal, was killed in action during the Gaza war.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 133.44631373789855,
+            "ascendant": 5
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 249.0161960219274,
+                "cusp_degree": 9.016196021927414,
+                "motion_speed": -0.08539397079792872,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 35.11171126950296,
+                "cusp_degree": 5.111711269502962,
+                "motion_speed": 0.9624391845836962,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 324.83259852056057,
+                "cusp_degree": 24.832598520560566,
+                "motion_speed": 13.126367904926667,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 25.841421020107894,
+                "cusp_degree": 25.841421020107894,
+                "motion_speed": 1.227983870116223,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 342.86629738304373,
+                "cusp_degree": 12.86629738304373,
+                "motion_speed": 0.7582313065350479,
+                "zodiac": 12,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 37.29650288008487,
+                "cusp_degree": 7.296502880084873,
+                "motion_speed": 2.1909497202167647,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 264.74751406342335,
+                "cusp_degree": 24.747514063423353,
+                "motion_speed": -0.034051414583271544,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 149.16247787489144,
+                "cusp_degree": 29.162477874891437,
+                "motion_speed": 0.0049755165755375145,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 148.03950656655056,
+                "cusp_degree": 28.039506566550557,
+                "motion_speed": -0.05299207587330335,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 328.0395065665506,
+                "motion_speed": -0.05299207587330335,
+                "cusp_degree": 28.039506566550585,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 329.16247787489147,
+                "motion_speed": 0.0049755165755375145,
+                "cusp_degree": 29.162477874891465,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1960-05-19",
+        "latitude": 32.79221,
+        "longitude": 35.53124,
+        "time_zone": "Asia/Jerusalem",
+        "offset": 2,
+        "julday": 2437073.5,
+        "solar_longitude": 34.710668915524394,
+        "lunar_longitude": 319.33681659890624,
+        "lunar_latitude": 0.8695255732628057,
+        "sunrise": [
+            2437073.6949770614,
+            [
+                4,
+                40,
+                46
+            ],
+            [
+                1960,
+                5,
+                19,
+                4.67944947257638
+            ]
+        ],
+        "sunset": [
+            2437074.2695265897,
+            [
+                18,
+                28,
+                7
+            ],
+            [
+                1960,
+                5,
+                19,
+                18.46863815188408
+            ]
+        ],
+        "moonrise": [
+            2437073.544165964,
+            [
+                1,
+                3,
+                36
+            ],
+            [
+                1960,
+                5,
+                19,
+                1.059983130544424
+            ]
+        ],
+        "moonset": [
+            2437074.0389171112,
+            [
+                12,
+                56,
+                2
+            ],
+            [
+                1960,
+                5,
+                19,
+                12.934010669589043
+            ]
+        ],
+        "tithi": [
+            24,
+            [
+                11,
+                18,
+                31
+            ]
+        ],
+        "nakshatra": [
+            "Dhanishta",
+            23,
+            [
+                21,
+                26,
+                6
+            ]
+        ],
+        "yoga": [
+            "Vaidhṛta",
+            26
+        ],
+        "karana": [
+            47,
+            -5.0168602543391785
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 284.6261476833819,
+        "masa": [
+            "Vaisakha",
+            2,
+            false
+        ],
+        "ahargana": 1848608,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 33,
+        "day_duration": [
+            13.7891886793077,
+            [
+                13,
+                47,
+                21
+            ]
+        ]
+    }
+}

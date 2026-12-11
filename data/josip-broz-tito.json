@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Josip Broz Tito",
+        "title": "President, Prime Minister, Politician",
+        "year": 1882,
+        "month": 5,
+        "day": 25,
+        "hour": 9,
+        "minute": 0,
+        "second": 0,
+        "latitude": 46.0775,
+        "longitude": 15.67556,
+        "location": "Kumrovec",
+        "gender": "male",
+        "related": ["president", "prime-minister", "politician"],
+        "advanced": "prolonged career, legal issues, detention, conviction, banished",
+        "agyat_rating": "AA",
+        "about": "<p>Josip Broz (7 May 1892 – 4 May 1980), commonly known as Tito,was a Yugoslav communist revolutionary and politician who led Yugoslavia as prime minister from 1943 to 1963 and as president from 1953 until his death in 1980. He was the longtime leader of the League of Communists of Yugoslavia, supreme commander of the Yugoslav Partisans during World War II, and one of the founders of the Non-Aligned Movement. The political ideology and policies associated with his rule are known as Titoism.</p><p>Tito was born in Kumrovec in present-day Croatia, then part of the Austro-Hungarian Empire. Drafted into military service, he distinguished himself, becoming the youngest sergeant major in the Austro-Hungarian Army. After being wounded and captured by the Russians during World War I, he was sent to a work camp in the Ural Mountains. Tito participated in the Russian Revolution in 1917 and the Russian Civil War. Upon his return to the Balkans in 1920, he entered the newly established Kingdom of Yugoslavia, where he joined the Communist Party of Yugoslavia. Tito assumed control of the party by 1937, became its general secretary in 1939 and led it until his death. During World War II, after the Axis invasion of Yugoslavia, he led the Yugoslav guerrilla movement, the Partisans (1941–1945), often regarded as the most effective resistance movement in German-occupied Europe. By the end of 1943, the Partisans, with the Allies' backing, took power in Yugoslavia.</p><p>After the war, Tito served as the prime minister (1943–1963), president (1953–1980; from 1974 president for life), and marshal of Yugoslavia, the highest rank of the Yugoslav People's Army (JNA). Under Tito's leadership, Yugoslavia became a communist state, known from 1945 to 1963 as the Federal People's Republic of Yugoslavia and thereafter as the Socialist Federal Republic of Yugoslavia. Despite being a founder of the Cominform, his party became the first member—and he the only leader during Joseph Stalin's lifetime—to defy Soviet hegemony in the Eastern Bloc, resulting in Yugoslavia's expulsion from the organisation in 1948 in the Tito–Stalin split. Alongside other leaders and Marxist theorists such as Edvard Kardelj and Milovan Đilas, he initiated the idiosyncratic model of socialist self-management. Tito wavered between supporting a centralised or more decentralised federation, and ended up favouring the latter to keep ethnic tensions under control. Thus, the constitution delegated much power to each republic. A powerful cult of personality arose around him and was sustained for several years after his death. Following Tito's death, Yugoslavia's leadership was transformed into an annually rotating presidency, giving representation to all its nationalities, and to prevent an authoritarian leader. Twelve years later, as communism collapsed in Eastern Europe and ethnic tensions escalated, Yugoslavia broke into several independent states and descended into a decade of interethnic wars, the deadliest conflict in Europe's postwar history until the Russo-Ukrainian war.</p><p>Historians critical of Tito view his presidency as authoritarian, while others characterise him as a benevolent dictator. He was popular in Yugoslavia and abroad, and remains so in the former countries of Yugoslavia. Tito was viewed as a unifying symbol, with his internal policies maintaining the peaceful coexistence of the nations of the Yugoslav federation. He gained further international attention as a co-founder of the Non-Aligned Movement. With a highly favourable reputation abroad in both Cold War blocs, he received a total of 98 foreign decorations, including the Legion of Honour and the Order of the Bath.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 103.63925428311623,
+            "ascendant": 4
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 45.38857909429465,
+                "cusp_degree": 15.388579094294649,
+                "motion_speed": 0.2335002867810189,
+                "zodiac": 2,
+                "house": 11,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 41.745303655148895,
+                "cusp_degree": 11.745303655148895,
+                "motion_speed": 0.959831293043853,
+                "zodiac": 2,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 135.04424807500214,
+                "cusp_degree": 15.044248075002145,
+                "motion_speed": 11.884607744542608,
+                "zodiac": 5,
+                "house": 2,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 65.34569824875993,
+                "cusp_degree": 5.3456982487599305,
+                "motion_speed": 1.2148811706434546,
+                "zodiac": 3,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 106.87916671061328,
+                "cusp_degree": 16.879166710613276,
+                "motion_speed": 0.5522582119748839,
+                "zodiac": 4,
+                "house": 1,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 63.48607037851097,
+                "cusp_degree": 3.4860703785109735,
+                "motion_speed": 1.4010692022500448,
+                "zodiac": 3,
+                "house": 12,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 25.864398653101794,
+                "cusp_degree": 25.864398653101794,
+                "motion_speed": 0.1253693600184348,
+                "zodiac": 1,
+                "house": 10,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 217.4800219400678,
+                "cusp_degree": 7.480021940067786,
+                "motion_speed": 0.0010331905944292001,
+                "zodiac": 8,
+                "house": 5,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 217.41772160389309,
+                "cusp_degree": 7.417721603893085,
+                "motion_speed": -0.05299211791667215,
+                "zodiac": 8,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 37.417721603893085,
+                "motion_speed": -0.05299211791667215,
+                "cusp_degree": 7.417721603893085,
+                "zodiac": 2,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 37.480021940067786,
+                "motion_speed": 0.0010331905944292001,
+                "cusp_degree": 7.480021940067786,
+                "zodiac": 2,
+                "house": 11,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1882-05-25",
+        "latitude": 46.0775,
+        "longitude": 15.67556,
+        "time_zone": "Europe/Zagreb",
+        "offset": 1,
+        "julday": 2408590.5,
+        "solar_longitude": 41.427915157186895,
+        "lunar_longitude": 131.11385856896985,
+        "lunar_latitude": -5.271556086015171,
+        "sunrise": [
+            2408590.6808308605,
+            [
+                4,
+                20,
+                24
+            ],
+            [
+                1882,
+                5,
+                25,
+                4.339940652251244
+            ]
+        ],
+        "sunset": [
+            2408591.311193138,
+            [
+                19,
+                28,
+                7
+            ],
+            [
+                1882,
+                5,
+                25,
+                19.46863530948758
+            ]
+        ],
+        "moonrise": [
+            2408590.9944914845,
+            [
+                11,
+                52,
+                4
+            ],
+            [
+                1882,
+                5,
+                25,
+                11.867795627564192
+            ]
+        ],
+        "moonset": [
+            2408590.5359606585,
+            [
+                0,
+                51,
+                47
+            ],
+            [
+                1882,
+                5,
+                25,
+                0.8630558028817177
+            ]
+        ],
+        "tithi": [
+            8,
+            [
+                18,
+                12,
+                35
+            ]
+        ],
+        "nakshatra": [
+            "Ashlesha",
+            9,
+            [
+                23,
+                24,
+                44
+            ]
+        ],
+        "yoga": [
+            "Harshana",
+            13
+        ],
+        "karana": [
+            15,
+            -1.6621235203599127
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 89.68594341178294,
+        "masa": [
+            "Vaisakha",
+            2,
+            false
+        ],
+        "ahargana": 1820125,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 15,
+        "day_duration": [
+            15.128694657236338,
+            [
+                15,
+                7,
+                43
+            ]
+        ]
+    }
+}

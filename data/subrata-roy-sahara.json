@@ -1,0 +1,227 @@
+{
+    "request": {
+        "name": "Subrata Roy Sahara",
+        "title": "Businessperson",
+        "year": 1946,
+        "month": 6,
+        "day": 10,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 26.14934,
+        "longitude": 87.51323,
+        "location": "Araria",
+        "gender": "male",
+        "agyat_rating": "CX",
+        "dod": "14/11/2023",
+        "related": ["businessperson"],
+        "advanced": "detention, convict, legal issues, hypertension, heart attack",
+        "about": "<p>Subrata Roy (10 June 1948 – 14 November 2023) was an Indian businessman who founded the business conglomerate Sahara India Pariwar in 1978.</p><p>Roy was named the tenth-most influential Indian businessman in 2012 by India Today. In 2004, the Sahara group was termed by Time magazine as \"the second largest employer in India after Indian Railways\". Sahara India Pariwar has operated a vast number of businesses, such as Aamby Valley City, Sahara Movie Studios, Air Sahara, Uttar Pradesh Wizards, and Filmy, among others.</p><p>Long accused of shady business practices including money laundering and running ponzi schemes, Roy was arrested in 2014 after failing to appear in court in connection with the ₹24,000 crore deposits his company had not refunded to investors. He was granted bail in 2016. He died in 2023</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 150.62930232398162,
+            "ascendant": 6
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 174.3780748892213,
+                "cusp_degree": 24.378074889221296,
+                "motion_speed": -0.013503809693273479,
+                "zodiac": 6,
+                "house": 1,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 55.6691995765046,
+                "cusp_degree": 25.669199576504603,
+                "motion_speed": 0.9557283760918369,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 186.613916090502,
+                "cusp_degree": 6.613916090501988,
+                "motion_speed": 11.957658184645481,
+                "zodiac": 7,
+                "house": 2,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 87.4505788450603,
+                "cusp_degree": 27.450578845060306,
+                "motion_speed": 1.1936532917953875,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 121.25807373415383,
+                "cusp_degree": 1.2580737341538253,
+                "motion_speed": 0.5516137750385395,
+                "zodiac": 5,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 67.27699197857918,
+                "cusp_degree": 7.276991978579176,
+                "motion_speed": 2.0262825411600036,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 90.20745502270418,
+                "cusp_degree": 0.20745502270418115,
+                "motion_speed": 0.11432073128033847,
+                "zodiac": 4,
+                "house": 11,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 57.702355165577664,
+                "cusp_degree": 27.702355165577664,
+                "motion_speed": -0.004189783384687264,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 57.88279077928067,
+                "cusp_degree": 27.88279077928067,
+                "motion_speed": -0.05299208935139974,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 237.88279077928067,
+                "motion_speed": -0.05299208935139974,
+                "cusp_degree": 27.88279077928067,
+                "zodiac": 8,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 237.70235516557767,
+                "motion_speed": -0.004189783384687264,
+                "cusp_degree": 27.70235516557767,
+                "zodiac": 8,
+                "house": 3,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1946-06-10",
+        "latitude": 26.14934,
+        "longitude": 87.51323,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2431981.5,
+        "solar_longitude": 55.410346469329795,
+        "lunar_longitude": 183.3703693813847,
+        "lunar_latitude": 4.304286017377424,
+        "sunrise": [
+            2431981.7020981004,
+            [
+                4,
+                51,
+                1
+            ],
+            [
+                1946,
+                6,
+                10,
+                4.850354410707951
+            ]
+        ],
+        "sunset": [
+            2431982.2689036382,
+            [
+                18,
+                27,
+                13
+            ],
+            [
+                1946,
+                6,
+                10,
+                18.45368731766939
+            ]
+        ],
+        "moonrise": [
+            2431982.115946617,
+            [
+                14,
+                46,
+                58
+            ],
+            [
+                1946,
+                6,
+                10,
+                14.782718807458878
+            ]
+        ],
+        "moonset": [
+            2431981.570633474,
+            [
+                1,
+                41,
+                43
+            ],
+            [
+                1946,
+                6,
+                10,
+                1.6952033713459969
+            ]
+        ],
+        "tithi": [
+            11,
+            [
+                13,
+                39,
+                3
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Phalguni",
+            12,
+            [
+                4,
+                58,
+                38
+            ]
+        ],
+        "yoga": [
+            "Parigha",
+            18
+        ],
+        "karana": [
+            21,
+            -4.188184525607994
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 127.96002291205491,
+        "masa": [
+            "Vaisakha",
+            2,
+            false
+        ],
+        "ahargana": 1843516,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 19,
+        "day_duration": [
+            13.603332906961441,
+            [
+                13,
+                36,
+                12
+            ]
+        ]
+    }
+}

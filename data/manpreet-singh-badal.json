@@ -13,6 +13,8 @@
         "location": "Badal, Sri Mukhtar Sahib",
         "gender": "male",
         "agyat_rating": "AX",
+        "related": ["badal-family", "politician"],
+        "advanced": "legal issues, detention",
         "about": "<p>Manpreet Singh Badal (born 26 July 1962) is an Indian politician from the Bharatiya Janata Party. He is the former Finance Minister of Punjab. He resigned from Indian National Congress on 18 January 2023 and joined the BJP the same day.</p><p>He has been member of Punjab Legislative Assembly five times (1995, 1997, 2002, 2007, 2017), and has been finance minister twice. His first stint as Finance Minister was in the government led by his paternal uncle Parkash Singh Badal from 2007 to 2010. This was his second stint as Finance Minister. He has presented the Punjab budget a record nine times — the maximum for any minister in Punjab.</p>"
     },
     "response": {

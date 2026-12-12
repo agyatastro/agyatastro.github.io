@@ -123,188 +123,32 @@
         {{/if}}
       </div>
     </div>
-  </div></script><script id="agyat-tmpl-kundli-panchang" type="text/x-handlebars-template"><h3>Birth-Chart Details</h3>
-    <div class="justify-content-center row">
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa-solid fa-calendar-day"></i></div>
-                <div class="col-4">
-                    <strong>Weekday</strong>
-                </div>
-                <div class="weekday col-6">
-                    {{panchang.vaara}}
-                </div>
-            </div>
-        </div>
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa-solid fa-calendar"></i></div>
-                <div class="col-4">
-                    <strong>Month</strong>
-                </div>
-                <div class="month col-6">
-                    {{get_month panchang}}
-                </div>
-            </div>
-        </div>
+  </div></script><script id="agyat-tmpl-kundli-panchang" type="text/x-handlebars-template"><section class="kundli-panchang" aria-labelledby="kundli-panchang-title">
+    <header class="kundli-panchang-head">
+      <span>Panchang Summary</span>
+      <h3 id="kundli-panchang-title">Birth-Chart Details</h3>
+    </header>
+
+    <div class="kundli-panchang-grid">
+      <article class="kundli-panchang-card"><i class="fa-solid fa-calendar-day" aria-hidden="true"></i><div><span>Weekday</span><strong class="weekday">{{panchang.vaara}}</strong></div></article>
+      <article class="kundli-panchang-card"><i class="fa-solid fa-calendar" aria-hidden="true"></i><div><span>Month</span><strong class="month">{{get_month panchang}}</strong></div></article>
+      <article class="kundli-panchang-card time-card"><img src="/images/vectors/sunrise.svg" alt="" class="img-panchanga-sm"><div><span>Sunrise</span><strong class="sunrise">{{get_sunrise panchang}}</strong></div></article>
+      <article class="kundli-panchang-card time-card"><img src="/images/vectors/sunset.svg" alt="" class="img-panchanga-sm"><div><span>Sunset</span><strong class="sunset">{{get_sunset panchang}}</strong></div></article>
+
+      <article class="kundli-panchang-card time-card"><img src="/images/vectors/moonrise.svg" alt="" class="img-panchanga-sm"><div><span>Moonrise</span><strong class="moonrise">{{get_moonrise panchang}}</strong></div></article>
+      <article class="kundli-panchang-card time-card"><img src="/images/vectors/moonset.svg" alt="" class="img-panchanga-sm"><div><span>Moonset</span><strong class="moonset">{{get_moonset panchang}}</strong></div></article>
+      <article class="kundli-panchang-card"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i><div><span>Tithi</span><strong class="tithi">{{get_tithi panchang}}</strong></div></article>
+      <article class="kundli-panchang-card"><i class="fa-solid fa-star" aria-hidden="true"></i><div><span>Nakshatra</span><strong class="nakshatra">{{get_nakshatras panchang.lunar_longitude}}</strong></div></article>
+
+      <article class="kundli-panchang-card"><i class="fa-solid fa-bookmark" aria-hidden="true"></i><div><span>Yoga</span><strong class="yoga">{{get_yoga panchang}}</strong></div></article>
+      <article class="kundli-panchang-card"><i class="fa-solid fa-hourglass" aria-hidden="true"></i><div><span>Karana</span><strong class="karana">{{build_karana panchang.karana}}</strong></div></article>
+      <article class="kundli-panchang-card"><i class="fa-solid fa-globe" aria-hidden="true"></i><div><span>Kali Ahargana</span><strong class="ahargana">{{panchang.ahargana}} Days</strong></div></article>
+      <article class="kundli-panchang-card"><i class="fa-solid fa-temperature-half" aria-hidden="true"></i><div><span>Vedic Ritu</span><strong class="ritu">{{panchang.ritu}}</strong></div></article>
+
+      <article class="kundli-panchang-card"><i class="fa-solid fa-flag" aria-hidden="true"></i><div><span>Samvatsara</span><strong class="samvatsara">{{get_samvatsara panchang}}</strong></div></article>
+      <article class="kundli-panchang-card"><i class="fa-solid fa-clock" aria-hidden="true"></i><div><span>Duration of Day</span><strong class="day_duration">{{get_day_duration panchang}} Hours</strong></div></article>
     </div>
-    <div class="row justify-content-center">
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><img src="/images/vectors/sunrise.svg" alt="" class="img-panchanga-sm"></div>
-                <div class="col-4">
-                    <strong>Sunrise</strong>
-                </div>
-                <div class="col-6 sunrise">
-                    {{get_sunrise panchang}}
-                </div>
-            </div>
-        </div>
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><img src="/images/vectors/sunset.svg" alt="" class="img-panchanga-sm">
-                </div>
-                <div class="col-4">
-                    <strong>Sunset</strong>
-                </div>
-                <div class="col-6 sunset">
-                    {{get_sunset panchang}}
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="row justify-content-center">
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><img src="/images/vectors/moonrise.svg" alt="" class="img-panchanga-sm">
-                </div>
-                <div class="col-4">
-                    <strong>Moonrise</strong>
-                </div>
-                <div class="col-6 moonrise">
-                    {{get_moonrise panchang}}
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><img src="/images/vectors/moonset.svg" alt="" class="img-panchanga-sm"></div>
-                <div class="col-4">
-                    <strong>Moonset</strong>
-                </div>
-                <div class="col-6 moonset">
-                    {{get_moonset panchang}}
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row justify-content-center">
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa-solid fa-calendar"></i></div>
-                <div class="col-4">
-                    <strong>Tithi</strong>
-                </div>
-                <div class="col-6 tithi">
-                    {{get_tithi panchang}}
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa fa-star"></i></div>
-                <div class="col-4">
-                    <strong>Nakshatra</strong>
-                </div>
-                <div class="col-6 nakshatra">
-                    {{get_nakshatras panchang.lunar_longitude}}
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row justify-content-center">
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa fa-bookmark"></i></div>
-                <div class="col-4">
-                    <strong>Yoga</strong>
-                </div>
-                <div class="col-6 yoga">
-                    {{get_yoga panchang}}
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa fa-hourglass"></i></div>
-                <div class="col-4">
-                    <strong>Karana</strong>
-                </div>
-                <div class="col-6 karana">
-                    {{build_karana panchang.karana}}
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row justify-content-center">
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa fa-globe"></i></div>
-                <div class="col-4">
-                    <strong>Kali Ahargana</strong>
-                    Days since Kali Yuga
-                </div>
-                <div class="col-6 ahargana">
-                    {{panchang.ahargana}} Days
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa-solid fa-thermometer-half"></i></div>
-                <div class="col-4">
-                    <strong>Vedic Ritu</strong>
-                </div>
-                <div class="col-6 ritu">
-                    {{panchang.ritu}}
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <div class="row justify-content-center">
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa fa-flag"></i></div>
-                <div class="col-4">
-                    <strong>Samvatsara</strong>
-                </div>
-                <div class="col-6 samvatsara">
-                    {{get_samvatsara panchang}}
-                </div>
-            </div>
-        </div>
-
-        <div class="col-lg-6">
-            <div class="row">
-                <div class="col-1"><i class="fa fa-clock"></i></div>
-                <div class="col-4">
-                    <strong>Duration of Day</strong>
-                </div>
-                <div class="col-6 day_duration">
-                    {{get_day_duration panchang}} Hours
-                </div>
-            </div>
-        </div>
-    </div>
-    <hr/></script><script id="agyat-tmpl-lal-kitab-dasha" type="text/x-handlebars-template"><div class="card shadow-sm border-0 lal-kitab-dasha-card mb-4">
+  </section></script><script id="agyat-tmpl-lal-kitab-dasha" type="text/x-handlebars-template"><div class="card shadow-sm border-0 lal-kitab-dasha-card mb-4">
     <div class="card-body">
       <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-start mb-3">
         <div>
@@ -362,118 +206,75 @@
       </div>
 
     </div>
-  </div></script><script id="agyat-tmpl-kundli-information" type="text/x-handlebars-template"><h3>Birth-Chart Information</h3>
-    <div class="justify-content-center row">
-        <ul class="nav nav-pills nav-fill nav-justified">
-            <li class="nav-item m-2">
-                <a class=" btn btn-main btn-round-full" role="tab" aria-selected="true"><i class="fa-solid fa-bullseye"></i><strong>{{lagna}}</strong> Lagna</a>
-            </li>
-            <li class="nav-item m-2">
-                <a class=" btn btn-main btn-round-full" role="tab" aria-selected="true">
-                    <i class="fa-solid fa-{{lower data.Moon.zodiac}}"></i>
-                    <strong>{{moonsign}}</strong> <i class="fa-solid fa-moon"></i> Moon Sign/Rashi
-                </a>
-            </li>
-            <li class="nav-item m-2">
-                <a class=" btn btn-main btn-round-full" role="tab" aria-selected="true">
-                    <i class="fa-solid fa-{{lower data.Sun.zodiac}}"></i>
-                    <strong>{{sunsign}}</strong> <i class="fa-solid fa-sun"></i> Surya Rashi
-                </a>
-            </li>
-            <li class="nav-item m-2">
-                <a class=" btn btn-main btn-round-full" role="tab" aria-selected="true"><strong>{{moonnakshatra}}</strong> <i class="fa-brands fa-empire"></i> Nakshatra</a>
-            </li>
-            <li class="nav-item m-2">
-                <a class=" btn btn-main btn-round-full" role="tab" aria-selected="true"><strong>{{sunnakshatra}}</strong> <i class="fa-brands fa-empire"></i> Surya Nakshatra</a>
-            </li>
-        </ul>
+  </div></script><script id="agyat-tmpl-kundli-information" type="text/x-handlebars-template"><section class="kundli-vitals" aria-labelledby="kundli-vitals-title">
+    <header class="kundli-vitals-head">
+      <span>Astrological Summary</span>
+      <h3 id="kundli-vitals-title">Birth-Chart Information</h3>
+    </header>
+
+    <div class="kundli-vitals-grid">
+      <article class="kundli-vital-card kundli-vital-primary">
+        <div class="kundli-vital-icon"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></div>
+        <div>
+          <span class="kundli-vital-label">Lagna / Ascendant</span>
+          <strong>{{lagna}}</strong>
+        </div>
+      </article>
+
+      <article class="kundli-vital-card">
+        <div class="kundli-vital-icon"><i class="fa-solid fa-moon" aria-hidden="true"></i></div>
+        <div>
+          <span class="kundli-vital-label">Moon Sign / Rashi</span>
+          <strong>{{moonsign}}</strong>
+        </div>
+      </article>
+
+      <article class="kundli-vital-card">
+        <div class="kundli-vital-icon"><i class="fa-solid fa-sun" aria-hidden="true"></i></div>
+        <div>
+          <span class="kundli-vital-label">Surya Rashi</span>
+          <strong>{{sunsign}}</strong>
+        </div>
+      </article>
+
+      <article class="kundli-vital-card">
+        <div class="kundli-vital-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+        <div>
+          <span class="kundli-vital-label">Moon Nakshatra</span>
+          <strong>{{moonnakshatra}}</strong>
+        </div>
+      </article>
+
+      <article class="kundli-vital-card">
+        <div class="kundli-vital-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+        <div>
+          <span class="kundli-vital-label">Surya Nakshatra</span>
+          <strong>{{sunnakshatra}}</strong>
+        </div>
+      </article>
     </div>
-    <hr/></script><script id="agyat-tmpl-kundli-planet-placements" type="text/x-handlebars-template"><ul class="nav nav-tabs" id="myTab" role="tablist" style="overflow-x:scroll;overflow-y:hidden;flex-wrap:nowrap;">
+  </section></script><script id="agyat-tmpl-kundli-planet-placements" type="text/x-handlebars-template"><div class="kundli-placements-grid" role="list" aria-label="Planetary placements">
     {{#each data}}
-        <li class="nav-item" role="presentation">
-            <button class="nav-link tabs {{shallActive @index}}" id="{{hyphend_planet this}}-tab" data-toggle="tab" data-target="#{{hyphend_planet this}}-tab-pane" type="button"
-                role="tab" aria-controls="{{hyphend_planet this}}-tab-pane" aria-selected="true">{{planet}}</button>
-        </li>
+    <article class="kundli-placement-card {{get_motion_class this}}" role="listitem" style="--card-index:{{@index}}">
+      <header class="kundli-placement-head">
+        <h3>{{planet}}</h3>
+        <span class="planet-motion-pill {{get_motion_class this}}">{{get_motion this}}</span>
+      </header>
+
+      <div class="kundli-placement-primary">
+        <strong>{{get_zodiac this}}</strong>
+        <span>{{get_degree this}}</span>
+      </div>
+
+      <dl class="kundli-placement-details">
+        <div><dt>House</dt><dd>{{get_house this}}</dd></div>
+        <div><dt>Nakshatra</dt><dd>{{get_nakshatra this}}</dd></div>
+        <div><dt>Lord</dt><dd>{{get_lord this}}</dd></div>
+        <div><dt>Pada</dt><dd><span class="pada-pill">{{get_pada this}}</span></dd></div>
+      </dl>
+    </article>
     {{/each}}
-</ul>
-<div class="tab-content" id="myTabContent">
-    {{#each data}}
-    <div class="tab-pane fade {{shallActive @index}}" id="{{hyphend_planet this}}-tab-pane" role="tabpanel" aria-labelledby="{{hyphend_planet this}}-tab" tabindex="0">
-        <div class="justify-content-center row">
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-1"><i class="fa fa-home"></i></div>
-                    <div class="col-4">
-                        <strong>House</strong>
-                    </div>
-                    <div class="col-6">
-                        {{get_house this}}
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-1"><i class="fa fa-star-and-crescent"></i></div>
-                    <div class="col-4">
-                        <strong>Rashi/Zodiac</strong>
-                    </div>
-                    <div class="col-6">
-                        {{get_zodiac this}}
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="justify-content-center row">
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-1"><i class="fa fa-temperature-high"></i></div>
-                    <div class="col-4">
-                        <strong>Degree</strong>
-                    </div>
-                    <div class="col-6">
-                        {{get_degree this}}
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-1"><i class="fa fa-directions"></i></div>
-                    <div class="col-4">
-                        <strong>Motion</strong>
-                    </div>
-                    <div class="col-6">
-                        {{get_motion this}}
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="justify-content-center row">
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-1"><i class="fa fa-star-half"></i></div>
-                    <div class="col-4">
-                        <strong>Nakshatra</strong>
-                    </div>
-                    <div class="col-6">
-                        {{get_nakshatra this}}
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-6">
-                <div class="row">
-                    <div class="col-1"><i class="fa fa-chess-king"></i></div>
-                    <div class="col-4">
-                        <strong>Lord/Pada</strong>
-                    </div>
-                    <div class="col-6">
-                        {{get_lord this}}/{{get_pada this}}
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    {{/each}}
-</div></script><!-- Modal --><div class="modal fade" id="ctaModal" tabindex="-1" role="dialog" aria-labelledby="ctaModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Book Consultation Now</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body">Are you looking for answers? Are you stuck in your life? We are only astrology services with <b>Money Back Guarantee**</b>. <a href="/services/premium-consultation/"><picture><source media="(max-width:465px)" srcset="/images/banners/1x1ExpTrueAstro.png" style="width:100%; -o-object-fit: cover;object-fit: cover;"><source media="(min-width:466px)" srcset="/images/banners/4x1ExpTrueAstro.png" style="width:100%;     -o-object-fit: cover;object-fit: cover;"><img src="/images/banners/4x1ExpTrueAstro.png" alt="Experience True Astrology at Agyat Astrology. Book Now" style="width:100%;     -o-object-fit: cover;object-fit: cover;"></picture></a></div><div class="modal-footer"><a href="/services/" target="_blank" class="btn btn-main btn-round-full">Talk to us Right Now</a></div></div></div></div><footer class="footer section"><div class="container"><div class="row"><div class="col-lg-3 col-md-6 col-sm-6"><div class="widget"><h4 class="text-capitalize mb-4">Consultations</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/services/quick-consult/">Quick Consultation</a></li><li><a href="/services/consultation-one-area/">Focused Consultation</a></li><li><a href="/services/premium-consultation/">Premium Consultation</a></li><li><a href="/services/membership/">Membership Consultation</a></li><li><a href="/services/online-vaastu-consultation/">Kundli/Vaastu Consultation</a></li></ul></div></div><div class="col-lg-2 col-md-6 col-sm-6"><div class="widget"><h4 class="text-capitalize mb-4">Free AI Kundli</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/birth-chart/">Free Kundli</a></li><li><a href="/kundli/lal-kitab/">Free Lal Kitab Kundli</a></li><li><a href="/kundli/nadi/">Free BN Nadi Kundli</a></li><li><a href="/kundli/surya/">Free Surya Kundli</a></li><li><a href="/kundli/chandra/">Free Chandra Kundli</a></li><li><a href="/kundli/bank/">Kundli Research Database</a></li><li><a href="/kundli/bank/list.html" style="visibility: hidden;">Kundli Research Database List</a></li></ul></div></div><div class="col-lg-3 col-md-6 col-sm-6 mx-auto"><div class="widget"><h4 class="text-capitalize mb-4">Others</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/m/">Devotional lyrics - भक्ति गीत</a></li><li><a href="/m/atharvasheersham/">अथर्व शीर्ष - Atharva Shirsh</a></li><li><a href="/m/ashtakam/">अष्टकम - Ashtakam</a></li><li><a href="/m/ashtottarshatnamawali/">अष्टोत्तर शतनामावली - Ashtottar Shat Namawali</a></li><li><a href="/m/kavacham/">कवच - Kavacham</a></li><li><a href="/m/chalisa/">चालीसा - Chalisa</a></li><li><a href="/m/baan/">बाण - Baan</a></li><li><a href="/m/sahasranamam/">सहस्रनाम - Sahastranamam</a></li><li><a href="/m/strotram/">स्त्रोत्र - Strotam</a></li><li><a href="/m/mantra/">मंत्र - Mantras</a></li><li><a href="/m/soundarya_lahari/">श्री सौंदर्य लहरी | Shri Soundarya Lahari in Hindi</a></li><li><a href="/m/suktam/">सूक्तम - Suktam</a></li><li><a href="/m/poojan-paddatti/">पूजन पद्धति - Poojan Paddati</a></li><li><a href="/m/aarati/">आरती - Aarati Sangrah</a></li></ul></div></div><div class="col-lg-3 col-md-6 col-sm-6"><div class="widget"><h4 class="text-capitalize mb-4">Free Calculators</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/calculators/moon-sign/">Moon Sign Calculator</a></li><li><a href="/calculators/sun-sign/">Sun Sign Calculator</a></li><li><a href="/calculators/moon-nakshatra/">Moon Nakshatra Calculator</a></li><li><a href="/calculators/sun-nakshatra/">Sun Nakshatra Calculator</a></li><li><a href="/calculators/manglik-dosha/">Mangalik Dosha Calculator</a></li><li><a href="/calculators/sade-sati/">Sade Sati Calculator</a></li><li><a href="/panchanga/">Panchanga Calculator</a></li><li><a href="/eclipses/">Eclipse Calculator</a></li><li><a href="/calculators/numerology/">Chaldean Numerology Calculator</a></li><li><a href="/astrology/">Placement Aspects & Conjunctions</a></li><li><a href="/astrology/vedic/conjunctions/">Vedic Planet Conjunctions</a></li></ul></div></div><div class="col-lg-12 col-md-12 col-sm-12"><div class="row"><div class="col-lg-12"><!-- <ul class="list-unstyled"> --> <a href="/terms-and-conditions/">Terms & Conditions</a> | <a href="/privacy/">Privacy Policy</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/cancellations/">Refunds and Cancellations</a><!-- </ul> --></div></div></div><div class="footer-btm pt-4 col-lg-12 col-md-12 col-sm-12"><div class="row"><div class="col-lg-8 col-md-6 col-sm-12"><div class="copyright">Copyright &copy; 2009-<span class="dynamicCopyrightYear">2024</span>, Designed &amp; Developed by <a href="https://astrumais.com" target="_blank">Astrum AI Solutions</a> <span id="ag_version">v2.4.16</span></div></div><div class="col-lg-4 col-md-6 col-sm-12 text-left text-lg-right"><ul class="list-inline footer-socials"><!-- <li class="list-inline-item"><a href="https://agyat.medium.com/" aria-label="medium"><i class="fab fa-medium-m mr-2"></i>Blog</a></li> --><li class="list-inline-item"><a href="https://www.instagram.com/@@socials" aria-label="instagram"><i class="fab fa-instagram mr-2"></i>Instagram</a></li><li class="list-inline-item"><a href="https://x.com/agyatastro" aria-label="twitter"><i class="fab fa-twitter mr-2"></i>X</a></li><li class="list-inline-item"><a href="https://www.youtube.com/@agyatastrology" aria-label="youtube"><i class="fab fa-youtube mr-2"></i>Youtube</a></li></ul></div></div></div></div></div></footer><!--Scroll to top--><div id="scroll-to-top" class="scroll-to-top"><span class="icon fa fa-angle-up"></span></div><!-- Modal --><div class="modal fade" id="ratingModal" tabindex="-1" role="dialog" aria-labelledby="ratingModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="ratingModalLabel">Agyat Rating System</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body justify-content-center"><table id="table" class="table table-striped"><thead><tr><th>Rating</th><th>Source</th></tr></thead><tbody><tr><td><strong>AA</strong></td><td>Accurate Date of birth, Accurate Time of Birth</td></tr><tr><td><strong>AU</strong></td><td>Accurate Date of birth, Unconfirmed Time of Birth</td></tr><tr><td><strong>AC</strong></td><td>Accurate Date of birth, Corrected Time of Birth</td></tr><tr><td><strong>UU</strong></td><td>Unconfirmed Date of birth, Unconfirmed Time of Birth</td></tr><tr><td><strong>AX</strong></td><td>Accurate Date of birth, Unknown Time of Birth</td></tr><tr><td><strong>XX</strong></td><td>Dirty Data (No Confirmation on Date of Birth or Time of Birth)</td></tr></tbody></table></div><div class="modal-footer"><a href="/services/" target="_blank" class="btn btn-main btn-round-full">Talk to us Right Now</a></div></div></div></div><!-- Modal --><div class="modal fade" id="privacyModal" tabindex="-1" role="dialog" aria-labelledby="privacyModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="privacyModalLabel">Agyat Astrology Cookie Mandate</h5><!-- <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+  </div></script><!-- Modal --><div class="modal fade" id="ctaModal" tabindex="-1" role="dialog" aria-labelledby="ctaModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="exampleModalLabel">Book Consultation Now</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body">Are you looking for answers? Are you stuck in your life? We are only astrology services with <b>Money Back Guarantee**</b>. <a href="/services/premium-consultation/"><picture><source media="(max-width:465px)" srcset="/images/banners/1x1ExpTrueAstro.png" style="width:100%; -o-object-fit: cover;object-fit: cover;"><source media="(min-width:466px)" srcset="/images/banners/4x1ExpTrueAstro.png" style="width:100%;     -o-object-fit: cover;object-fit: cover;"><img src="/images/banners/4x1ExpTrueAstro.png" alt="Experience True Astrology at Agyat Astrology. Book Now" style="width:100%;     -o-object-fit: cover;object-fit: cover;"></picture></a></div><div class="modal-footer"><a href="/services/" target="_blank" class="btn btn-main btn-round-full">Talk to us Right Now</a></div></div></div></div><footer class="footer section"><div class="container"><div class="row"><div class="col-lg-3 col-md-6 col-sm-6"><div class="widget"><h4 class="text-capitalize mb-4">Consultations</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/services/quick-consult/">Quick Consultation</a></li><li><a href="/services/consultation-one-area/">Focused Consultation</a></li><li><a href="/services/premium-consultation/">Premium Consultation</a></li><li><a href="/services/membership/">Membership Consultation</a></li><li><a href="/services/online-vaastu-consultation/">Kundli/Vaastu Consultation</a></li></ul></div></div><div class="col-lg-2 col-md-6 col-sm-6"><div class="widget"><h4 class="text-capitalize mb-4">Free AI Kundli</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/birth-chart/">Free Kundli</a></li><li><a href="/kundli/lal-kitab/">Free Lal Kitab Kundli</a></li><li><a href="/kundli/nadi/">Free BN Nadi Kundli</a></li><li><a href="/kundli/surya/">Free Surya Kundli</a></li><li><a href="/kundli/chandra/">Free Chandra Kundli</a></li><li><a href="/kundli/bank/">Kundli Research Database</a></li><li><a href="/kundli/bank/list.html" style="visibility: hidden;">Kundli Research Database List</a></li></ul></div></div><div class="col-lg-3 col-md-6 col-sm-6 mx-auto"><div class="widget"><h4 class="text-capitalize mb-4">Others</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/m/">Devotional lyrics - भक्ति गीत</a></li><li><a href="/m/atharvasheersham/">अथर्व शीर्ष - Atharva Shirsh</a></li><li><a href="/m/ashtakam/">अष्टकम - Ashtakam</a></li><li><a href="/m/ashtottarshatnamawali/">अष्टोत्तर शतनामावली - Ashtottar Shat Namawali</a></li><li><a href="/m/kavacham/">कवच - Kavacham</a></li><li><a href="/m/chalisa/">चालीसा - Chalisa</a></li><li><a href="/m/baan/">बाण - Baan</a></li><li><a href="/m/sahasranamam/">सहस्रनाम - Sahastranamam</a></li><li><a href="/m/strotram/">स्त्रोत्र - Strotam</a></li><li><a href="/m/mantra/">मंत्र - Mantras</a></li><li><a href="/m/soundarya_lahari/">श्री सौंदर्य लहरी | Shri Soundarya Lahari in Hindi</a></li><li><a href="/m/suktam/">सूक्तम - Suktam</a></li><li><a href="/m/poojan-paddatti/">पूजन पद्धति - Poojan Paddati</a></li><li><a href="/m/aarati/">आरती - Aarati Sangrah</a></li></ul></div></div><div class="col-lg-3 col-md-6 col-sm-6"><div class="widget"><h4 class="text-capitalize mb-4">Free Calculators</h4><ul class="list-unstyled footer-menu lh-35"><li><a href="/calculators/moon-sign/">Moon Sign Calculator</a></li><li><a href="/calculators/sun-sign/">Sun Sign Calculator</a></li><li><a href="/calculators/moon-nakshatra/">Moon Nakshatra Calculator</a></li><li><a href="/calculators/sun-nakshatra/">Sun Nakshatra Calculator</a></li><li><a href="/calculators/manglik-dosha/">Mangalik Dosha Calculator</a></li><li><a href="/calculators/sade-sati/">Sade Sati Calculator</a></li><li><a href="/panchanga/">Panchanga Calculator</a></li><li><a href="/eclipses/">Eclipse Calculator</a></li><li><a href="/calculators/numerology/">Chaldean Numerology Calculator</a></li><li><a href="/astrology/">Placement Aspects & Conjunctions</a></li><li><a href="/astrology/vedic/conjunctions/">Vedic Planet Conjunctions</a></li></ul></div></div><div class="col-lg-12 col-md-12 col-sm-12"><div class="row"><div class="col-lg-12"><!-- <ul class="list-unstyled"> --> <a href="/terms-and-conditions/">Terms & Conditions</a> | <a href="/privacy/">Privacy Policy</a> | <a href="/disclaimer/">Disclaimer</a> | <a href="/cancellations/">Refunds and Cancellations</a><!-- </ul> --></div></div></div><div class="footer-btm pt-4 col-lg-12 col-md-12 col-sm-12"><div class="row"><div class="col-lg-8 col-md-6 col-sm-12"><div class="copyright">Copyright &copy; 2009-<span class="dynamicCopyrightYear">2024</span>, Designed &amp; Developed by <a href="https://astrumais.com" target="_blank">Astrum AI Solutions</a> <span id="ag_version">v2.5.0</span></div></div><div class="col-lg-4 col-md-6 col-sm-12 text-left text-lg-right"><ul class="list-inline footer-socials"><!-- <li class="list-inline-item"><a href="https://agyat.medium.com/" aria-label="medium"><i class="fab fa-medium-m mr-2"></i>Blog</a></li> --><li class="list-inline-item"><a href="https://www.instagram.com/@@socials" aria-label="instagram"><i class="fab fa-instagram mr-2"></i>Instagram</a></li><li class="list-inline-item"><a href="https://x.com/agyatastro" aria-label="twitter"><i class="fab fa-twitter mr-2"></i>X</a></li><li class="list-inline-item"><a href="https://www.youtube.com/@agyatastrology" aria-label="youtube"><i class="fab fa-youtube mr-2"></i>Youtube</a></li></ul></div></div></div></div></div></footer><!--Scroll to top--><div id="scroll-to-top" class="scroll-to-top"><span class="icon fa fa-angle-up"></span></div><!-- Modal --><div class="modal fade" id="ratingModal" tabindex="-1" role="dialog" aria-labelledby="ratingModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="ratingModalLabel">Agyat Rating System</h5><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body justify-content-center"><table id="table" class="table table-striped"><thead><tr><th>Rating</th><th>Source</th></tr></thead><tbody><tr><td><strong>AA</strong></td><td>Accurate Date of birth, Accurate Time of Birth</td></tr><tr><td><strong>AU</strong></td><td>Accurate Date of birth, Unconfirmed Time of Birth</td></tr><tr><td><strong>AC</strong></td><td>Accurate Date of birth, Corrected Time of Birth</td></tr><tr><td><strong>UU</strong></td><td>Unconfirmed Date of birth, Unconfirmed Time of Birth</td></tr><tr><td><strong>AX</strong></td><td>Accurate Date of birth, Unknown Time of Birth</td></tr><tr><td><strong>XX</strong></td><td>Dirty Data (No Confirmation on Date of Birth or Time of Birth)</td></tr></tbody></table></div><div class="modal-footer"><a href="/services/" target="_blank" class="btn btn-main btn-round-full">Talk to us Right Now</a></div></div></div></div><!-- Modal --><div class="modal fade" id="privacyModal" tabindex="-1" role="dialog" aria-labelledby="privacyModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="privacyModalLabel">Agyat Astrology Cookie Mandate</h5><!-- <button type="button" class="close" data-dismiss="modal" aria-label="Close">
           <span aria-hidden="true">&times;</span>
         </button> --></div><div class="modal-body justify-content-center"><p>This website uses cookies and other tracking technologies to improve your browsing experience for the following purposes:</p><ul><li>to enable basic functionality of the website</li><li>to provide a better experience on the website</li><li>to measure your interest in our products and services and to personalize marketing interactions</li><li>to deliver ads that are more relevant to you</li></ul><p>By using this website you agree to it. Read More by browsing our Privacy Policy.</p></div><div class="modal-footer"><a class="btn btn-main btn-round-full" id="cookie-consent">I Agree</a></div></div></div></div><!--
 Essential Scripts

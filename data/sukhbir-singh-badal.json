@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Sukhbir Singh Badal",
+        "title": "Politician",
+        "year": 1962,
+        "month": 7,
+        "day": 9,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 30.67399,
+        "longitude": 74.75579,
+        "location": "Faridkot",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["badal-family", "politician"],
+        "advanced": "legal issues, detention",
+        "about": "<p>Sukhbir Singh Badal (born 9 July 1962) is an Indian politician and businessman who served twice as the Deputy Chief Minister of Punjab and is currently the president of Shiromani Akali Dal, and was a member of Parliament from the Firozpur Lok Sabha constituency.[1] He is the son of Parkash Singh Badal, who has served five times as the Chief Minister of Punjab. He is influential over the Sikh organisations of the Shiromani Gurdwara Parbandhak Committee.[2] Badal and his family have ownership stakes in an array of businesses- including real estate, transport and other activities.</p><p>Under his leadership, the Shiromani Akali Dal witnessed a historic decline in its electoral performance, notably losing its status as a major political force in the Punjab Legislative Assembly during the 2017 and 2022 elections.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 164.44737268251095,
+            "ascendant": 6
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 319.28241207122136,
+                "cusp_degree": 19.28241207122136,
+                "motion_speed": -0.022447387161180124,
+                "zodiac": 11,
+                "house": 6,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 83.24559224197729,
+                "cusp_degree": 23.245592241977292,
+                "motion_speed": 0.9534704930452731,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 165.42247360811265,
+                "cusp_degree": 15.422473608112654,
+                "motion_speed": 11.87448520385248,
+                "zodiac": 6,
+                "house": 1,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 122.44722300636978,
+                "cusp_degree": 2.447223006369782,
+                "motion_speed": 1.1544469582223644,
+                "zodiac": 5,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 36.74873134578062,
+                "cusp_degree": 6.7487313457806195,
+                "motion_speed": 0.7058901656524434,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 63.55347095526961,
+                "cusp_degree": 3.55347095526961,
+                "motion_speed": 1.4585093968699756,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 286.3387016089785,
+                "cusp_degree": 16.33870160897851,
+                "motion_speed": -0.06501033857186847,
+                "zodiac": 10,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 105.81195373610682,
+                "cusp_degree": 15.811953736106815,
+                "motion_speed": 0.010429161055189737,
+                "zodiac": 4,
+                "house": 11,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 106.66044375634556,
+                "cusp_degree": 16.660443756345558,
+                "motion_speed": -0.052992040744818066,
+                "zodiac": 4,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 286.66044375634556,
+                "motion_speed": -0.052992040744818066,
+                "cusp_degree": 16.660443756345558,
+                "zodiac": 10,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 285.81195373610683,
+                "motion_speed": 0.010429161055189737,
+                "cusp_degree": 15.81195373610683,
+                "zodiac": 10,
+                "house": 5,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1962-07-09",
+        "latitude": 30.67399,
+        "longitude": 74.75579,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2437854.5,
+        "solar_longitude": 82.98735935703606,
+        "lunar_longitude": 162.20869964078284,
+        "lunar_latitude": 4.379825016667679,
+        "sunrise": [
+            2437854.7355727917,
+            [
+                5,
+                39,
+                13
+            ],
+            [
+                1962,
+                7,
+                9,
+                5.653746999800205
+            ]
+        ],
+        "sunset": [
+            2437855.3142925324,
+            [
+                19,
+                32,
+                35
+            ],
+            [
+                1962,
+                7,
+                9,
+                19.54302077740431
+            ]
+        ],
+        "moonrise": [
+            2437855.003228259,
+            [
+                12,
+                4,
+                39
+            ],
+            [
+                1962,
+                7,
+                9,
+                12.07747821137309
+            ]
+        ],
+        "moonset": [
+            2437855.501734011,
+            [
+                24,
+                2,
+                30
+            ],
+            [
+                1962,
+                7,
+                10,
+                0.04161626100540161
+            ]
+        ],
+        "tithi": [
+            7,
+            [
+                16,
+                9,
+                27
+            ]
+        ],
+        "nakshatra": [
+            "Purva Phalguni",
+            11,
+            [
+                21,
+                14,
+                26
+            ]
+        ],
+        "yoga": [
+            "Parigha",
+            18
+        ],
+        "karana": [
+            13,
+            -3.7918422694435066
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 79.22134028374678,
+        "masa": [
+            "Jyeshtha",
+            3,
+            false
+        ],
+        "ahargana": 1849389,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 35,
+        "day_duration": [
+            13.889273777604103,
+            [
+                13,
+                53,
+                21
+            ]
+        ]
+    }
+}

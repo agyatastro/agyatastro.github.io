@@ -1,0 +1,224 @@
+{
+    "request": {
+        "name": "Manpreet Singh Badal",
+        "title": "Politician",
+        "year": 1962,
+        "month": 7,
+        "day": 26,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 30.0761,
+        "longitude": 74.6664,
+        "location": "Badal, Sri Mukhtar Sahib",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "about": "<p>Manpreet Singh Badal (born 26 July 1962) is an Indian politician from the Bharatiya Janata Party. He is the former Finance Minister of Punjab. He resigned from Indian National Congress on 18 January 2023 and joined the BJP the same day.</p><p>He has been member of Punjab Legislative Assembly five times (1995, 1997, 2002, 2007, 2017), and has been finance minister twice. His first stint as Finance Minister was in the government led by his paternal uncle Parkash Singh Badal from 2007 to 2010. This was his second stint as Finance Minister. He has presented the Punjab budget a record nine times — the maximum for any minister in Punjab.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 178.9242102691236,
+            "ascendant": 6
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 318.4500016937988,
+                "cusp_degree": 18.45000169379881,
+                "motion_speed": -0.07444220883762985,
+                "zodiac": 11,
+                "house": 6,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 99.46369530561128,
+                "cusp_degree": 9.463695305611282,
+                "motion_speed": 0.9555606382387966,
+                "zodiac": 4,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 36.42356530735472,
+                "cusp_degree": 6.423565307354721,
+                "motion_speed": 13.59517607475269,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 141.80819511952612,
+                "cusp_degree": 21.80819511952612,
+                "motion_speed": 1.121810463842788,
+                "zodiac": 5,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 48.57035367568265,
+                "cusp_degree": 18.570353675682647,
+                "motion_speed": 0.6846960196577531,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 95.58212637398033,
+                "cusp_degree": 5.58212637398033,
+                "motion_speed": 2.118097586276808,
+                "zodiac": 4,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 285.14492070206336,
+                "cusp_degree": 15.14492070206336,
+                "motion_speed": -0.07381533845929525,
+                "zodiac": 10,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 105.63860054400628,
+                "cusp_degree": 15.63860054400628,
+                "motion_speed": -0.00928823697423504,
+                "zodiac": 4,
+                "house": 11,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 105.75957892677313,
+                "cusp_degree": 15.75957892677313,
+                "motion_speed": -0.05299200756527165,
+                "zodiac": 4,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 285.75957892677314,
+                "motion_speed": -0.05299200756527165,
+                "cusp_degree": 15.759578926773145,
+                "zodiac": 10,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 285.6386005440063,
+                "motion_speed": -0.00928823697423504,
+                "cusp_degree": 15.638600544006295,
+                "zodiac": 10,
+                "house": 5,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1962-07-26",
+        "latitude": 30.0761,
+        "longitude": 74.6664,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2437871.5,
+        "solar_longitude": 99.20490745153283,
+        "lunar_longitude": 32.73268775695711,
+        "lunar_latitude": -5.05067711509801,
+        "sunrise": [
+            2437871.7431695005,
+            [
+                5,
+                50,
+                10
+            ],
+            [
+                1962,
+                7,
+                26,
+                5.836068011820316
+            ]
+        ],
+        "sunset": [
+            2437872.309033438,
+            [
+                19,
+                25,
+                0
+            ],
+            [
+                1962,
+                7,
+                26,
+                19.416802514344454
+            ]
+        ],
+        "moonrise": [
+            2437871.5406484115,
+            [
+                0,
+                58,
+                32
+            ],
+            [
+                1962,
+                7,
+                26,
+                0.9755618758499622
+            ]
+        ],
+        "moonset": [
+            2437872.128001262,
+            [
+                15,
+                4,
+                19
+            ],
+            [
+                1962,
+                7,
+                26,
+                15.072030287235975
+            ]
+        ],
+        "tithi": [
+            25,
+            [
+                18,
+                7,
+                31
+            ]
+        ],
+        "nakshatra": [
+            "Ashwini",
+            1,
+            [
+                12,
+                25,
+                51
+            ]
+        ],
+        "yoga": [
+            "Vriddhi",
+            10
+        ],
+        "karana": [
+            49,
+            -2.6101167060532475
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 293.52778030542424,
+        "masa": [
+            "Ashadha",
+            4,
+            false
+        ],
+        "ahargana": 1849406,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 35,
+        "day_duration": [
+            13.580734502524137,
+            [
+                13,
+                34,
+                51
+            ]
+        ]
+    }
+}

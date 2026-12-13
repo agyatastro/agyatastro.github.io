@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Teesta Setalvad",
+        "title": "Human Rights Activist",
+        "year": 1962,
+        "month": 2,
+        "day": 9,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["human-rights-activist"],
+        "advanced": "legal issues, detention",
+        "about": "Teesta Setalvad (born 9 February 1962) is an Indian civil rights activist and journalist. She is the secretary of Citizens for Justice and Peace (CJP), an organisation formed to advocate for the victims of 2002 Gujarat riots."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 24.519479222349474,
+            "ascendant": 1
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 296.3107235175639,
+                "cusp_degree": 26.310723517563872,
+                "motion_speed": 0.23933797493617448,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 296.70977607342064,
+                "cusp_degree": 26.70977607342064,
+                "motion_speed": 1.0125079866468947,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 355.95609127547607,
+                "cusp_degree": 25.95609127547607,
+                "motion_speed": 14.382554693565602,
+                "zodiac": 12,
+                "house": 12,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 299.8003577883271,
+                "cusp_degree": 29.80035778832712,
+                "motion_speed": 1.2541044254874336,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 282.3587794213999,
+                "cusp_degree": 12.358779421399902,
+                "motion_speed": 0.7790014706894334,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 288.6103591417127,
+                "cusp_degree": 18.610359141712706,
+                "motion_speed": -1.0576631912830687,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 280.97902280606525,
+                "cusp_degree": 10.979022806065245,
+                "motion_speed": 0.11611998329438628,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 114.70330706652435,
+                "cusp_degree": 24.703307066524346,
+                "motion_speed": -0.003314058653350044,
+                "zodiac": 4,
+                "house": 4,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 114.60925110094759,
+                "cusp_degree": 24.60925110094759,
+                "motion_speed": -0.05299204115192908,
+                "zodiac": 4,
+                "house": 4,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 294.6092511009476,
+                "motion_speed": -0.05299204115192908,
+                "cusp_degree": 24.609251100947574,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 294.70330706652436,
+                "motion_speed": -0.003314058653350044,
+                "cusp_degree": 24.70330706652436,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1962-02-09",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2437704.5,
+        "solar_longitude": 296.43553895256093,
+        "lunar_longitude": 352.04727788663325,
+        "lunar_latitude": -4.466204949081005,
+        "sunrise": [
+            2437704.8012584704,
+            [
+                7,
+                13,
+                49
+            ],
+            [
+                1962,
+                2,
+                9,
+                7.230203289538622
+            ]
+        ],
+        "sunset": [
+            2437705.272163932,
+            [
+                18,
+                31,
+                55
+            ],
+            [
+                1962,
+                2,
+                9,
+                18.53193437308073
+            ]
+        ],
+        "moonrise": [
+            2437704.931064296,
+            [
+                10,
+                20,
+                44
+            ],
+            [
+                1962,
+                2,
+                9,
+                10.34554310515523
+            ]
+        ],
+        "moonset": [
+            2437705.466217392,
+            [
+                23,
+                11,
+                21
+            ],
+            [
+                1962,
+                2,
+                9,
+                23.189217410981655
+            ]
+        ],
+        "tithi": [
+            5,
+            [
+                15,
+                5,
+                60
+            ]
+        ],
+        "nakshatra": [
+            "Purva Bhadrapada",
+            25,
+            [
+                13,
+                10,
+                38
+            ]
+        ],
+        "yoga": [
+            "Sadhya",
+            21
+        ],
+        "karana": [
+            9,
+            -5.652928977529484
+        ],
+        "vaara": "Shukrvara",
+        "lunar_phase": 55.61173893407232,
+        "masa": [
+            "Magha",
+            11,
+            false
+        ],
+        "ahargana": 1849239,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 35,
+        "day_duration": [
+            11.301731083542109,
+            [
+                11,
+                18,
+                6
+            ]
+        ]
+    }
+}

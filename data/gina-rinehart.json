@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Gina Rinehart",
+        "title": "Business Person",
+        "year": 1954,
+        "month": 2,
+        "day": 9,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": -31.95224,
+        "longitude": 115.8614,
+        "location": "Perth",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["businessperson"],
+        "advanced": "legal issues, property disspute, richest in australia",
+        "about": "<p>Georgina Hope Rinehart (née Hancock, born 9 February 1954) is an Australian mining magnate, businesswoman and heiress.[6] She is the chairwoman of Hancock Prospecting, a privately owned mining company founded by her father, Lang Hancock.</p><p>Rinehart was born in Perth, and spent her early years in the Pilbara region. She boarded at St Hilda's Anglican School for Girls. After dropping out of University of Sydney, she went to work at Hancock Prospecting. When Lang Hancock died in 1992, Rinehart succeeded him as the new chair, as Lang Hancock's only child.</p><p>In the 2010s, Rinehart began investing in areas outside the mining industry, such as in Ten Network Holdings and Fairfax Media, and bought several cattle stations; she sold her shares in Fairfax and all cattle stations within a decade.</p><p>Rinehart is Australia's richest person. Her wealth reached around A$29 billion in 2012, at which point she overtook Christy Walton as the world's richest woman and was included on the Forbes list of The World's 100 Most Powerful Women. Rinehart's net worth dropped significantly over the following few years due to a slowdown in the Australian mining sector. Forbes estimated her net worth in 2019 at US$14.8 billion as published in the list of Australia's 50 richest people.[8] However, her wealth was rebuilt again during 2020 due to increased demand for Australian iron ore,[9] so that by May 2023, her net worth as published in the 2023 Financial Review Rich List was estimated in excess of A$37 billion;[10] while in March 2021, The Australian Business Review stated her wealth equalled A$36.28 billion.[11][12] As of September 2020 Forbes considered Rinehart one of the world's ten richest women.[13] Rinehart was Australia's wealthiest person from 2011 to 2015, according to both Forbes and The Australian Financial Review; and again every year since 2020, according to The Australian Business Review and The Australian Financial Review.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 14.676697622609918,
+            "ascendant": 1
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 53.19481845641999,
+                "cusp_degree": 23.194818456419988,
+                "motion_speed": -0.0042221647053066165,
+                "zodiac": 2,
+                "house": 2,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 296.65588981249476,
+                "cusp_degree": 26.655889812494763,
+                "motion_speed": 1.0123371340852325,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 11.089435625529637,
+                "cusp_degree": 11.089435625529637,
+                "motion_speed": 14.278718586561366,
+                "zodiac": 1,
+                "house": 1,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 299.1021276425006,
+                "cusp_degree": 29.10212764250059,
+                "motion_speed": 1.2540713355658135,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 216.42407441341732,
+                "cusp_degree": 6.4240744134173156,
+                "motion_speed": 0.5581368004527303,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 313.69885871479215,
+                "cusp_degree": 13.698858714792152,
+                "motion_speed": 1.4466220421074354,
+                "zodiac": 11,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 196.07497291234498,
+                "cusp_degree": 16.074972912344975,
+                "motion_speed": 0.014064898237788637,
+                "zodiac": 7,
+                "house": 7,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 270.50835082678054,
+                "cusp_degree": 0.5083508267805428,
+                "motion_speed": -0.024674202700341347,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 269.4575497174243,
+                "cusp_degree": 29.457549717424286,
+                "motion_speed": -0.05299201572905821,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 89.45754971742429,
+                "motion_speed": -0.05299201572905821,
+                "cusp_degree": 29.457549717424286,
+                "zodiac": 3,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 90.50835082678054,
+                "motion_speed": -0.024674202700341347,
+                "cusp_degree": 0.5083508267805428,
+                "zodiac": 4,
+                "house": 4,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1954-02-09",
+        "latitude": -31.95224,
+        "longitude": 115.8614,
+        "time_zone": "Australia/Perth",
+        "offset": 8,
+        "julday": 2434782.5,
+        "solar_longitude": 296.48716064063905,
+        "lunar_longitude": 8.706389764998816,
+        "lunar_latitude": 5.177458645667336,
+        "sunrise": [
+            2434782.744807783,
+            [
+                5,
+                52,
+                31
+            ],
+            [
+                1954,
+                2,
+                9,
+                5.875386793166399
+            ]
+        ],
+        "sunset": [
+            2434783.2977060676,
+            [
+                19,
+                8,
+                42
+            ],
+            [
+                1954,
+                2,
+                9,
+                19.14494562149048
+            ]
+        ],
+        "moonrise": [
+            2434782.987556649,
+            [
+                11,
+                42,
+                5
+            ],
+            [
+                1954,
+                2,
+                9,
+                11.701359573751688
+            ]
+        ],
+        "moonset": [
+            2434783.4546151217,
+            [
+                22,
+                54,
+                39
+            ],
+            [
+                1954,
+                2,
+                9,
+                22.910762920975685
+            ]
+        ],
+        "tithi": [
+            7,
+            [
+                27,
+                15,
+                48
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Bhadrapada",
+            26,
+            [
+                9,
+                58,
+                23
+            ]
+        ],
+        "yoga": [
+            "Shukla",
+            23
+        ],
+        "karana": [
+            12,
+            -3.4694713552891585
+        ],
+        "vaara": "Mangalvara",
+        "lunar_phase": 72.21922912435974,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1846317,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 27,
+        "day_duration": [
+            13.26955882832408,
+            [
+                13,
+                16,
+                10
+            ]
+        ]
+    }
+}

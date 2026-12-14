@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Prakash Raj",
+        "title": "Actor, Activist, Cinema Producer, Cinema Director",
+        "year": 1965,
+        "month": 3,
+        "day": 26,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 13.44189,
+        "longitude": 79.55314,
+        "location": "Puttur",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["activist", "cinema-producer", "cinema-director", "actor"],
+        "advanced": "state repression, legal issues, detention",
+        "about": "</p><p>Prakash Raj (born Prakash Rai; 26 March 1965) is an Indian actor, film director, producer, television presenter, and politician. Known for his works in Tamil, Telugu, Kannada, Malayalam, Hindi and English-language films. he is the recipient of several accolades, including five National Film Awards, eight Nandi Awards, eight Tamil Nadu State Film Awards, six Filmfare Awards South, four SIIMA Awards, three CineMAA Awards, and three Vijay Awards. Apart from his native language Kannada, Raj's fluency in Tamil, Telugu, Hindi, and English has placed him among the most sought after actors in Indian cinema.</p><p>After working in stage shows and television in Kannada for a few years, Raj ventured into films. He made his debut in Tamil cinema through Duet (1994), by K. Balachander, and has since been a commercially successful film star in Tamil. In remembrance, he named his production company Duet Movies.</p><p>A polyglot, he played a variety of roles, most notably as the antagonist and, of late, as a character actor. Prakash, as an actor has won a National Film Award for Best Supporting Actor in 1997 for Mani Ratnam's Iruvar, a National Film Award – Special Mention for the Telugu film Antahpuram, directed by Krishna Vamsi in 1998 and a National Film Award for Best Actor in 2007 for his role in Kanchivaram, a Tamil film directed by Priyadarshan.</p><p>As a producer, he has won a National Film Award for Best Feature Film in Kannada for Puttakkana Highway, directed by his long-time theatre friend B. Suresha in 2011. Prakash was also the host of Neengalum Vellalam Oru Kodi during the show's second season.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 72.56309044092924,
+            "ascendant": 3
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 30.94858059323207,
+                "cusp_degree": 0.9485805932320694,
+                "motion_speed": 0.19175256790546036,
+                "zodiac": 2,
+                "house": 12,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 342.0212301758921,
+                "cusp_degree": 12.021230175892072,
+                "motion_speed": 0.9900501511572967,
+                "zodiac": 12,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 265.0547841245872,
+                "cusp_degree": 25.054784124587172,
+                "motion_speed": 11.810838761506382,
+                "zodiac": 9,
+                "house": 7,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 337.7007705684738,
+                "cusp_degree": 7.700770568473786,
+                "motion_speed": 1.2429661109360075,
+                "zodiac": 12,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 139.23550075857605,
+                "cusp_degree": 19.235500758576052,
+                "motion_speed": -0.3074127541640472,
+                "zodiac": 5,
+                "house": 3,
+                "motion": "R"
+            },
+            "Mercury": {
+                "degree": 359.1871065486938,
+                "cusp_degree": 29.187106548693805,
+                "motion_speed": 0.4220706705768733,
+                "zodiac": 12,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 317.55877757063007,
+                "cusp_degree": 17.55877757063007,
+                "motion_speed": 0.11485291438818532,
+                "zodiac": 11,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 53.41008199149386,
+                "cusp_degree": 23.41008199149386,
+                "motion_speed": -0.02774632823631809,
+                "zodiac": 2,
+                "house": 12,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 54.1453241860034,
+                "cusp_degree": 24.1453241860034,
+                "motion_speed": -0.05299203809534406,
+                "zodiac": 2,
+                "house": 12,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 234.1453241860034,
+                "motion_speed": -0.05299203809534406,
+                "cusp_degree": 24.145324186003393,
+                "zodiac": 8,
+                "house": 6,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 233.41008199149385,
+                "motion_speed": -0.02774632823631809,
+                "cusp_degree": 23.410081991493854,
+                "zodiac": 8,
+                "house": 6,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1965-03-26",
+        "latitude": 13.44189,
+        "longitude": 79.55314,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2438845.5,
+        "solar_longitude": 341.7530735938917,
+        "lunar_longitude": 261.85687191818124,
+        "lunar_latitude": -2.417531069528133,
+        "sunrise": [
+            2438845.7609057743,
+            [
+                6,
+                15,
+                42
+            ],
+            [
+                1965,
+                3,
+                26,
+                6.261738583445549
+            ]
+        ],
+        "sunset": [
+            2438846.263650024,
+            [
+                18,
+                19,
+                39
+            ],
+            [
+                1965,
+                3,
+                26,
+                18.327600572258234
+            ]
+        ],
+        "moonrise": [
+            2438845.5554460343,
+            [
+                1,
+                19,
+                51
+            ],
+            [
+                1965,
+                3,
+                26,
+                1.3307048231363297
+            ]
+        ],
+        "moonset": [
+            2438846.039692368,
+            [
+                12,
+                57,
+                9
+            ],
+            [
+                1965,
+                3,
+                26,
+                12.952616829425097
+            ]
+        ],
+        "tithi": [
+            24,
+            [
+                23,
+                45,
+                52
+            ]
+        ],
+        "nakshatra": [
+            "Jyeshtha",
+            18,
+            [
+                8,
+                34,
+                44
+            ]
+        ],
+        "yoga": [
+            "Parigha",
+            18
+        ],
+        "karana": [
+            47,
+            -0.9261314049479097
+        ],
+        "vaara": "Shukrvara",
+        "lunar_phase": 280.1037983242895,
+        "masa": [
+            "Phalguna",
+            12,
+            false
+        ],
+        "ahargana": 1850380,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 38,
+        "day_duration": [
+            12.065861988812685,
+            [
+                12,
+                3,
+                57
+            ]
+        ]
+    }
+}

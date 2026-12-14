@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Vineeta Singh",
+        "title": "Businessperson",
+        "year": 1983,
+        "month": 8,
+        "day": 6,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 22.55251,
+        "longitude": 72.9552,
+        "location": "Anand",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["businessperson"],
+        "advanced": "failed, riches-to-rags",
+        "about": "Vineeta Singh (born 1983) is an Indian entrepreneur and CEO, co-founder of Sugar Cosmetics. She has been a Shark (i.e. judge/investor) on the business reality TV show Shark Tank India since the show started airing on SonyLIV in 2021."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 188.1271944656741,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 217.5426141783115,
+                "cusp_degree": 7.54261417831151,
+                "motion_speed": 0.024214052898328838,
+                "zodiac": 8,
+                "house": 2,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 109.62004401638855,
+                "cusp_degree": 19.620044016388547,
+                "motion_speed": 0.9581377364874823,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 73.89287811999128,
+                "cusp_degree": 13.89287811999128,
+                "motion_speed": 14.688928208777087,
+                "zodiac": 3,
+                "house": 9,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 135.75682064661498,
+                "cusp_degree": 15.756820646614983,
+                "motion_speed": -0.09513176934746574,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            },
+            "Mars": {
+                "degree": 91.55204770372268,
+                "cusp_degree": 1.5520477037226783,
+                "motion_speed": 0.6511931292893984,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 133.6439463976392,
+                "cusp_degree": 13.643946397639212,
+                "motion_speed": 1.4309120798515513,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 185.13021535768578,
+                "cusp_degree": 5.130215357685785,
+                "motion_speed": 0.05614621539710358,
+                "zodiac": 7,
+                "house": 1,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 60.459287656877834,
+                "cusp_degree": 0.4592876568778337,
+                "motion_speed": -0.02723342338960885,
+                "zodiac": 3,
+                "house": 9,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 58.727718815343586,
+                "cusp_degree": 28.727718815343586,
+                "motion_speed": -0.052992036947066605,
+                "zodiac": 2,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 238.7277188153436,
+                "motion_speed": -0.052992036947066605,
+                "cusp_degree": 28.727718815343593,
+                "zodiac": 8,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 240.45928765687785,
+                "motion_speed": -0.02723342338960885,
+                "cusp_degree": 0.4592876568778479,
+                "zodiac": 9,
+                "house": 3,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1983-08-06",
+        "latitude": 22.55251,
+        "longitude": 72.9552,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2445552.5,
+        "solar_longitude": 109.36056059134064,
+        "lunar_longitude": 69.92932651042196,
+        "lunar_latitude": 0.8458776634851628,
+        "sunrise": [
+            2445552.760487075,
+            [
+                6,
+                15,
+                6
+            ],
+            [
+                1983,
+                8,
+                6,
+                6.251689799129963
+            ]
+        ],
+        "sunset": [
+            2445553.3005578,
+            [
+                19,
+                12,
+                48
+            ],
+            [
+                1983,
+                8,
+                6,
+                19.213387202471495
+            ]
+        ],
+        "moonrise": [
+            2445552.632321832,
+            [
+                3,
+                10,
+                33
+            ],
+            [
+                1983,
+                8,
+                6,
+                3.1757239624857903
+            ]
+        ],
+        "moonset": [
+            2445553.213466474,
+            [
+                17,
+                7,
+                24
+            ],
+            [
+                1983,
+                8,
+                6,
+                17.123195372521877
+            ]
+        ],
+        "tithi": [
+            27,
+            [
+                12,
+                16,
+                9
+            ]
+        ],
+        "nakshatra": [
+            "Rohini",
+            4,
+            [
+                16,
+                59,
+                59
+            ]
+        ],
+        "yoga": [
+            "Harshana",
+            13
+        ],
+        "karana": [
+            54,
+            -0.13079332222844187
+        ],
+        "vaara": "Shanivara",
+        "lunar_phase": 320.56876591908133,
+        "masa": [
+            "Shravana",
+            5,
+            true
+        ],
+        "ahargana": 1857087,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 56,
+        "day_duration": [
+            12.961697403341532,
+            [
+                12,
+                57,
+                42
+            ]
+        ]
+    }
+}

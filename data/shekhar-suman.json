@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Shekhar Suman",
+        "title": "Actor, TV Presenter",
+        "year": 1960,
+        "month": 6,
+        "day": 14,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 25.59408,
+        "longitude": 85.13563,
+        "location": "Patna",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["tv-presenter", "actor"],
+        "advanced": "",
+        "about": "<p>Shekhar Suman (born 7 December 1962) is an Indian actor, anchor, producer, director, and singer working in the Hindi cinema.</p><p>Shekhar Suman belongs to a Bihari Ambastha Kayastha family.</p><p>He married Alka Suman on 4 May 1983. Their younger son, Adhyayan Suman, is a Bollywood actor. Their elder son, Aayush, died of a heart ailment at age 11 on 3 April 1995</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 152.3589493023162,
+            "ascendant": 6
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 246.17337583412677,
+                "cusp_degree": 6.173375834126773,
+                "motion_speed": -0.1261929108760078,
+                "zodiac": 9,
+                "house": 4,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 59.886763661926636,
+                "cusp_degree": 29.886763661926636,
+                "motion_speed": 0.9548726985477636,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 305.65917459089616,
+                "cusp_degree": 5.659174590896157,
+                "motion_speed": 13.996861488603665,
+                "zodiac": 11,
+                "house": 6,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 57.58366724568939,
+                "cusp_degree": 27.58366724568939,
+                "motion_speed": 1.2278949780174815,
+                "zodiac": 2,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 2.213992259673511,
+                "cusp_degree": 2.213992259673511,
+                "motion_speed": 0.7370601729441943,
+                "zodiac": 1,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 83.99060646436966,
+                "cusp_degree": 23.990606464369662,
+                "motion_speed": 1.2414909056804222,
+                "zodiac": 3,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 263.443644488049,
+                "cusp_degree": 23.443644488049017,
+                "motion_speed": -0.06405315600539718,
+                "zodiac": 9,
+                "house": 4,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 146.36858584496653,
+                "cusp_degree": 26.368585844966532,
+                "motion_speed": -0.028784321740426538,
+                "zodiac": 5,
+                "house": 12,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 146.6694412542999,
+                "cusp_degree": 26.669441254299898,
+                "motion_speed": -0.05299207582241449,
+                "zodiac": 5,
+                "house": 12,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 326.6694412542999,
+                "motion_speed": -0.05299207582241449,
+                "cusp_degree": 26.669441254299898,
+                "zodiac": 11,
+                "house": 6,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 326.36858584496656,
+                "motion_speed": -0.028784321740426538,
+                "cusp_degree": 26.36858584496656,
+                "zodiac": 11,
+                "house": 6,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1960-06-14",
+        "latitude": 25.59408,
+        "longitude": 85.13563,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2437099.5,
+        "solar_longitude": 59.628148837978436,
+        "lunar_longitude": 301.85159879082653,
+        "lunar_latitude": 2.094034212433905,
+        "sunrise": [
+            2437099.7097179573,
+            [
+                5,
+                1,
+                60
+            ],
+            [
+                1960,
+                6,
+                14,
+                5.033230975270271
+            ]
+        ],
+        "sunset": [
+            2437100.275828675,
+            [
+                18,
+                37,
+                12
+            ],
+            [
+                1960,
+                6,
+                14,
+                18.619888197630644
+            ]
+        ],
+        "moonrise": [
+            2437100.461547205,
+            [
+                23,
+                4,
+                38
+            ],
+            [
+                1960,
+                6,
+                14,
+                23.077132925391197
+            ]
+        ],
+        "moonset": [
+            2437099.913465552,
+            [
+                9,
+                55,
+                23
+            ],
+            [
+                1960,
+                6,
+                14,
+                9.923173248767853
+            ]
+        ],
+        "tithi": [
+            21,
+            [
+                23,
+                4,
+                41
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Ashadha",
+            21,
+            [
+                7,
+                58,
+                26
+            ]
+        ],
+        "yoga": [
+            "Vishkumbha",
+            0
+        ],
+        "karana": [
+            40,
+            -4.9744937094411625
+        ],
+        "vaara": "Mangalvara",
+        "lunar_phase": 242.22344995284809,
+        "masa": [
+            "Jyeshtha",
+            3,
+            false
+        ],
+        "ahargana": 1848634,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 33,
+        "day_duration": [
+            13.586657222360373,
+            [
+                13,
+                35,
+                12
+            ]
+        ]
+    }
+}

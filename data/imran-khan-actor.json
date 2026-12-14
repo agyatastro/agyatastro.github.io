@@ -1,0 +1,232 @@
+{
+    "request": {
+        "name": "Imran Khan",
+        "title": "Actor",
+        "year": 1983,
+        "month": 1,
+        "day": 13,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 43.07305,
+        "longitude": -89.40123,
+        "location": "Madison",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["actor"],
+        "advanced": "marriage, divorce, legal issues, detention, deportation",
+        "about": "<p>Imran Khan (né Pal) (Hindustani pronunciation: [ɪmˈɾaːn ˈxaːn]; born 13 January 1983) is an American actor and director of Indian origin, known for his work in Hindi-language films. He has received several accolades, including a Filmfare Award, and is known for his work across a range of film genres.</p><p>The nephew of actor Aamir Khan and director-producer Mansoor Khan, and the grandson of director-producer Nasir Hussain Khan appeared as a child artist in the films Qayamat Se Qayamat Tak (1988) and Jo Jeeta Wohi Sikandar (1992). He subsequently pursued filmmaking and method acting at the New York Film Academy. He made his adult acting debut in 2008 with the romantic comedy Jaane Tu... Ya Jaane Na, which was a critical and commercial success. His performance in the film won him the Filmfare Award for Best Male Debut. After the failure of his next two films, Khan was initially written off by the media, calling him a \"one-film wonder\". He then starred in a number of commercially successful romantic comedies such as I Hate Luv Storys (2010), Mere Brother Ki Dulhan (2011) and Ek Main Aur Ekk Tu (2012), and the action comedy thriller Delhi Belly (2011). This was followed by a series of box-office flops and a hiatus.</p><p>Apart from acting in films, Khan is a social activist and has written columns for the Hindustan Times. He is a supporter of PETA, having appeared in events organised for the group. He has since directed the documentary short film Mission Mars: Keep Walking India (2018).</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 16.340003858088846,
+            "ascendant": 1
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 219.9520150865305,
+                "cusp_degree": 9.952015086530508,
+                "motion_speed": 0.1789736917398679,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 269.3703097171682,
+                "cusp_degree": 29.370309717168197,
+                "motion_speed": 1.0190719182580583,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 264.3815029438656,
+                "cusp_degree": 24.3815029438656,
+                "motion_speed": 11.790426872422769,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 286.4112662704608,
+                "cusp_degree": 16.41126627046083,
+                "motion_speed": 1.2523028139151395,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 303.4003980497476,
+                "cusp_degree": 3.4003980497475936,
+                "motion_speed": 0.7856939275072021,
+                "zodiac": 11,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 274.8154219597175,
+                "cusp_degree": 4.815421959717526,
+                "motion_speed": -1.1646599591796434,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 190.05540711075423,
+                "cusp_degree": 10.055407110754231,
+                "motion_speed": 0.050585509105964106,
+                "zodiac": 7,
+                "house": 7,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 70.67807064018552,
+                "cusp_degree": 10.678070640185524,
+                "motion_speed": -0.019773474297592318,
+                "zodiac": 3,
+                "house": 3,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 69.56569296234883,
+                "cusp_degree": 9.565692962348834,
+                "motion_speed": -0.05299203749493515,
+                "zodiac": 3,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 249.56569296234883,
+                "motion_speed": -0.05299203749493515,
+                "cusp_degree": 9.565692962348834,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 250.67807064018552,
+                "motion_speed": -0.019773474297592318,
+                "cusp_degree": 10.678070640185524,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1983-01-13",
+        "latitude": 43.07305,
+        "longitude": -89.40123,
+        "time_zone": "America/Chicago",
+        "offset": -6,
+        "julday": 2445347.5,
+        "solar_longitude": 268.6059790190268,
+        "lunar_longitude": 255.53564547037598,
+        "lunar_latitude": -0.44609655555648164,
+        "sunrise": [
+            2445347.8143763966,
+            [
+                7,
+                32,
+                42
+            ],
+            [
+                1983,
+                1,
+                13,
+                7.545033518224955
+            ]
+        ],
+        "sunset": [
+            2445348.194542537,
+            [
+                16,
+                40,
+                8
+            ],
+            [
+                1983,
+                1,
+                13,
+                16.669020887464285
+            ]
+        ],
+        "moonrise": [
+            2445347.7963595623,
+            [
+                7,
+                6,
+                45
+            ],
+            [
+                1983,
+                1,
+                13,
+                7.112629495561123
+            ]
+        ],
+        "moonset": [
+            2445348.184098997,
+            [
+                16,
+                25,
+                6
+            ],
+            [
+                1983,
+                1,
+                13,
+                16.418375931680202
+            ]
+        ],
+        "tithi": [
+            29,
+            [
+                9,
+                55,
+                47
+            ],
+            30,
+            [
+                36,
+                39,
+                21
+            ]
+        ],
+        "nakshatra": [
+            "Jyeshtha",
+            18,
+            [
+                10,
+                27,
+                1
+            ]
+        ],
+        "yoga": [
+            "Vyaghata",
+            12
+        ],
+        "karana": [
+            58,
+            -2.3182732502398835
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 346.9296664513492,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1856882,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 56,
+        "day_duration": [
+            9.12398736923933,
+            [
+                9,
+                7,
+                26
+            ]
+        ]
+    }
+}

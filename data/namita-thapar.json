@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Namita Thapar",
+        "title": "Businessperson",
+        "year": 1977,
+        "month": 3,
+        "day": 21,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 18.51957,
+        "longitude": 73.85535,
+        "location": "Pune",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["businessperson"],
+        "advanced": "failed career, riches-to-rags",
+        "about": "Namita Thapar (née Mehta; born 21 March 1977) is an Indian entrepreneur, business executive, and angel investor. She is the Executive director of Emcure Pharmaceuticals. She has also been an investor in Shark Tank India investing in over 100 companies. She is also the founder of Thapar Entrepreneur Academy."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 64.96146825280373,
+            "ascendant": 3
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 33.97155303150559,
+                "cusp_degree": 3.971553031505593,
+                "motion_speed": 0.1753046229695099,
+                "zodiac": 2,
+                "house": 12,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 336.9891733635041,
+                "cusp_degree": 6.989173363504108,
+                "motion_speed": 0.9932098611143271,
+                "zodiac": 12,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 354.0447369579359,
+                "cusp_degree": 24.044736957935925,
+                "motion_speed": 12.217235081068315,
+                "zodiac": 12,
+                "house": 10,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 0.47399146181321716,
+                "cusp_degree": 0.47399146181321716,
+                "motion_speed": -0.2118566227847842,
+                "zodiac": 1,
+                "house": 11,
+                "motion": "R"
+            },
+            "Mars": {
+                "degree": 307.3760724750961,
+                "cusp_degree": 7.376072475096123,
+                "motion_speed": 0.7807050206603979,
+                "zodiac": 11,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 342.0173064762466,
+                "cusp_degree": 12.017306476246574,
+                "motion_speed": 2.0130471964576926,
+                "zodiac": 12,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 106.80383309490655,
+                "cusp_degree": 16.80383309490655,
+                "motion_speed": -0.03705435247454972,
+                "zodiac": 4,
+                "house": 2,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 180.81276233447994,
+                "cusp_degree": 0.8127623344799417,
+                "motion_speed": -0.011026041544124569,
+                "zodiac": 7,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 182.14616364441997,
+                "cusp_degree": 2.146163644419971,
+                "motion_speed": -0.052992026554377535,
+                "zodiac": 7,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 2.146163644419971,
+                "motion_speed": -0.052992026554377535,
+                "cusp_degree": 2.146163644419971,
+                "zodiac": 1,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 0.8127623344799417,
+                "motion_speed": -0.011026041544124569,
+                "cusp_degree": 0.8127623344799417,
+                "zodiac": 1,
+                "house": 11,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1977-03-21",
+        "latitude": 18.51957,
+        "longitude": 73.85535,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2443223.5,
+        "solar_longitude": 336.7201576462147,
+        "lunar_longitude": 350.7286044458605,
+        "lunar_latitude": 0.9220096620787648,
+        "sunrise": [
+            2443223.7790018423,
+            [
+                6,
+                41,
+                46
+            ],
+            [
+                1977,
+                3,
+                21,
+                6.696044214069843
+            ]
+        ],
+        "sunset": [
+            2443224.2793119717,
+            [
+                18,
+                42,
+                13
+            ],
+            [
+                1977,
+                3,
+                21,
+                18.70348732173443
+            ]
+        ],
+        "moonrise": [
+            2443223.811691063,
+            [
+                7,
+                28,
+                50
+            ],
+            [
+                1977,
+                3,
+                21,
+                7.480585511773825
+            ]
+        ],
+        "moonset": [
+            2443224.3405182925,
+            [
+                20,
+                10,
+                21
+            ],
+            [
+                1977,
+                3,
+                21,
+                20.172439020127058
+            ]
+        ],
+        "tithi": [
+            2,
+            [
+                28,
+                8,
+                29
+            ]
+        ],
+        "nakshatra": [
+            "Purva Bhadrapada",
+            25,
+            [
+                17,
+                33,
+                52
+            ]
+        ],
+        "yoga": [
+            "Brahma",
+            24
+        ],
+        "karana": [
+            2,
+            -5.147240852177845
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 14.00844679964581,
+        "masa": [
+            "Phalguna",
+            12,
+            false
+        ],
+        "ahargana": 1854758,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 50,
+        "day_duration": [
+            12.007443107664585,
+            [
+                12,
+                0,
+                27
+            ]
+        ]
+    }
+}

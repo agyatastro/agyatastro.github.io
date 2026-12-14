@@ -13,6 +13,7 @@
         "location": "Hyderabad",
         "gender": "female",
         "agyat_rating": "AX",
+        "related": ["y-s-r-family","politician"],
         "about": "<p>Yeduguri Sandinti Sharmila Reddy (born 17 December 1980), commonly referred to as Y. S. Sharmila, is an Indian politician serving as 24th and current president of the Andhra Pradesh Congress Committee, a unit of Indian National Congress political party. She is the younger sister of Y. S. Jagan Mohan Reddy and the daughter of Y. S. Rajasekhara Reddy and Y. S. Vijayamma.</p><p>Sharmila was born into a Reddy political-business family to Y. S. Rajasekhara Reddy and Vijayamma in Hyderabad. She second married Morusupalli Anil Kumar in 1995. Kumar, born into a Hindu Brahmin family in Telangana, converted to Christianity and now leads Anil World Evangelism. The couple have two children – a son and a daughter and resides in Hyderabad.</p>"
     },
     "response": {

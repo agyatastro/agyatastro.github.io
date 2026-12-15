@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "Ileana DCruz",
+        "title": "Actor",
+        "year": 1987,
+        "month": 11,
+        "day": 1,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["actor"],
+        "advanced": "career fluctuation",
+        "about": "</p><p>Ileana D'Cruz (born 1 November 1986) is an Indian-born Portuguese actress who primarily appears in Hindi and Telugu films. She is the recipient of several accolades including a Filmfare Award and a Filmfare Awards South.</p><p>D'Cruz made her screen debut in 2006 with the Telugu-language romantic-drama film Devadasu, a commercial success, which won her the Filmfare Award for Best Female Debut - South. D'Cruz established herself as a leading actress in Telugu cinema with successful films including Pokiri (2006), Jalsa (2008), Kick (2009), and Julayi (2012). She also starred in the Tamil film Nanban (2012), which was a commercial success. D'Cruz expanded to Hindi cinema in 2012 with Anurag Basu's comedy-drama Barfi!, for which she won the Filmfare Award for Best Female Debut. She then played the leading lady in the box office successes—romantic comedy Main Tera Hero (2014), and the crime thrillers Rustom (2016) and Raid (2018).</p><p>In addition to her acting career, D'Cruz is a prominent celebrity endorser for brands and products. D'Cruz is married to Michael Dolan, with whom she has two sons.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 267.05933893934184,
+            "ascendant": 9
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 359.18459663434027,
+                "cusp_degree": 29.184596634340267,
+                "motion_speed": -0.12528683810869573,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 194.61116630292113,
+                "cusp_degree": 14.611166302921134,
+                "motion_speed": 1.0000687582210892,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 318.15971225914353,
+                "cusp_degree": 18.159712259143532,
+                "motion_speed": 14.0501684084939,
+                "zodiac": 11,
+                "house": 3,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 212.96546132069244,
+                "cusp_degree": 2.965461320692441,
+                "motion_speed": 1.2448209245222508,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 171.44081934272577,
+                "cusp_degree": 21.440819342725774,
+                "motion_speed": 0.6473132910563271,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 186.1332632961385,
+                "cusp_degree": 6.1332632961384945,
+                "motion_speed": -0.9303659012414146,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 234.89166670155953,
+                "cusp_degree": 24.89166670155953,
+                "motion_speed": 0.0992124128615694,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 338.259165449036,
+                "cusp_degree": 8.259165449036004,
+                "motion_speed": 0.023846104416375337,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 336.6960615701266,
+                "cusp_degree": 6.696061570126574,
+                "motion_speed": -0.05299202454479225,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 156.69606157012663,
+                "motion_speed": -0.05299202454479225,
+                "cusp_degree": 6.696061570126631,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 158.259165449036,
+                "motion_speed": 0.023846104416375337,
+                "cusp_degree": 8.259165449036004,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1987-11-01",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2447100.5,
+        "solar_longitude": 194.3403306626083,
+        "lunar_longitude": 314.35155225118575,
+        "lunar_latitude": -2.1111071934874412,
+        "sunrise": [
+            2447100.7792916764,
+            [
+                6,
+                42,
+                11
+            ],
+            [
+                1987,
+                11,
+                1,
+                6.703000232577324
+            ]
+        ],
+        "sunset": [
+            2447101.2512343577,
+            [
+                18,
+                1,
+                47
+            ],
+            [
+                1987,
+                11,
+                1,
+                18.029624585062265
+            ]
+        ],
+        "moonrise": [
+            2447101.1295747254,
+            [
+                15,
+                6,
+                35
+            ],
+            [
+                1987,
+                11,
+                1,
+                15.109793409705162
+            ]
+        ],
+        "moonset": [
+            2447100.5963905263,
+            [
+                2,
+                18,
+                48
+            ],
+            [
+                1987,
+                11,
+                1,
+                2.313372630625963
+            ]
+        ],
+        "tithi": [
+            11,
+            [
+                28,
+                47,
+                16
+            ]
+        ],
+        "nakshatra": [
+            "Shravana",
+            22,
+            [
+                10,
+                3,
+                16
+            ]
+        ],
+        "yoga": [
+            "Dhruva",
+            11
+        ],
+        "karana": [
+            20,
+            -3.6589250563559403
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 120.01122158857746,
+        "masa": [
+            "Ashwin",
+            7,
+            false
+        ],
+        "ahargana": 1858635,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 0,
+        "day_duration": [
+            11.326624352484941,
+            [
+                11,
+                19,
+                36
+            ]
+        ]
+    }
+}

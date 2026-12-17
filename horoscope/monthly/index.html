@@ -73,31 +73,48 @@
 </div>
 
 
-					<div class="sidebar-widget card border-0 mb-3">
-  <img loading="lazy" src="/images/blog/agyat-card.webp" alt="Blog Author - Best Astrologer in India | Agyat Astrology:Blog" class="img-fluid">
-  <div class="card-body p-4 text-center">
-    <h5 class="mb-0 mt-4">Tathya Saini - Lead Researcher</h5>
-    <p>Best Astrology Service with MoneyBack Guarantee**</p>
+					<aside class="sidebar-widget card border-0 mb-3 blog-author-card">
+  <img loading="lazy" src="/images/blog/agyat-card.webp" alt="Tathya Saini, Lead Researcher at Agyat Astrology" class="img-fluid blog-author-card__image">
+  <div class="card-body blog-author-card__body">
+    <span class="blog-author-card__eyebrow">Agyat Astrology · Research-led guidance</span>
+    <h5 class="blog-author-card__name">Tathya Saini</h5>
+    <p class="blog-author-card__title">Lead Researcher</p>
 
-    <ul class="list-inline author-socials">
-      <li class="list-inline-item mr-3">
-        <a href="#"><i class="fab fa-facebook-f text-muted"></i></a>
-      </li>
-      <li class="list-inline-item mr-3">
-        <a href="#"><i class="fab fa-twitter text-muted"></i></a>
-      </li>
-      <li class="list-inline-item mr-3">
-        <a href="#"><i class="fab fa-linkedin-in text-muted"></i></a>
-      </li>
-      <li class="list-inline-item mr-3">
-        <a href="#"><i class="fab fa-pinterest text-muted"></i></a>
-      </li>
-      <li class="list-inline-item mr-3">
-        <a href="#"><i class="fab fa-behance text-muted"></i></a>
-      </li>
-    </ul>
+    <div class="blog-author-card__promise">
+      <span class="blog-author-card__promise-label"><i class="fas fa-shield-alt" aria-hidden="true"></i> The Agyat Promise</span>
+      <p>Proof before predictions. Eligible Premium Consultations begin with past-event verification; if the match is not right, a refund is offered under the service terms.</p>
+    </div>
+
+    <nav class="blog-author-card__services" aria-label="Explore Agyat consultation services">
+      <a class="blog-author-card__service blog-author-card__service--featured" href="/services/premium-consultation/">
+        <span><strong>Premium Consultation</strong><small>In-depth guidance, grounded in verification</small></span>
+        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      <a class="blog-author-card__service" href="/services/quick-consult/">
+        <span><strong>Quick Consult</strong><small>A focused conversation for timely clarity</small></span>
+        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      <a class="blog-author-card__service" href="/services/vaastu-visit-consultation/">
+        <span><strong>Vaastu Visit</strong><small>Practical guidance for your space</small></span>
+        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+      <a class="blog-author-card__service" id="author-focused-consultation" href="/services/consultation-one-area/">
+        <span><strong>Focused Consultation</strong><small>Explore guidance for one area of life</small></span>
+        <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      </a>
+    </nav>
   </div>
-</div>
+</aside>
+<script>
+  (function () {
+    var areas = ['marriage', 'career', 'health', 'property', 'legal', 'varshphal'];
+    var area = areas[Math.floor(Math.random() * areas.length)];
+    var link = document.getElementById('author-focused-consultation');
+    if (!link) return;
+    link.href = '/services/consultation-one-area/' + area + '/';
+    link.querySelector('small').textContent = 'Explore a focused consultation for ' + area + '.';
+  })();
+</script>
 
 
 					<div class="sidebar-widget latest-post card border-0 p-4 mb-3">

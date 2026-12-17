@@ -1,0 +1,226 @@
+{
+    "request": {
+        "name": "A. M. Naik",
+        "title": "Businessperson L&T",
+        "year": 1942,
+        "month": 6,
+        "day": 9,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 20.94237,
+        "longitude": 72.92467,
+        "location": "Navsari",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "dod": "16/12/2026",
+        "related": ["businessperson"],
+        "about": "<p>Anil Manibhai Naik (9 June 1942 – 16 December 2026) was an Indian industrialist and philanthropist, who was the chairman of Larsen & Toubro,[1] an Indian engineering conglomerate, and a chairman of the National Skill Development Corporation.</p><p>Naik was awarded the Padma Bhushan, India's third-highest civilian award, in 2009. In 2019, he was awarded the Padma Vibhushan, India's 2nd highest civilian award. Naik was also the recipient of the 'Economic Times - Business Leader of the Year Award, for the year 2008</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 135.9333725020253,
+            "ascendant": 5
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 66.6838951608852,
+                "cusp_degree": 6.6838951608852,
+                "motion_speed": 0.22620786421100467,
+                "zodiac": 3,
+                "house": 11,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 54.73787777078606,
+                "cusp_degree": 24.737877770786064,
+                "motion_speed": 0.9564533009057751,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 4.0296210723176555,
+                "cusp_degree": 4.0296210723176555,
+                "motion_speed": 12.193805545823446,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 15.262591227703243,
+                "cusp_degree": 15.262591227703243,
+                "motion_speed": 1.1513950675872657,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 93.92950522282784,
+                "cusp_degree": 3.929505222827842,
+                "motion_speed": 0.6166245114735984,
+                "zodiac": 4,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 60.135986172072556,
+                "cusp_degree": 0.13598617207255614,
+                "motion_speed": -0.5070956348921708,
+                "zodiac": 3,
+                "house": 11,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 40.99864920693371,
+                "cusp_degree": 10.998649206933713,
+                "motion_speed": 0.12709358871312415,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 135.12681450279692,
+                "cusp_degree": 15.126814502796918,
+                "motion_speed": -0.107677257423984,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 135.35719190141526,
+                "cusp_degree": 15.357191901415263,
+                "motion_speed": -0.052992060080389154,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 315.35719190141526,
+                "motion_speed": -0.052992060080389154,
+                "cusp_degree": 15.357191901415263,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 315.12681450279695,
+                "motion_speed": -0.107677257423984,
+                "cusp_degree": 15.126814502796947,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1942-06-09",
+        "latitude": 20.94237,
+        "longitude": 72.92467,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2430519.5,
+        "solar_longitude": 54.47883240783947,
+        "lunar_longitude": 0.7209190314751012,
+        "lunar_latitude": -3.5934163905245855,
+        "sunrise": [
+            2430519.7500212914,
+            [
+                6,
+                0,
+                2
+            ],
+            [
+                1942,
+                6,
+                9,
+                6.00051099434495
+            ]
+        ],
+        "sunset": [
+            2430520.3017436257,
+            [
+                19,
+                14,
+                31
+            ],
+            [
+                1942,
+                6,
+                9,
+                19.2418470159173
+            ]
+        ],
+        "moonrise": [
+            2430519.6118176016,
+            [
+                2,
+                41,
+                1
+            ],
+            [
+                1942,
+                6,
+                9,
+                2.6836224384605885
+            ]
+        ],
+        "moonset": [
+            2430520.1488372884,
+            [
+                15,
+                34,
+                20
+            ],
+            [
+                1942,
+                6,
+                9,
+                15.572094921022654
+            ]
+        ],
+        "tithi": [
+            26,
+            [
+                18,
+                17,
+                54
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Bhadrapada",
+            26,
+            [
+                23,
+                13,
+                59
+            ]
+        ],
+        "yoga": [
+            "Sobhana",
+            4
+        ],
+        "karana": [
+            51,
+            -3.0578347605768954
+        ],
+        "vaara": "Mangalvara",
+        "lunar_phase": 306.2420866236356,
+        "masa": [
+            "Jyeshtha",
+            3,
+            false
+        ],
+        "ahargana": 1842054,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 15,
+        "day_duration": [
+            13.241336021572351,
+            [
+                13,
+                14,
+                29
+            ]
+        ]
+    }
+}

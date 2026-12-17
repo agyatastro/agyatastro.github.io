@@ -1,7 +1,7 @@
 {
     "request": {
         "name": "M. Karunanidhi",
-        "title": "Politician, Screenwriter",
+        "title": "Chief-Minister, Politician, Screenwriter (DMK)",
         "year": 1926,
         "month": 6,
         "day": 3,
@@ -15,6 +15,7 @@
         "agyat_rating": "AA",
         "related": [
             "Karunanidhi-family",
+            "chief-minister",
             "politician",
             "screenwriter"
         ],

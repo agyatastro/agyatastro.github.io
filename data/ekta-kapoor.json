@@ -15,6 +15,7 @@
         "gender": "female",
         "advanced": "litigation",
         "related": [
+            "jeetendra-family",
             "cinema-producer",
             "cinema-director"
         ],

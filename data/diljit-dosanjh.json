@@ -1,0 +1,238 @@
+{
+    "request": {
+        "name": "Diljit Dosanjh",
+        "title": "Singer, Actor, Cinema Producer",
+        "year": 1984,
+        "month": 2,
+        "day": 6,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 31.01887,
+        "longitude": 75.79111,
+        "location": "Dosanjh Kalan, Phillaur",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["singer", "actor", "cinema-producer"],
+        "advanced": "legal issues, rebel",
+        "about": "<p>Diljit Dosanjh (Punjabi: [d̪ɪldʒiːt̪ d̪oːsáːndʒ], born 6 January 1984) is an Indian-born American singer, actor, and film producer who works in Punjabi music as well as Punjabi and Hindi cinema. His films, including Jatt & Juliet 2 (2013), Sajjan Singh Rangroot (2018), Honsla Rakh (2021), and Jatt & Juliet 3 (2024) are among the highest grossing Punjabi films in history.</p><p>Dosanjh began his career in 2002 and gained success in Punjabi music with his albums Smile (2005) and Chocolate (2008), followed by the hit album The Next Level (2009) with Yo Yo Honey Singh. He had a cameo in the Punjabi film Mel Karade Rabba in 2010 and began to pursue acting, debuting as a leading man in The Lion of Punjab in 2011. After his breakthrough in the romantic comedy Jihne Mera Dil Luteya (2011), he established himself with Anurag Singh-directed Jatt & Juliet (2012). The actor-director duo later went on collaborate on multiple hit projects throughout the 2010s. As of 2020, he has won the PTC Award for Best Actor five times. He also starred in the National Award winning film Punjab 1984 (2014).</p><p>He made his Bollywood debut in 2016 with the crime thriller Udta Punjab, for which he earned the Filmfare Award for Best Male Debut, in addition to a nomination for the Filmfare Award for Best Supporting Actor. This was followed by Good Newwz (2019), for which he received his second nomination for the Filmfare Award for Best Supporting Actor. He has also appeared as a judge in three seasons of the reality show Rising Star. Dosanjh gained wider acclaim in Hindi cinema for playing the titular role in Imtiaz Ali's biopic Amar Singh Chamkila (2024), earning an International Emmy nomination for Best Performance by an Actor. In 2026, he was part of the ensemble in the highest grossing Indian war film Border 2.</p><p>In 2024, Dosanjh performed across the globe on his sold-out, record-breaking Dil-Luminati Tour</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 29.255737515002313,
+            "ascendant": 1
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 249.987204405968,
+                "cusp_degree": 9.987204405967987,
+                "motion_speed": 0.19527238659755103,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 293.0257188127794,
+                "cusp_degree": 23.025718812779417,
+                "motion_speed": 1.0138222914773152,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 339.5645778173796,
+                "cusp_degree": 9.564577817379586,
+                "motion_speed": 11.890463100354491,
+                "zodiac": 12,
+                "house": 12,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 260.4583541464141,
+                "cusp_degree": 20.45835414641408,
+                "motion_speed": 1.2287198394321859,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 198.98401486494348,
+                "cusp_degree": 18.984014864943475,
+                "motion_speed": 0.442127178574458,
+                "zodiac": 7,
+                "house": 7,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 272.3181227217851,
+                "cusp_degree": 2.3181227217850733,
+                "motion_speed": 1.421618488477727,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 202.46416869951068,
+                "cusp_degree": 22.46416869951068,
+                "motion_speed": 0.03138152609898479,
+                "zodiac": 7,
+                "house": 7,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 49.87273032738075,
+                "cusp_degree": 19.87273032738075,
+                "motion_speed": -0.14813952648178108,
+                "zodiac": 2,
+                "house": 2,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 48.97718544175605,
+                "cusp_degree": 18.97718544175605,
+                "motion_speed": -0.052992019848404646,
+                "zodiac": 2,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 228.97718544175603,
+                "motion_speed": -0.052992019848404646,
+                "cusp_degree": 18.977185441756035,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 229.87273032738074,
+                "motion_speed": -0.14813952648178108,
+                "cusp_degree": 19.872730327380737,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1984-02-06",
+        "latitude": 31.01887,
+        "longitude": 75.79111,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2445736.5,
+        "solar_longitude": 292.75112775329853,
+        "lunar_longitude": 336.34629987492804,
+        "lunar_latitude": -4.846083671486408,
+        "sunrise": [
+            2445736.805807555,
+            [
+                7,
+                20,
+                22
+            ],
+            [
+                1984,
+                2,
+                6,
+                7.339381322264671
+            ]
+        ],
+        "sunset": [
+            2445737.2512679566,
+            [
+                18,
+                1,
+                50
+            ],
+            [
+                1984,
+                2,
+                6,
+                18.03043095767498
+            ]
+        ],
+        "moonrise": [
+            2445736.895955296,
+            [
+                9,
+                30,
+                11
+            ],
+            [
+                1984,
+                2,
+                6,
+                9.502927098423243
+            ]
+        ],
+        "moonset": [
+            2445737.4170609456,
+            [
+                22,
+                0,
+                34
+            ],
+            [
+                1984,
+                2,
+                6,
+                22.0094626955688
+            ]
+        ],
+        "tithi": [
+            4,
+            [
+                17,
+                3,
+                29
+            ]
+        ],
+        "nakshatra": [
+            "Shatabhisha",
+            24,
+            [
+                20,
+                12,
+                28
+            ],
+            "Purva Bhadrapada",
+            [
+                46,
+                56,
+                19
+            ]
+        ],
+        "yoga": [
+            "Siddha",
+            20
+        ],
+        "karana": [
+            7,
+            -2.427787594372603,
+            8,
+            [
+                28,
+                25,
+                32
+            ]
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 43.5951721216295,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1857271,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 57,
+        "day_duration": [
+            10.691049635410309,
+            [
+                10,
+                41,
+                28
+            ]
+        ]
+    }
+}

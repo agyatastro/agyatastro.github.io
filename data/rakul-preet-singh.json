@@ -1,0 +1,237 @@
+{
+    "request": {
+        "name": "Rakul Preet Singh",
+        "title": "Actor",
+        "year": 1990,
+        "month": 10,
+        "day": 10,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 28.62137,
+        "longitude": 77.2148,
+        "location": "New Delhi",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["actor"],
+        "about": "</p><p>Rakul Preet Singh (born 10 October 1990) is an Indian actress who predominantly works in Telugu, Hindi and Tamil films. Singh is a recipient of several accolades including a SIIMA Award, in addition to four nominations at the Filmfare Awards South.</p><p>Singh started her career as a model and made her acting debut with the Kannada film Gilli (2009). Singh received Filmfare Award for Best Actress – Telugu nominations for her performance in Venkatadri Express (2013), Loukyam (2014), Nannaku Prematho (2016) and Rarandoi Veduka Chudham (2017). She then appeared in commercial successes: Pandaga Chesko (2015), Sarrainodu (2016), Dhruva (2016), Spyder (2017), Theeran Adhigaaram Ondru (2017) and Ayalaan (2024). Singh expanded to Hindi films with Yaariyan (2014). She has since appeared in De De Pyaar De (2019), Runway 34 (2022) and Doctor G (2022). She has also starred in the Hindu epic film Ramayana: Part 1 (2026).</p><p>Alongside her acting career, Singh is a celebrity endorser for several brands. She is married to actor–producer Jackky Bhagnani.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 245.93266707483954,
+            "ascendant": 9
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 105.9707121211682,
+                "cusp_degree": 15.970712121168205,
+                "motion_speed": 0.14181764433302083,
+                "zodiac": 4,
+                "house": 8,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 172.96704014517738,
+                "cusp_degree": 22.96704014517738,
+                "motion_speed": 0.9881137069435163,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 71.59543224239692,
+                "cusp_degree": 11.595432242396924,
+                "motion_speed": 14.10841344435093,
+                "zodiac": 3,
+                "house": 7,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 167.2048082229496,
+                "cusp_degree": 17.204808222949595,
+                "motion_speed": 1.2495750298593002,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 50.04279286215547,
+                "cusp_degree": 20.042792862155473,
+                "motion_speed": 0.1463583579462444,
+                "zodiac": 2,
+                "house": 6,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 164.21746014568058,
+                "cusp_degree": 14.217460145680576,
+                "motion_speed": 1.763173167787798,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 265.21268509517756,
+                "cusp_degree": 25.212685095177562,
+                "motion_speed": 0.028008155542252677,
+                "zodiac": 9,
+                "house": 1,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 280.631066419095,
+                "cusp_degree": 10.63106641909502,
+                "motion_speed": -0.019047738834416378,
+                "zodiac": 10,
+                "house": 2,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 279.7826285684752,
+                "cusp_degree": 9.782628568475218,
+                "motion_speed": -0.052992029998558426,
+                "zodiac": 10,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 99.78262856847522,
+                "motion_speed": -0.052992029998558426,
+                "cusp_degree": 9.782628568475218,
+                "zodiac": 4,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 100.63106641909502,
+                "motion_speed": -0.019047738834416378,
+                "cusp_degree": 10.63106641909502,
+                "zodiac": 4,
+                "house": 8,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1990-10-10",
+        "latitude": 28.62137,
+        "longitude": 77.2148,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2448174.5,
+        "solar_longitude": 172.69945012182345,
+        "lunar_longitude": 67.7637206190143,
+        "lunar_latitude": 2.7481897797744037,
+        "sunrise": [
+            2448174.7656478216,
+            [
+                6,
+                22,
+                32
+            ],
+            [
+                1990,
+                10,
+                10,
+                6.375547718256712
+            ]
+        ],
+        "sunset": [
+            2448175.2455525114,
+            [
+                17,
+                53,
+                36
+            ],
+            [
+                1990,
+                10,
+                10,
+                17.893260274082422
+            ]
+        ],
+        "moonrise": [
+            2448175.4602537816,
+            [
+                23,
+                2,
+                46
+            ],
+            [
+                1990,
+                10,
+                10,
+                23.04609075933695
+            ]
+        ],
+        "moonset": [
+            2448175.017593857,
+            [
+                12,
+                25,
+                20
+            ],
+            [
+                1990,
+                10,
+                10,
+                12.42225256562233
+            ]
+        ],
+        "tithi": [
+            22,
+            [
+                22,
+                45,
+                37
+            ]
+        ],
+        "nakshatra": [
+            "Rohini",
+            4,
+            [
+                21,
+                20,
+                10
+            ],
+            "Mrigashira",
+            [
+                44,
+                26,
+                2
+            ]
+        ],
+        "yoga": [
+            "Parigha",
+            18
+        ],
+        "karana": [
+            42,
+            -3.545600461759477,
+            43,
+            [
+                21,
+                52,
+                17
+            ]
+        ],
+        "vaara": "Budhvara",
+        "lunar_phase": 255.06427049719085,
+        "masa": [
+            "Ashwin",
+            7,
+            false
+        ],
+        "ahargana": 1859709,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 3,
+        "day_duration": [
+            11.51771255582571,
+            [
+                11,
+                31,
+                4
+            ]
+        ]
+    }
+}

@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Kirti Azad",
+        "title": "Politician (TMC), Sportsperson (Cricket)",
+        "year": 1959,
+        "month": 1,
+        "day": 2,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 25.24446,
+        "longitude": 86.97183,
+        "location": "Bhagalpur",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["politician", "sportsperson"],
+        "advanced": "legal issues",
+        "about": "<p>Kirtivardhan Jha Azad (born 2 January 1959) is an Indian politician and former cricketer. Azad was a member of the Indian team that won the 1983 Cricket World Cup.</p><p>Azad is the son of former Chief Minister of Bihar Bhagwat Jha Azad. He was a right-hand batsman and an offspinner.</p><p>Azad won the 2014 Lok Sabha election for Darbhanga, Bihar. In February 2019, Kirti Azad joined Indian National Congress. He joined Trinamool Congress (TMC) after meeting TMC chief Mamata Banerjee in Delhi on 23 November 2021.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 357.869368234951,
+            "ascendant": 12
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 210.91873955554047,
+                "cusp_degree": 0.9187395555404692,
+                "motion_speed": 0.18196542836875748,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 257.8288508211713,
+                "cusp_degree": 17.828850821171272,
+                "motion_speed": 1.0192485117533265,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 165.49187743894953,
+                "cusp_degree": 15.49187743894953,
+                "motion_speed": 13.949653626284002,
+                "zodiac": 6,
+                "house": 7,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 270.34703228049625,
+                "cusp_degree": 0.3470322804962507,
+                "motion_speed": 1.2550956664015291,
+                "zodiac": 10,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 24.337523412276457,
+                "cusp_degree": 24.337523412276457,
+                "motion_speed": 0.15515118372551476,
+                "zodiac": 1,
+                "house": 2,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 235.79049389626425,
+                "cusp_degree": 25.790493896264252,
+                "motion_speed": 1.1785219554567814,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 246.3314538307841,
+                "cusp_degree": 6.331453830784113,
+                "motion_speed": 0.1165306197632038,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 175.02281094398785,
+                "cusp_degree": 25.02281094398785,
+                "motion_speed": -0.001522550443500094,
+                "zodiac": 6,
+                "house": 7,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 174.7022364922624,
+                "cusp_degree": 24.702236492262386,
+                "motion_speed": -0.05299201101110401,
+                "zodiac": 6,
+                "house": 7,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 354.7022364922624,
+                "motion_speed": -0.05299201101110401,
+                "cusp_degree": 24.702236492262386,
+                "zodiac": 12,
+                "house": 1,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 355.02281094398785,
+                "motion_speed": -0.001522550443500094,
+                "cusp_degree": 25.02281094398785,
+                "zodiac": 12,
+                "house": 1,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1959-01-02",
+        "latitude": 25.24446,
+        "longitude": 86.97183,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2436570.5,
+        "solar_longitude": 257.55280819631827,
+        "lunar_longitude": 161.7199394383565,
+        "lunar_latitude": -1.1643949420687938,
+        "sunrise": [
+            2436570.77216125,
+            [
+                6,
+                31,
+                55
+            ],
+            [
+                1959,
+                1,
+                2,
+                6.531870000064373
+            ]
+        ],
+        "sunset": [
+            2436571.2082332894,
+            [
+                16,
+                59,
+                51
+            ],
+            [
+                1959,
+                1,
+                2,
+                16.997598946094513
+            ]
+        ],
+        "moonrise": [
+            2436571.503896958,
+            [
+                24,
+                5,
+                37
+            ],
+            [
+                1959,
+                1,
+                3,
+                0.09352699667215347
+            ]
+        ],
+        "moonset": [
+            2436570.9737463766,
+            [
+                11,
+                22,
+                12
+            ],
+            [
+                1959,
+                1,
+                2,
+                11.369913037866354
+            ]
+        ],
+        "tithi": [
+            23,
+            [
+                28,
+                25,
+                49
+            ]
+        ],
+        "nakshatra": [
+            "Purva Phalguni",
+            11,
+            [
+                19,
+                39,
+                27
+            ],
+            "Uttara Phalguni",
+            [
+                42,
+                22,
+                58
+            ]
+        ],
+        "yoga": [
+            "Sobhana",
+            4,
+            "Atiganda",
+            [
+                38,
+                34,
+                43
+            ]
+        ],
+        "karana": [
+            44,
+            -0.7212897876997886,
+            45,
+            [
+                27,
+                24,
+                38
+            ]
+        ],
+        "vaara": "Shukrvara",
+        "lunar_phase": 264.16713124203824,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1848105,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 32,
+        "day_duration": [
+            10.46572894603014,
+            [
+                10,
+                27,
+                57
+            ]
+        ]
+    }
+}

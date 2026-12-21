@@ -1,0 +1,238 @@
+{
+    "request": {
+        "name": "Rakesh Roshan",
+        "title": "Actor, Cinema Director, Cinema Producer",
+        "year": 1949,
+        "month": 9,
+        "day": 6,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["roshan-family", "cinema-director", "cinema-producer", "actor"],
+        "advanced": "riches to rags, health issues, cancer",
+        "about": "<p>Rakesh Roshan Nagrath (born 6 September 1949) is an Indian film producer, director, screenwriter and actor who works in Hindi films. He appeared in 84 films in the 1970s and 1980s. As an actor, he is mostly known for his supporting roles in big-budget films. Later, his prominence increased and he achieved fame for directing films with titles beginning with the letter \"K\" since 1987.</p><p>As a filmmaker, his work includes the action drama Khudgarz (1987), the revenge drama thriller Khoon Bhari Maang (1988), the action comedy Kishen Kanhaiya (1990), the melodramatic thriller Karan Arjun (1995), the musical romantic thriller Kaho Naa... Pyaar Hai (2000), the science fiction film Koi... Mil Gaya (2003) and its sequels, the superhero Krrish film series (2006–13). He has won the Filmfare Award for Best Film and Best Director for Kaho Naa... Pyaar Hai and Koi... Mil Gaya.</p><p>In 2025, Netflix released a four-part documentary series titled The Roshans. The series traces the artistic lineage from composer Roshan Lal Nagrath to his sons Rakesh Roshan and Rajesh Roshan, and to actor Hrithik Roshan, reflecting on how the family's creative output helped shape mainstream Bollywood music and cinema.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 217.10882206534077,
+            "ascendant": 8
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 269.43564300388454,
+                "cusp_degree": 29.435643003884536,
+                "motion_speed": -0.039994426840026104,
+                "zodiac": 9,
+                "house": 2,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 140.17342782878634,
+                "cusp_degree": 20.173427828786345,
+                "motion_speed": 0.9698771428069947,
+                "zodiac": 5,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 307.3942345660286,
+                "cusp_degree": 7.394234566028615,
+                "motion_speed": 12.222044925430076,
+                "zodiac": 11,
+                "house": 4,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 176.84486261249117,
+                "cusp_degree": 26.84486261249117,
+                "motion_speed": 1.187892775600436,
+                "zodiac": 6,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 96.25949770782528,
+                "cusp_degree": 6.259497707825275,
+                "motion_speed": 0.6313586918962322,
+                "zodiac": 4,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 167.01224030348146,
+                "cusp_degree": 17.012240303481462,
+                "motion_speed": 1.0296788093201723,
+                "zodiac": 6,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 136.90565948947523,
+                "cusp_degree": 16.905659489475227,
+                "motion_speed": 0.12602789011964677,
+                "zodiac": 5,
+                "house": 10,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 353.8243360232012,
+                "cusp_degree": 23.824336023201226,
+                "motion_speed": -0.09075926865657405,
+                "zodiac": 12,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 355.1401889456685,
+                "cusp_degree": 25.140188945668513,
+                "motion_speed": -0.05299211935962348,
+                "zodiac": 12,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 175.14018894566857,
+                "motion_speed": -0.05299211935962348,
+                "cusp_degree": 25.14018894566857,
+                "zodiac": 6,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 173.82433602320123,
+                "motion_speed": -0.09075926865657405,
+                "cusp_degree": 23.824336023201226,
+                "zodiac": 6,
+                "house": 11,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1949-09-06",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2433165.5,
+        "solar_longitude": 139.9107698850498,
+        "lunar_longitude": 304.0778573247555,
+        "lunar_latitude": -3.9686275107692106,
+        "sunrise": [
+            2433165.7692886665,
+            [
+                6,
+                27,
+                47
+            ],
+            [
+                1949,
+                9,
+                6,
+                6.462927997112274
+            ]
+        ],
+        "sunset": [
+            2433166.28180182,
+            [
+                18,
+                45,
+                48
+            ],
+            [
+                1949,
+                9,
+                6,
+                18.763243675231934
+            ]
+        ],
+        "moonrise": [
+            2433166.2597521865,
+            [
+                18,
+                14,
+                3
+            ],
+            [
+                1949,
+                9,
+                6,
+                18.23405247554183
+            ]
+        ],
+        "moonset": [
+            2433165.7217519293,
+            [
+                5,
+                19,
+                19
+            ],
+            [
+                1949,
+                9,
+                6,
+                5.322046302258968
+            ]
+        ],
+        "tithi": [
+            14,
+            [
+                14,
+                37,
+                51
+            ]
+        ],
+        "nakshatra": [
+            "Shravana",
+            22,
+            [
+                29,
+                56,
+                45
+            ]
+        ],
+        "yoga": [
+            "Sukarma",
+            6,
+            "Dhriti",
+            [
+                47,
+                3,
+                4
+            ]
+        ],
+        "karana": [
+            27,
+            -2.6202721510127276,
+            28,
+            [
+                26,
+                31,
+                26
+            ]
+        ],
+        "vaara": "Mangalvara",
+        "lunar_phase": 164.16708743970568,
+        "masa": [
+            "Shravana",
+            5,
+            false
+        ],
+        "ahargana": 1844700,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 22,
+        "day_duration": [
+            12.30031567811966,
+            [
+                12,
+                18,
+                1
+            ]
+        ]
+    }
+}

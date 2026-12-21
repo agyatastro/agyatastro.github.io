@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Harsh Goenka",
+        "title": "Businessperson (RPG Group, CEAT)",
+        "year": 1956,
+        "month": 12,
+        "day": 23,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 22.56263,
+        "longitude": 88.36304,
+        "location": "Kolkata",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["businessperson"],
+        "advanced": "long career",
+        "about": "</p><p>Harsh Vardhan Goenka (born 23 December 1957) is an Indian industrialist and the chairman of RPG Enterprises, a Mumbai-based business conglomerate comprising over fifteen companies operating sectors, including infrastructure, tyres, information technology, and life sciences.</p><p>According to Forbes, Goenka was ranked 1,045th on the 2024 list of global billionaires and 76th on Forbes India’s list of the country’s 100 richest individuals, with an estimated net worth of US$4.1 billion as of October 2024</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 346.8697068782538,
+            "ascendant": 12
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 157.6319216006746,
+                "cusp_degree": 7.631921600674588,
+                "motion_speed": 0.07377865712971303,
+                "zodiac": 6,
+                "house": 7,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 248.1620777047224,
+                "cusp_degree": 8.162077704722407,
+                "motion_speed": 1.018557937230929,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 143.24247695519327,
+                "cusp_degree": 23.24247695519327,
+                "motion_speed": 14.168730622992221,
+                "zodiac": 5,
+                "house": 6,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 221.06347239768235,
+                "cusp_degree": 11.063472397682347,
+                "motion_speed": 1.2449872987060087,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 345.54028561629485,
+                "cusp_degree": 15.540285616294852,
+                "motion_speed": 0.5488654266534146,
+                "zodiac": 12,
+                "house": 1,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 267.85738967886545,
+                "cusp_degree": 27.857389678865445,
+                "motion_speed": 1.159069676624163,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 225.08062732912182,
+                "cusp_degree": 15.080627329121825,
+                "motion_speed": 0.11237977974851297,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 215.3023421334743,
+                "cusp_degree": 5.302342133474298,
+                "motion_speed": -0.02883435399444648,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 213.91635592189456,
+                "cusp_degree": 3.9163559218945636,
+                "motion_speed": -0.05299204604376614,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 33.91635592189459,
+                "motion_speed": -0.05299204604376614,
+                "cusp_degree": 3.916355921894592,
+                "zodiac": 2,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 35.302342133474326,
+                "motion_speed": -0.02883435399444648,
+                "cusp_degree": 5.302342133474326,
+                "zodiac": 2,
+                "house": 3,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1956-12-23",
+        "latitude": 22.56263,
+        "longitude": 88.36304,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2435830.5,
+        "solar_longitude": 247.88622566117468,
+        "lunar_longitude": 139.39258955357653,
+        "lunar_latitude": -5.052257426506715,
+        "sunrise": [
+            2435830.761829247,
+            [
+                6,
+                17,
+                2
+            ],
+            [
+                1956,
+                12,
+                23,
+                6.283901933580637
+            ]
+        ],
+        "sunset": [
+            2435831.2043374646,
+            [
+                16,
+                54,
+                15
+            ],
+            [
+                1956,
+                12,
+                23,
+                16.90409915149212
+            ]
+        ],
+        "moonrise": [
+            2435831.4562447653,
+            [
+                22,
+                56,
+                60
+            ],
+            [
+                1956,
+                12,
+                23,
+                22.949874367564917
+            ]
+        ],
+        "moonset": [
+            2435830.94904903,
+            [
+                10,
+                46,
+                38
+            ],
+            [
+                1956,
+                12,
+                23,
+                10.777176719158888
+            ]
+        ],
+        "tithi": [
+            21,
+            [
+                7,
+                10,
+                48
+            ],
+            22,
+            [
+                29,
+                13,
+                54
+            ]
+        ],
+        "nakshatra": [
+            "Ashlesha",
+            9,
+            [
+                12,
+                1,
+                23
+            ],
+            "Magha",
+            [
+                34,
+                52,
+                35
+            ]
+        ],
+        "yoga": [
+            "Ayushman",
+            2
+        ],
+        "karana": [
+            41,
+            -5.938714375273804,
+            42,
+            [
+                17,
+                20,
+                39
+            ]
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 251.50636389240185,
+        "masa": [
+            "Margsheersha",
+            9,
+            false
+        ],
+        "ahargana": 1847365,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 30,
+        "day_duration": [
+            10.620197217911482,
+            [
+                10,
+                37,
+                13
+            ]
+        ]
+    }
+}

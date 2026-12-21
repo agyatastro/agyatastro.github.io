@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Jackky Bhagnani",
+        "title": "Actor, Cinema Producer",
+        "year": 1984,
+        "month": 12,
+        "day": 25,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 22.56263,
+        "longitude": 88.36304,
+        "location": "Kolkata",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["cinema-producer", "actor"],
+        "advanced": "legal issues",
+        "about": "<p>Jackky Bhagnani (born 25 December 1984) is an Indian actor, film producer and entrepreneur who works in Hindi cinema. He is the son of producer Vashu Bhagnani and founder of the Indian music label Jjust Music.</p><p>Jackky Bhagnani was born in Calcutta, West Bengal to a Hindu Sindhi family. He is the son of producer Vashu Bhagnani and Pooja Bhagnani. After completing his schooling, he graduated with a Bachelors in Humanities from the H.R. College of Commerce and Economics, Mumbai. He had also completed an acting course from Lee Strasberg Theatre and Film Institute.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 349.3549935362982,
+            "ascendant": 12
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 266.2617560831659,
+                "cusp_degree": 26.261756083165892,
+                "motion_speed": 0.22916886951990556,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 250.0143342577681,
+                "cusp_degree": 10.014334257768098,
+                "motion_speed": 1.0192651811051225,
+                "zodiac": 9,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 284.3477774027409,
+                "cusp_degree": 14.347777402740917,
+                "motion_speed": 12.918464664045368,
+                "zodiac": 10,
+                "house": 11,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 295.0872497308852,
+                "cusp_degree": 25.08724973088522,
+                "motion_speed": 1.1430221534603175,
+                "zodiac": 10,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 306.3528485338828,
+                "cusp_degree": 6.3528485338828204,
+                "motion_speed": 0.7644473591409935,
+                "zodiac": 11,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 230.88977310247049,
+                "cusp_degree": 20.889773102470485,
+                "motion_speed": 0.09307499099807096,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 210.42561452884286,
+                "cusp_degree": 0.425614528842857,
+                "motion_speed": 0.10125057209471763,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 33.24147695878939,
+                "cusp_degree": 3.2414769587893915,
+                "motion_speed": -0.11140591945037925,
+                "zodiac": 2,
+                "house": 3,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 31.86076045849323,
+                "cusp_degree": 1.8607604584932282,
+                "motion_speed": -0.05299204389177176,
+                "zodiac": 2,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 211.86076045849322,
+                "motion_speed": -0.05299204389177176,
+                "cusp_degree": 1.8607604584932176,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 213.2414769587894,
+                "motion_speed": -0.11140591945037925,
+                "cusp_degree": 3.2414769587894057,
+                "zodiac": 8,
+                "house": 9,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1984-12-25",
+        "latitude": 22.56263,
+        "longitude": 88.36304,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2446059.5,
+        "solar_longitude": 249.73828500671672,
+        "lunar_longitude": 280.8368548900922,
+        "lunar_latitude": -4.785795272269939,
+        "sunrise": [
+            2446059.76248465,
+            [
+                6,
+                17,
+                59
+            ],
+            [
+                1984,
+                12,
+                25,
+                6.299631603062153
+            ]
+        ],
+        "sunset": [
+            2446060.2051142133,
+            [
+                16,
+                55,
+                22
+            ],
+            [
+                1984,
+                12,
+                25,
+                16.92274111881852
+            ]
+        ],
+        "moonrise": [
+            2446059.852470718,
+            [
+                8,
+                27,
+                33
+            ],
+            [
+                1984,
+                12,
+                25,
+                8.459297228604555
+            ]
+        ],
+        "moonset": [
+            2446060.3253518497,
+            [
+                19,
+                48,
+                30
+            ],
+            [
+                1984,
+                12,
+                25,
+                19.808444391936064
+            ]
+        ],
+        "tithi": [
+            3,
+            [
+                16,
+                10,
+                36
+            ]
+        ],
+        "nakshatra": [
+            "Purva Ashadha",
+            20,
+            [
+                23,
+                8,
+                60
+            ],
+            "Uttara Ashadha",
+            [
+                48,
+                32,
+                50
+            ]
+        ],
+        "yoga": [
+            "Vyaghata",
+            12,
+            "Harshana",
+            [
+                33,
+                24,
+                41
+            ]
+        ],
+        "karana": [
+            5,
+            -1.4978381764658195,
+            6,
+            [
+                27,
+                36,
+                10
+            ]
+        ],
+        "vaara": "Mangalvara",
+        "lunar_phase": 31.09856988337546,
+        "masa": [
+            "Margsheersha",
+            9,
+            false
+        ],
+        "ahargana": 1857594,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 58,
+        "day_duration": [
+            10.623109515756369,
+            [
+                10,
+                37,
+                23
+            ]
+        ]
+    }
+}

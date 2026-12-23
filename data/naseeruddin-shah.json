@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Naseeruddin Shah",
+        "title": "Actor",
+        "year": 1950,
+        "month": 7,
+        "day": 20,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 26.79909,
+        "longitude": 82.2047,
+        "location": "Barabanki",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["actor"],
+        "advanced": "Padma Bhushan, Padma Shree, prolonged career",
+        "about": "<p>Naseeruddin Shah (Hindustani pronunciation: [nəsiːɾʊd̪ːiːn ʃɑːɦ]; born 20 July 1950) is an Indian actor who works primarily in Hindi films. One of the most prolific actors of Indian cinema, especially in the parallel cinema movement, he has also starred in various international productions. He is the recipient of several accolades, including three National Film Awards, three Filmfare Awards and the Volpi Cup for Best Actor at the Venice Film Festival. The Government of India honoured him with the Padma Shri in 1987 and the Padma Bhushan in 2003 for his contributions to Indian cinema.</p><p>In 1982, he married his second wife, actress Ratna Pathak, daughter of actress Dina Pathak, with whom he has two sons. His sister-in-law is actress Supriya Pathak, who is married to actor Pankaj Kapur.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 181.0158005436788,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 313.4257044705308,
+                "cusp_degree": 13.425704470530775,
+                "motion_speed": -0.07253652076155566,
+                "zodiac": 11,
+                "house": 5,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 93.81064183697166,
+                "cusp_degree": 3.810641836971655,
+                "motion_speed": 0.9545723576542547,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 155.66417405415467,
+                "cusp_degree": 5.664174054154671,
+                "motion_speed": 13.655312789125368,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 63.878040135524564,
+                "cusp_degree": 3.8780401355245644,
+                "motion_speed": 1.1947890071235656,
+                "zodiac": 3,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 174.58858248036407,
+                "cusp_degree": 24.588582480364067,
+                "motion_speed": 0.5398536366668543,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 103.98857214084597,
+                "cusp_degree": 13.988572140845974,
+                "motion_speed": 1.9633243513326368,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 142.85459887533696,
+                "cusp_degree": 22.85459887533696,
+                "motion_speed": 0.09576777598093236,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 337.1285347411408,
+                "cusp_degree": 7.128534741140811,
+                "motion_speed": -0.0021920205411858247,
+                "zodiac": 12,
+                "house": 6,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 338.3417057725698,
+                "cusp_degree": 8.34170577256981,
+                "motion_speed": -0.05299208541329128,
+                "zodiac": 12,
+                "house": 6,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 158.34170577256987,
+                "motion_speed": -0.05299208541329128,
+                "cusp_degree": 8.341705772569867,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 157.1285347411408,
+                "motion_speed": -0.0021920205411858247,
+                "cusp_degree": 7.128534741140811,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1950-07-20",
+        "latitude": 26.79909,
+        "longitude": 82.2047,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2433482.5,
+        "solar_longitude": 93.5521140549997,
+        "lunar_longitude": 151.9727278181248,
+        "lunar_latitude": 0.4582791810926268,
+        "sunrise": [
+            2433482.7243526885,
+            [
+                5,
+                23,
+                4
+            ],
+            [
+                1950,
+                7,
+                20,
+                5.3844645246863365
+            ]
+        ],
+        "sunset": [
+            2433483.2857338823,
+            [
+                18,
+                51,
+                27
+            ],
+            [
+                1950,
+                7,
+                20,
+                18.857613176107407
+            ]
+        ],
+        "moonrise": [
+            2433482.9175926615,
+            [
+                10,
+                1,
+                20
+            ],
+            [
+                1950,
+                7,
+                20,
+                10.022223874926567
+            ]
+        ],
+        "moonset": [
+            2433483.4327892847,
+            [
+                22,
+                23,
+                13
+            ],
+            [
+                1950,
+                7,
+                20,
+                22.386942833662033
+            ]
+        ],
+        "tithi": [
+            5,
+            [
+                8,
+                22,
+                42
+            ]
+        ],
+        "nakshatra": [
+            "Magha",
+            10,
+            [
+                13,
+                28,
+                4
+            ],
+            "Purva Phalguni",
+            [
+                36,
+                43,
+                34
+            ]
+        ],
+        "yoga": [
+            "Parigha",
+            18,
+            "Shiva",
+            [
+                40,
+                1,
+                45
+            ]
+        ],
+        "karana": [
+            9,
+            -4.3597184985426765,
+            10,
+            [
+                19,
+                48,
+                60
+            ]
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 58.420613763125104,
+        "masa": [
+            "Ashadha",
+            4,
+            false
+        ],
+        "ahargana": 1845017,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 23,
+        "day_duration": [
+            13.47314865142107,
+            [
+                13,
+                28,
+                23
+            ]
+        ]
+    }
+}

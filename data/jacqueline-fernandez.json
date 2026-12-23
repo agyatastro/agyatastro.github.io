@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Jacqueline Fernandez",
+        "title": "Actor",
+        "year": 1985,
+        "month": 6,
+        "day": 2,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 26.22787,
+        "longitude": 50.58565,
+        "location": "Manama, Baharain",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["model", "actor"],
+        "advanced": "legal issues, career downfall",
+        "about": "<p>Jacqueline Genevieve Fernandez (born 11 August 1985) is a Sri Lankan actress based in India. She has worked in Indian films, predominantly in Hindi, besides appearing in reality shows and music videos. Fernandez was born and raised in Bahrain. After graduating in mass communication from the University of Sydney and working as a television reporter in Sri Lanka, she joined the modelling industry. She was crowned Miss Universe Sri Lanka in 2006, and represented her country at Miss Universe 2006.</p><p>While on a modelling assignment in India in 2009, Fernandez successfully auditioned for Sujoy Ghosh's fantasy drama Aladin, which marked her acting debut and won her the IIFA Award for Star Debut of the Year – Female. Fernandez had her breakthrough role with the psychological thriller Murder 2 (2011), her first commercial success. This was followed by glamorous roles in the commercially successful ensemble-comedy Housefull 2 (2012) and the action thriller Race 2 (2013), the former garnered her an IIFA Award for Best Supporting Actress nomination. Fernandez went on to star in the top-grossing action films Kick (2014) and Vikrant Rona (2022), and the comedies Housefull 3 (2016) and Judwaa 2 (2017).</p><p>Alongside her screen acting career, Fernandez has worked as a judge in the ninth season of the dance reality show Jhalak Dikhhla Jaa (2016–2017), is a popular celebrity endorser for various brands and products, has participated in stage shows, and is active in humanitarian work.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 144.11784059081722,
+            "ascendant": 5
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 293.30378485121247,
+                "cusp_degree": 23.30378485121247,
+                "motion_speed": 0.008011589588816998,
+                "zodiac": 10,
+                "house": 6,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 48.12050074843613,
+                "cusp_degree": 18.12050074843613,
+                "motion_speed": 0.9575228914112471,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 217.25395810982175,
+                "cusp_degree": 7.2539581098217525,
+                "motion_speed": 14.860426764160984,
+                "zodiac": 8,
+                "house": 4,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 2.804620708811167,
+                "cusp_degree": 2.804620708811167,
+                "motion_speed": 0.8682826132728548,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 61.61997567703638,
+                "cusp_degree": 1.6199756770363791,
+                "motion_speed": 0.671119767875202,
+                "zodiac": 3,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 41.73801126910852,
+                "cusp_degree": 11.738011269108519,
+                "motion_speed": 2.1409527210987247,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 209.89589452258141,
+                "cusp_degree": 29.895894522581415,
+                "motion_speed": -0.06905593595297523,
+                "zodiac": 7,
+                "house": 3,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 24.475836630982883,
+                "cusp_degree": 24.475836630982883,
+                "motion_speed": -0.01631702673183618,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 23.42950813879879,
+                "cusp_degree": 23.42950813879879,
+                "motion_speed": -0.05299203519572872,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 203.42950813879878,
+                "motion_speed": -0.05299203519572872,
+                "cusp_degree": 23.42950813879878,
+                "zodiac": 7,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 204.47583663098288,
+                "motion_speed": -0.01631702673183618,
+                "cusp_degree": 24.475836630982883,
+                "zodiac": 7,
+                "house": 3,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1985-06-02",
+        "latitude": 26.22787,
+        "longitude": 50.58565,
+        "time_zone": "Asia/Bahrain",
+        "offset": 3,
+        "julday": 2446218.5,
+        "solar_longitude": 47.761408581171764,
+        "lunar_longitude": 211.67595215943606,
+        "lunar_latitude": -0.658500223065942,
+        "sunrise": [
+            2446218.7008375605,
+            [
+                4,
+                49,
+                12
+            ],
+            [
+                1985,
+                6,
+                2,
+                4.820101451128721
+            ]
+        ],
+        "sunset": [
+            2446219.265332185,
+            [
+                18,
+                22,
+                5
+            ],
+            [
+                1985,
+                6,
+                2,
+                18.367972444742918
+            ]
+        ],
+        "moonrise": [
+            2446219.2411914994,
+            [
+                17,
+                47,
+                19
+            ],
+            [
+                1985,
+                6,
+                2,
+                17.788595985621214
+            ]
+        ],
+        "moonset": [
+            2446218.6599800996,
+            [
+                3,
+                50,
+                22
+            ],
+            [
+                1985,
+                6,
+                2,
+                3.8395223915576935
+            ]
+        ],
+        "tithi": [
+            14,
+            [
+                11,
+                51,
+                60
+            ]
+        ],
+        "nakshatra": [
+            "Swati",
+            15,
+            [
+                22,
+                21,
+                7
+            ],
+            "Vishakha",
+            [
+                44,
+                5,
+                6
+            ]
+        ],
+        "yoga": [
+            "Shiva",
+            19,
+            "Siddha",
+            [
+                34,
+                16,
+                39
+            ]
+        ],
+        "karana": [
+            27,
+            -2.970695521179124,
+            28,
+            [
+                20,
+                24,
+                44
+            ]
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 163.9145435782643,
+        "masa": [
+            "Vaisakha",
+            2,
+            false
+        ],
+        "ahargana": 1857753,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 58,
+        "day_duration": [
+            13.547870993614197,
+            [
+                13,
+                32,
+                52
+            ]
+        ]
+    }
+}

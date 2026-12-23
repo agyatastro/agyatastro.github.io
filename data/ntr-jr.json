@@ -1,0 +1,243 @@
+{
+    "request": {
+        "name": "N. T. Rama Rao Jr",
+        "title": "Actor",
+        "year": 1983,
+        "month": 5,
+        "day": 20,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "location": "Hyderabad",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["ntr-family", "actor"],
+        "about": "<p>Nandamuri Taraka Rama Rao (born 20 May 1983), popularly known as NTR Jr, is an Indian actor and television presenter who primarily works in Telugu cinema. He is one of the highest-paid actors in Indian cinema and has been featured in Forbes India's Celebrity 100 list since 2012. Referred to in the media as the Man of Masses, he has starred in over 30 films. He is a recipient of several accolades including, three Filmfare Awards South, three CineMAA Awards, a SIIMA Award, a IIFA Award and two Nandi Awards.</p><p>The grandson of Indian matinee idol and former Chief Minister of Andhra Pradesh, N. T. Rama Rao, Rama Rao Jr. appeared as a child actor in Brahmarshi Viswamitra (1991) and the National Film Award-winning Ramayanam (1997). He made his debut as a lead actor with Ninnu Choodalani (2001) and achieved his breakthrough with the coming-of-age film Student No: 1 (2001) and the action drama Aadi (2002). This was followed by a string of commercially successful films including Simhadri (2003), Rakhi (2006), Yamadonga (2007), Adhurs (2010), Brindavanam (2010), and Baadshah (2013).</p><p>After a brief period of box-office setbacks, he made a strong comeback with the action drama Temper (2015) and continued his success streak with Nannaku Prematho (2016), Janatha Garage (2016), Jai Lava Kusa (2017), and Aravinda Sametha Veera Raghava (2018). He then starred in the magnum opus RRR (2022), which became a global phenomenon, earning him Pan-India fame and international recognition, including a nomination for Best Actor in an Action Movie at the Critics' Choice Super Awards. The film emerged as one of the highest-grossing Indian films of all time. He followed it up with action drama Devara: Part 1 (2024), which continued his streak of box office successes.</p><p>Rama Rao Jr. also hosted the first season of the Telugu-language reality TV show Bigg Boss (2017) and the fifth season of Evaru Meelo Koteeswarulu (2021). A trained Kuchipudi dancer, he is widely regarded as one of the finest dancers in Indian cinema. He is also one of the few polyglots of Indian cinema.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 121.59524281655439,
+            "ascendant": 5
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 223.40695292200294,
+                "cusp_degree": 13.406952922002944,
+                "motion_speed": -0.1245851933807948,
+                "zodiac": 8,
+                "house": 4,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 35.07349132278213,
+                "cusp_degree": 5.073491322782132,
+                "motion_speed": 0.9623962697703449,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 133.9525572848956,
+                "cusp_degree": 13.95255728489559,
+                "motion_speed": 14.044249475621283,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 78.39157616417732,
+                "cusp_degree": 18.391576164177323,
+                "motion_speed": 1.0935276651842327,
+                "zodiac": 3,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 38.76136328426774,
+                "cusp_degree": 8.761363284267738,
+                "motion_speed": 0.705901224020316,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 23.79328523068532,
+                "cusp_degree": 23.79328523068532,
+                "motion_speed": -0.3650050378530963,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 185.47920880664535,
+                "cusp_degree": 5.479208806645346,
+                "motion_speed": -0.06092520651902053,
+                "zodiac": 7,
+                "house": 3,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 61.75101254717571,
+                "cusp_degree": 1.751012547175712,
+                "motion_speed": -0.0133333979081482,
+                "zodiac": 3,
+                "house": 11,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 62.86109714274474,
+                "cusp_degree": 2.8610971427447396,
+                "motion_speed": -0.052992020605783216,
+                "zodiac": 3,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 242.86109714274474,
+                "motion_speed": -0.052992020605783216,
+                "cusp_degree": 2.8610971427447396,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 241.75101254717572,
+                "motion_speed": -0.0133333979081482,
+                "cusp_degree": 1.7510125471757192,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1983-05-20",
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2445474.5,
+        "solar_longitude": 34.81282505870286,
+        "lunar_longitude": 130.14372217475255,
+        "lunar_latitude": 4.864794998840653,
+        "sunrise": [
+            2445474.740757017,
+            [
+                5,
+                46,
+                41
+            ],
+            [
+                1983,
+                5,
+                20,
+                5.7781684063375
+            ]
+        ],
+        "sunset": [
+            2445475.2768724333,
+            [
+                18,
+                38,
+                42
+            ],
+            [
+                1983,
+                5,
+                20,
+                18.64493839815259
+            ]
+        ],
+        "moonrise": [
+            2445475.038102382,
+            [
+                12,
+                54,
+                52
+            ],
+            [
+                1983,
+                5,
+                20,
+                12.9144571647048
+            ]
+        ],
+        "moonset": [
+            2445474.5382602597,
+            [
+                0,
+                55,
+                6
+            ],
+            [
+                1983,
+                5,
+                20,
+                0.9182462319731712
+            ]
+        ],
+        "tithi": [
+            8,
+            [
+                7,
+                0,
+                9
+            ],
+            9,
+            [
+                29,
+                4,
+                54
+            ]
+        ],
+        "nakshatra": [
+            "Ashlesha",
+            9,
+            [
+                28,
+                35,
+                24
+            ]
+        ],
+        "yoga": [
+            "Vyaghata",
+            12,
+            "Harshana",
+            [
+                40,
+                23,
+                5
+            ]
+        ],
+        "karana": [
+            15,
+            -5.482949815882392,
+            16,
+            [
+                17,
+                43,
+                60
+            ]
+        ],
+        "vaara": "Shukrvara",
+        "lunar_phase": 95.3308971160497,
+        "masa": [
+            "Vaisakha",
+            2,
+            false
+        ],
+        "ahargana": 1857009,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 56,
+        "day_duration": [
+            12.86676999181509,
+            [
+                12,
+                52,
+                0
+            ]
+        ]
+    }
+}

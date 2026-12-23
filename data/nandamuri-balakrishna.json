@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Nandamuri Balakrishna",
+        "title": "Politician, Actor, Cinema Producer",
+        "year": 1960,
+        "month": 6,
+        "day": 10,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 13.08784,
+        "longitude": 80.27847,
+        "location": "Chennai",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["ntr-family", "politician", "cinema-producer", "actor"],
+        "advanced": "legal issues, detention",
+        "about": "<p>Nandamuri Balakrishna (born 10 June 1960), also known as Balayya and N.B.K., is an Indian actor, producer, politician and philanthropist known for his works in Telugu cinema. The son of Indian matinée idol and former Chief Minister of Andhra Pradesh N. T. Rama Rao, Balakrishna made his debut as a child artist at the age of 14 with the film Tatamma Kala (1974). Balakrishna is an elected member of the Andhra Pradesh Legislative Assembly from Hindupur constituency since 2014. He is the Chairman of Basavatarakam Indo-American Cancer Hospital and Research Institute. Balakrishna is a member of the Telugu Desam Party.</p><p>Known for his work as a dancer and an actor in Telugu cinema, Balakrishna was the chief guest at the 43rd IFFI. In 2025, the Government of India honoured him with third-highest civilian award in India, the Padma Bhushan. In the same year, He entered the World Book of Records for completing 50 years in films. He was also awarded the Special Recognition for Contribution to Bharatiya Cinema at the 56th IFFI. He is a recipient of three state Nandi Awards, two SIIMA Awards, and an IIFA Award.</p><p>Balakrishna starred in more than hundred feature films in a variety of roles. He achieved commercial success, with works such as Sahasame Jeevitham (1984), Janani Janmabhoomi (1984), Mangammagari Manavadu (1984), Apoorva Sahodarulu (1986), Muvva Gopaludu (1987), Muddula Mavayya (1989), Nari Nari Naduma Murari (1990), Lorry Driver (1990), Aditya 369 (1991), Rowdy Inspector (1992), Bangaru Bullodu (1993), Bhairava Dweepam (1994), Peddannayya (1997), Samarasimha Reddy (1999), Narasimha Naidu (2001), Lakshmi Narasimha (2004), Simha (2010), Legend (2014), Akhanda (2021), Veera Simha Reddy (2023), Bhagavanth Kesari (2023) and Daaku Maharaaj (2025).</p><p>Balakrishna experimented with biographical, historical and hagiographical films. He played poet Vemulawada Bheemakavi in Vemulawada Bheemakavi (1976); Abhimanyu in Daana Veera Soora Karna (1977); Jahangir in Akbar Salim Anarkali (1979); Narada in Sri Tirupati Venkateswara Kalyanam (1979); Sidda in Srimadvirat Veerabrahmendra Swami Charitra (1984); Krishnadevaraya in Aditya 369 (1991); Satya Harischandra and Dushyanta in Brahmarshi Viswamitra (1991); Lord Krishna and Arjuna in Sri Krishnarjuna Vijayam (1996); Pundarika in Pandurangadu (2008); N. T. Rama Rao in NTR: Mahanayakudu (2019) and NTR: Kathanayakudu (2019); and Lord Rama in Sri Rama Rajyam (2011) featured at the 42nd IFFI. In his 100th film, he played Gautamiputra Satakarni, second-century ruler of the Satavahana dynasty in the epic war film Gautamiputra Satakarni (2017). Balakrishna has received three state Nandi Awards for Best Actor for his works in Narasimha Naidu (2001), Simha (2010), and Legend (2014)</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 143.25345517917103,
+            "ascendant": 5
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 246.6726886235235,
+                "cusp_degree": 6.672688623523499,
+                "motion_speed": -0.1232445382709395,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 56.06629295342148,
+                "cusp_degree": 26.06629295342148,
+                "motion_speed": 0.955428254170199,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 246.51557717804693,
+                "cusp_degree": 6.515577178046925,
+                "motion_speed": 15.30056289113217,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 52.67275408089496,
+                "cusp_degree": 22.67275408089496,
+                "motion_speed": 1.2275952534133734,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 359.2581847595376,
+                "cusp_degree": 29.258184759537585,
+                "motion_speed": 0.7407956067805622,
+                "zodiac": 12,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 78.63097609377215,
+                "cusp_degree": 18.630976093772148,
+                "motion_speed": 1.4365803953194773,
+                "zodiac": 3,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 263.69297055166123,
+                "cusp_degree": 23.692970551661233,
+                "motion_speed": -0.06053603632136076,
+                "zodiac": 9,
+                "house": 5,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 146.80042680361535,
+                "cusp_degree": 26.800426803615352,
+                "motion_speed": -0.17559677584618547,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 146.88140945722964,
+                "cusp_degree": 26.881409457229637,
+                "motion_speed": -0.05299204274464582,
+                "zodiac": 5,
+                "house": 1,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 326.88140945722967,
+                "motion_speed": -0.05299204274464582,
+                "cusp_degree": 26.881409457229665,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 326.8004268036153,
+                "motion_speed": -0.17559677584618547,
+                "cusp_degree": 26.800426803615323,
+                "zodiac": 11,
+                "house": 7,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1960-06-10",
+        "latitude": 13.08784,
+        "longitude": 80.27847,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2437095.5,
+        "solar_longitude": 55.807523954150724,
+        "lunar_longitude": 242.37041638561234,
+        "lunar_latitude": 4.98318800988939,
+        "sunrise": [
+            2437095.739914676,
+            [
+                5,
+                45,
+                29
+            ],
+            [
+                1960,
+                6,
+                10,
+                5.757952228188515
+            ]
+        ],
+        "sunset": [
+            2437096.2714752136,
+            [
+                18,
+                30,
+                55
+            ],
+            [
+                1960,
+                6,
+                10,
+                18.515405125916004
+            ]
+        ],
+        "moonrise": [
+            2437096.3170397137,
+            [
+                19,
+                36,
+                32
+            ],
+            [
+                1960,
+                6,
+                10,
+                19.60895312950015
+            ]
+        ],
+        "moonset": [
+            2437095.760775159,
+            [
+                6,
+                15,
+                31
+            ],
+            [
+                1960,
+                6,
+                10,
+                6.258603818714619
+            ]
+        ],
+        "tithi": [
+            16,
+            [
+                14,
+                51,
+                11
+            ]
+        ],
+        "nakshatra": [
+            "Anuradha",
+            17,
+            [
+                17,
+                25,
+                23
+            ],
+            "Jyeshtha",
+            [
+                38,
+                26,
+                56
+            ]
+        ],
+        "yoga": [
+            "Shubha",
+            22,
+            "Shukla",
+            [
+                37,
+                49,
+                1
+            ]
+        ],
+        "karana": [
+            31,
+            -0.7171480185598114,
+            32,
+            [
+                24,
+                39,
+                9
+            ]
+        ],
+        "vaara": "Shukrvara",
+        "lunar_phase": 186.56289243146162,
+        "masa": [
+            "Jyeshtha",
+            3,
+            false
+        ],
+        "ahargana": 1848630,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 33,
+        "day_duration": [
+            12.75745289772749,
+            [
+                12,
+                45,
+                27
+            ]
+        ]
+    }
+}

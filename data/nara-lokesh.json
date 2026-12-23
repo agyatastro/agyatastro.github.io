@@ -1,0 +1,243 @@
+{
+    "request": {
+        "name": "Nara Lokesh",
+        "title": "Politician (TDP)",
+        "year": 1983,
+        "month": 1,
+        "day": 23,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "location": "Hyderabad",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["ntr-family", "politician"],
+        "about": "<p>Nara Lokesh (born 23 January 1983) is an Indian politician currently serving as the Minister for Information Technology, Electronics and Communications, Real Time Governance and Human Resources Development in the Government of Andhra Pradesh. He is also the National working President of the Telugu Desam Party (TDP). He is the son of N. Chandrababu Naidu, the Chief Minister of Andhra Pradesh and President of the TDP. He previously served as the Minister for Panchayat Raj and Rural Development, and Information Technology, Electronics and Communications from 2017 to 2019, following his election as a Member of the Legislative Council (MLC) in 2017.</p><p>In the 2019 Andhra Pradesh Legislative Assembly election, Lokesh unsuccessfully contested as a Member of the Legislative Assembly (MLA) for the Mangalagiri Assembly constituency. In the 2024 Andhra Pradesh Legislative Assembly election, he was elected as an MLA for Mangalagiri.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 10.772973869281664,
+            "ascendant": 1
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 221.58493804189868,
+                "cusp_degree": 11.584938041898681,
+                "motion_speed": 0.16362606599555596,
+                "zodiac": 8,
+                "house": 8,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 279.06485009349143,
+                "cusp_degree": 9.06485009349143,
+                "motion_speed": 1.0171114439755242,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 21.917689562465434,
+                "cusp_degree": 21.917689562465434,
+                "motion_speed": 13.584654250393596,
+                "zodiac": 1,
+                "house": 1,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 298.3219865757551,
+                "cusp_degree": 28.32198657575509,
+                "motion_speed": 1.249475556084525,
+                "zodiac": 10,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 310.8765520605104,
+                "cusp_degree": 10.876552060510392,
+                "motion_speed": 0.7844678144870497,
+                "zodiac": 11,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 264.1727952499827,
+                "cusp_degree": 24.1727952499827,
+                "motion_speed": -0.6273772978592076,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 190.4635896577334,
+                "cusp_degree": 10.463589657733394,
+                "motion_speed": 0.0350096334980578,
+                "zodiac": 7,
+                "house": 7,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 70.29650168583206,
+                "cusp_degree": 10.296501685832055,
+                "motion_speed": 0.018096494446076538,
+                "zodiac": 3,
+                "house": 3,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 69.06116467330732,
+                "cusp_degree": 9.061164673307317,
+                "motion_speed": -0.052992037494935126,
+                "zodiac": 3,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 249.0611646733073,
+                "motion_speed": -0.052992037494935126,
+                "cusp_degree": 9.061164673307303,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 250.29650168583206,
+                "motion_speed": 0.018096494446076538,
+                "cusp_degree": 10.296501685832055,
+                "zodiac": 9,
+                "house": 9,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1983-01-23",
+        "latitude": 17.38405,
+        "longitude": 78.45636,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2445357.5,
+        "solar_longitude": 278.78937171161726,
+        "lunar_longitude": 18.253516573052654,
+        "lunar_latitude": -4.135290398473528,
+        "sunrise": [
+            2445357.787126878,
+            [
+                6,
+                53,
+                28
+            ],
+            [
+                1983,
+                1,
+                23,
+                6.891045067459345
+            ]
+        ],
+        "sunset": [
+            2445358.251734762,
+            [
+                18,
+                2,
+                30
+            ],
+            [
+                1983,
+                1,
+                23,
+                18.041634287685156
+            ]
+        ],
+        "moonrise": [
+            2445358.0279687336,
+            [
+                12,
+                40,
+                16
+            ],
+            [
+                1983,
+                1,
+                23,
+                12.671249605715275
+            ]
+        ],
+        "moonset": [
+            2445357.539041039,
+            [
+                0,
+                56,
+                13
+            ],
+            [
+                1983,
+                1,
+                23,
+                0.9369849376380444
+            ]
+        ],
+        "tithi": [
+            9,
+            [
+                23,
+                7,
+                27
+            ]
+        ],
+        "nakshatra": [
+            "Revati",
+            27,
+            [
+                15,
+                0,
+                9
+            ],
+            "Ashwini",
+            [
+                38,
+                7,
+                28
+            ]
+        ],
+        "yoga": [
+            "Shubha",
+            22,
+            "Shukla",
+            [
+                42,
+                41,
+                31
+            ]
+        ],
+        "karana": [
+            16,
+            -4.186836594336114,
+            17,
+            [
+                21,
+                45,
+                49
+            ]
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 99.46414486143539,
+        "masa": [
+            "Pausha",
+            10,
+            false
+        ],
+        "ahargana": 1856892,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 56,
+        "day_duration": [
+            11.150589220225811,
+            [
+                11,
+                9,
+                2
+            ]
+        ]
+    }
+}

@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Shri N. T. Rama Rao",
+        "title": "Chief Minister, Politician, Founder (TDP), Actor",
+        "year": 1923,
+        "month": 5,
+        "day": 28,
+        "hour": 16,
+        "minute": 45,
+        "second": 0,
+        "latitude": 16.43547,
+        "longitude": 80.99555,
+        "location": "Gudivada",
+        "gender": "male",
+        "agyat_rating": "AA",
+        "related": ["ntr-family", "chief-minister", "politician", "actor"],
+        "advanced": "death by heart attack",
+        "about": "<p>Nandamuri Taraka Rama Rao (28 May 1923 – 18 January 1996), often referred to by his initials NTR, was an Indian actor, film director, film producer, screenwriter, film editor, philanthropist, and politician who served as the chief minister of Andhra Pradesh over three terms for seven years. In 1982, he founded the Telugu Desam Party (TDP), the first regional party of Andhra Pradesh, and the first and only regional party to serve as the main opposition in the Lok Sabha. He is regarded as one of the most influential figures of Indian cinema. He starred in over 300 films, predominantly in Telugu cinema, and was referred to as \"Viswa Vikhyatha Nata Sarvabhouma\" (transl. Universally-renowned star of acting). He was one of the earliest method actors of Indian cinema. In 2013, Rao was voted as \"Greatest Indian Actor of All Time\" in a CNN-IBN national poll conducted on the occasion of the Centenary of Indian Cinema.</p><p>Rama Rao made his debut as an actor in a Telugu social film Mana Desam, directed by L. V. Prasad in 1949. His breakthrough performance was in Raju Peda (1954) and he gained popularity in the 1960s, becoming well known for his portrayals of Hindu deities, especially Krishna, Shiva and Rama, roles which have made him a \"messiah of the masses\" and a prominent figure in cinema. He later became known for portraying antagonistic characters and Robin Hood-esque hero characters in films. He starred in such films as Pathala Bhairavi (1951), the only south Indian film screened at the first International Film Festival of India, Malliswari (1951), featured at Peking Film Festival, Beijing, China, the enduring classics Mayabazar (1957) and Nartanasala (1963), featured at the Afro-Asian Film Festival that was held in Jakarta, Indonesia. All the four films were included in CNN-IBN's list of \"100 greatest Indian films of all time\". He co-produced Ummadi Kutumbam, nominated by Film Federation of India as one of its entries to the 1968 Moscow Film Festival.Besides Telugu, he has also acted in a few Tamil films.</p><p>Rama Rao has received numerous honours and accolades, including the Padma Shri in 1968. He also received three National Film Awards for co-producing Thodu Dongalu (1954) and Seetharama Kalyanam (1960) under National Art Theater, Madras, and for directing Varakatnam (1970). Rao garnered the Nandi Award for Best Actor for Kodalu Diddina Kapuram in 1970, and the Inaugural Filmfare Award for Best Actor – Telugu in 1972 for Badi Panthulu.</p><p>He served four tumultuous terms as Chief Minister of Andhra Pradesh between 1983 and 1995. He was a strong advocate of a distinct Telugu cultural identity, distinguishing it from the erstwhile Madras State with which it was often associated. At the national level, he was instrumental in the formation of the National Front, a coalition of non-Congress parties which governed India in 1989 and 1990. His political career brought vast changes in the polity and political landscape of India since its independence.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 199.66150091933474,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 198.53808334567725,
+                "cusp_degree": 18.53808334567725,
+                "motion_speed": -0.10582969173896196,
+                "zodiac": 7,
+                "house": 1,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 43.31586648235227,
+                "cusp_degree": 13.31586648235227,
+                "motion_speed": 0.9589532838117749,
+                "zodiac": 2,
+                "house": 8,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 198.85392179618145,
+                "cusp_degree": 18.853921796181453,
+                "motion_speed": 14.998656823940557,
+                "zodiac": 7,
+                "house": 1,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 15.456689949907787,
+                "cusp_degree": 15.456689949907787,
+                "motion_speed": 1.2041288990620553,
+                "zodiac": 1,
+                "house": 7,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 65.6199217604851,
+                "cusp_degree": 5.619921760485099,
+                "motion_speed": 0.6595796521588296,
+                "zodiac": 3,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 44.305676123608606,
+                "cusp_degree": 14.305676123608606,
+                "motion_speed": -0.5617168726904956,
+                "zodiac": 2,
+                "house": 8,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 170.88165988251617,
+                "cusp_degree": 20.881659882516175,
+                "motion_speed": -0.03167318631758039,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 144.41049270364326,
+                "cusp_degree": 24.410492703643257,
+                "motion_speed": -0.13504046718764684,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 143.74761758854223,
+                "cusp_degree": 23.747617588542226,
+                "motion_speed": -0.05299214471359221,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 323.7476175885422,
+                "motion_speed": -0.05299214471359221,
+                "cusp_degree": 23.747617588542198,
+                "zodiac": 11,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 324.4104927036433,
+                "motion_speed": -0.13504046718764684,
+                "cusp_degree": 24.410492703643285,
+                "zodiac": 11,
+                "house": 5,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1923-05-28",
+        "latitude": 16.43547,
+        "longitude": 80.99555,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2423567.5,
+        "solar_longitude": 42.86631737349717,
+        "lunar_longitude": 191.83384502688207,
+        "lunar_latitude": 3.7056378266530716,
+        "sunrise": [
+            2423567.733750641,
+            [
+                5,
+                36,
+                36
+            ],
+            [
+                1923,
+                5,
+                28,
+                5.610015381127596
+            ]
+        ],
+        "sunset": [
+            2423568.27048234,
+            [
+                18,
+                29,
+                30
+            ],
+            [
+                1923,
+                5,
+                28,
+                18.49157615751028
+            ]
+        ],
+        "moonrise": [
+            2423568.195361459,
+            [
+                16,
+                41,
+                19
+            ],
+            [
+                1923,
+                5,
+                28,
+                16.68867501989007
+            ]
+        ],
+        "moonset": [
+            2423567.6513625085,
+            [
+                3,
+                37,
+                58
+            ],
+            [
+                1923,
+                5,
+                28,
+                3.632700204849243
+            ]
+        ],
+        "tithi": [
+            13,
+            [
+                17,
+                38,
+                57
+            ]
+        ],
+        "nakshatra": [
+            "Hasta",
+            13,
+            [
+                12,
+                22,
+                27
+            ],
+            "Chitra",
+            [
+                33,
+                41,
+                48
+            ]
+        ],
+        "yoga": [
+            "Variyan",
+            17,
+            "Parigha",
+            [
+                33,
+                31,
+                34
+            ]
+        ],
+        "karana": [
+            24,
+            -5.031656104313413,
+            25,
+            [
+                17,
+                32,
+                23
+            ]
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 148.9675276533849,
+        "masa": [
+            "Vaisakha",
+            2,
+            false
+        ],
+        "ahargana": 1835102,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 56,
+        "day_duration": [
+            12.881560776382685,
+            [
+                12,
+                52,
+                54
+            ]
+        ]
+    }
+}

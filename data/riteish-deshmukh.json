@@ -1,0 +1,238 @@
+{
+    "request": {
+        "name": "Riteish Deshmukh",
+        "title": "Actor, Cinema Producer",
+        "year": 1978,
+        "month": 10,
+        "day": 17,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 18.39721,
+        "longitude": 76.56784,
+        "location": "Latur",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["deshmukh-family","cinema-producer", "actor"],
+        "advanced": "career",
+        "about": "<p>Riteish Vilasrao Deshmukh (born 17 December 1978) is an Indian actor, filmmaker and television presenter who predominantly works in Hindi and Marathi films. Known for his exceptional ability to perform both serious and comic roles, Deshmukh is a recipient of several accolades including a National Film Award, a Filmfare Award Marathi and five IIFA Awards.</p><p>Born to politician and former Chief Minister of Maharashtra, Vilasrao Deshmukh, Deshmukh began his acting career with the film Tujhe Meri Kasam (2003). He has since worked in several successful comedies such as Masti (2004), Kyaa Kool Hai Hum (2005), Bluffmaster! (2005), Malamaal Weekly (2006), Heyy Babyy (2007), Dhamaal (2007), Housefull (2010), Double Dhamaal (2011), Housefull 2 (2012), Kyaa Super Kool Hain Hum (2012), Grand Masti (2013), Housefull 3 (2016), Total Dhamaal (2019), Housefull 4 (2019) and Housefull 5 (2025). He has additionally earned praises for portraying a serial killer in Ek Villain (2014), and a corrupt politician in Raid 2 (2025), both of which were critical and commercial successes.</p><p>In Marathi cinema, Deshmukh started off as a producer with Balak-Palak (2013), and had his first acting role in the action film Lai Bhaari (2014). Deshmukh made his directorial debut with Ved (2022). He also portrayed Chattrapati Shivaji in his next Raja Shivaji (2026), both of which are among the highest-grossing Marathi films, latter being the highest-grossing Marathi film of all time.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 256.8743664096163,
+            "ascendant": 9
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 103.07300117764574,
+                "cusp_degree": 13.073001177645736,
+                "motion_speed": 0.11643143391057308,
+                "zodiac": 4,
+                "house": 8,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 179.97527013791677,
+                "cusp_degree": 29.975270137916766,
+                "motion_speed": 0.991887685233015,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 12.68058567088481,
+                "cusp_degree": 12.68058567088481,
+                "motion_speed": 13.365976741706675,
+                "zodiac": 1,
+                "house": 5,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 209.2298405817341,
+                "cusp_degree": 29.229840581734095,
+                "motion_speed": 0.034899627369450445,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 205.24266114739635,
+                "cusp_degree": 25.242661147396348,
+                "motion_speed": 0.7008800445274898,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 191.2510207340459,
+                "cusp_degree": 11.251020734045909,
+                "motion_speed": 1.5646433267621356,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 136.44829782510317,
+                "cusp_degree": 16.448297825103168,
+                "motion_speed": 0.10336108564211677,
+                "zodiac": 5,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 153.0499820112622,
+                "cusp_degree": 3.0499820112621876,
+                "motion_speed": -0.061792064003187853,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 151.6757430812574,
+                "cusp_degree": 1.6757430812573944,
+                "motion_speed": -0.05299200851859968,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 331.6757430812574,
+                "motion_speed": -0.05299200851859968,
+                "cusp_degree": 1.6757430812573944,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 333.04998201126216,
+                "motion_speed": -0.061792064003187853,
+                "cusp_degree": 3.049982011262159,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1978-10-17",
+        "latitude": 18.39721,
+        "longitude": 76.56784,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2443798.5,
+        "solar_longitude": 179.7066550992141,
+        "lunar_longitude": 9.049820747877625,
+        "lunar_latitude": -3.074282952468946,
+        "sunrise": [
+            2443798.7648724564,
+            [
+                6,
+                21,
+                25
+            ],
+            [
+                1978,
+                10,
+                17,
+                6.3569389544427395
+            ]
+        ],
+        "sunset": [
+            2443799.2477579233,
+            [
+                17,
+                56,
+                46
+            ],
+            [
+                1978,
+                10,
+                17,
+                17.946190159767866
+            ]
+        ],
+        "moonrise": [
+            2443799.2856078097,
+            [
+                18,
+                51,
+                17
+            ],
+            [
+                1978,
+                10,
+                17,
+                18.85458743199706
+            ]
+        ],
+        "moonset": [
+            2443798.795207156,
+            [
+                7,
+                5,
+                6
+            ],
+            [
+                1978,
+                10,
+                17,
+                7.0849717408418655
+            ]
+        ],
+        "tithi": [
+            16,
+            [
+                11,
+                29,
+                39
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Bhadrapada",
+            26,
+            [
+                7,
+                36,
+                15
+            ],
+            "Revati",
+            [
+                31,
+                43,
+                15
+            ]
+        ],
+        "yoga": [
+            "Vajra",
+            14
+        ],
+        "karana": [
+            31,
+            -3.787653382544505,
+            32,
+            [
+                22,
+                19,
+                24
+            ]
+        ],
+        "vaara": "Mangalvara",
+        "lunar_phase": 189.34316564866353,
+        "masa": [
+            "Ashwin",
+            7,
+            false
+        ],
+        "ahargana": 1855333,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 51,
+        "day_duration": [
+            11.589251205325127,
+            [
+                11,
+                35,
+                21
+            ]
+        ]
+    }
+}

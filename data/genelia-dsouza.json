@@ -1,0 +1,243 @@
+{
+    "request": {
+        "name": "Genelia D'Souza",
+        "title": "Actor",
+        "year": 1987,
+        "month": 8,
+        "day": 5,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["deshmukh-family","actor"],
+        "about": "</p><p>Genelia Deshmukh (née D'Souza; born 5 August 1987), also credited professionally as Genelia, is an Indian actress who predominantly appears in Hindi, Telugu, and Tamil films. Described in the media as one of the leading South Indian actresses of the 2000s, D'Souza is a recipient of several accolades including a Filmfare Award South and two Nandi Awards.</p><p>After gaining attention in a Parker Pen commercial with Amitabh Bachchan, D'Souza began her acting career with the Hindi film Tujhe Meri Kasam (2003), and earned recognition in the Tamil film Boys, the same year. D'Souza received the Filmfare Award for Best Actress – Telugu for portraying a bubbly girl in the romantic comedy Bommarillu (2006). She further earned praises for her portrayals in the 2008 romantic comedies Santosh Subramaniam and Jaane Tu... Ya Jaane Na. D'Souza established herself with commercially successful films—Satyam (2003), Masti (2004), Sye (2004), Sachein (2005), Happy (2006), Dhee (2007), Ready (2008), Katha (2009), Urumi (2011), Force (2011), Velayudham (2011) and Tere Naal Love Ho Gaya (2012). Her performances in Bommarillu and Katha earned her two Nandi Special Jury Award.</p><p>Following her marriage, she took a hiatus from acting. D'Souza had a career comeback with the Marathi film Ved (2022), for which she received a nomination for the Filmfare Award for Best Actress – Marathi. She further earned box office success with Sitaare Zameen Par (2025) and Raja Shivaji (2026). In addition to acting in films, D'Souza hosted the television shows Big Switch (2009) and Ladies vs Gentlemen (2020).</p><p>D'Souza is married to actor Riteish Deshmukh, with whom she has two sons. She is a celebrity endorser for several brands and products.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 187.91250274160373,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 5.697185671846029,
+                "cusp_degree": 5.697185671846029,
+                "motion_speed": 0.04731860749348606,
+                "zodiac": 1,
+                "house": 7,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 108.64407595697399,
+                "cusp_degree": 18.644075956973992,
+                "motion_speed": 0.9572645951418789,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 230.29840687711737,
+                "cusp_degree": 20.298406877117372,
+                "motion_speed": 14.363290078755423,
+                "zodiac": 8,
+                "house": 2,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 103.69091882734104,
+                "cusp_degree": 13.690918827341036,
+                "motion_speed": 1.2325382361393833,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 115.15352963485856,
+                "cusp_degree": 25.153529634858558,
+                "motion_speed": 0.6357959101107701,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 93.38336225637494,
+                "cusp_degree": 3.3833622563749373,
+                "motion_speed": 1.7699338767842043,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 231.00905334155985,
+                "cusp_degree": 21.00905334155985,
+                "motion_speed": -0.022372435973695683,
+                "zodiac": 8,
+                "house": 2,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 340.0441445480464,
+                "cusp_degree": 10.044144548046404,
+                "motion_speed": -0.07499680876549927,
+                "zodiac": 12,
+                "house": 6,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 341.35935973536516,
+                "cusp_degree": 11.35935973536516,
+                "motion_speed": -0.052992024799236606,
+                "zodiac": 12,
+                "house": 6,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 161.35935973536516,
+                "motion_speed": -0.052992024799236606,
+                "cusp_degree": 11.35935973536516,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 160.04414454804646,
+                "motion_speed": -0.07499680876549927,
+                "cusp_degree": 10.04414454804646,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1987-08-05",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2447012.5,
+        "solar_longitude": 108.3848236424399,
+        "lunar_longitude": 226.42460154489893,
+        "lunar_latitude": -4.690955383954954,
+        "sunrise": [
+            2447012.7638931414,
+            [
+                6,
+                20,
+                0
+            ],
+            [
+                1987,
+                8,
+                5,
+                6.333435393869877
+            ]
+        ],
+        "sunset": [
+            2447013.2977724657,
+            [
+                19,
+                8,
+                48
+            ],
+            [
+                1987,
+                8,
+                5,
+                19.14653917774558
+            ]
+        ],
+        "moonrise": [
+            2447013.136810999,
+            [
+                15,
+                17,
+                0
+            ],
+            [
+                1987,
+                8,
+                5,
+                15.283463973551989
+            ]
+        ],
+        "moonset": [
+            2447012.569263355,
+            [
+                1,
+                39,
+                44
+            ],
+            [
+                1987,
+                8,
+                5,
+                1.6623205170035362
+            ]
+        ],
+        "tithi": [
+            10,
+            [
+                9,
+                51,
+                42
+            ],
+            11,
+            [
+                31,
+                6,
+                23
+            ]
+        ],
+        "nakshatra": [
+            "Vishakha",
+            16,
+            [
+                23,
+                8,
+                55
+            ],
+            "Anuradha",
+            [
+                44,
+                51,
+                41
+            ]
+        ],
+        "yoga": [
+            "Indra",
+            25
+        ],
+        "karana": [
+            19,
+            -4.5014097495630665,
+            20,
+            [
+                19,
+                44,
+                22
+            ]
+        ],
+        "vaara": "Budhvara",
+        "lunar_phase": 118.03977790245904,
+        "masa": [
+            "Ashadha",
+            4,
+            false
+        ],
+        "ahargana": 1858547,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 0,
+        "day_duration": [
+            12.813103783875704,
+            [
+                12,
+                48,
+                47
+            ]
+        ]
+    }
+}

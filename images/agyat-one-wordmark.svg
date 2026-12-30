@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">agyat.one</title>
+  <desc id="logo-description">Agyat.One wordmark in burgundy and gold.</desc>
+  <text x="8" y="87" fill="#510400" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" letter-spacing="-4">agyat</text>
+  <text x="226" y="87" fill="#D4AF37" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" letter-spacing="-4">.one</text>
+  <path d="M12 103H508" fill="none" stroke="#D4AF37" stroke-linecap="round" stroke-width="3"/>
+</svg>

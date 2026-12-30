@@ -1,4 +1,4 @@
-const CACHE_NAME = 'agyat-astrology-v2.5.25';
+const CACHE_NAME = 'agyat-astrology-v2.5.26';
 const OFFLINE_URL = '/offline.html';
 const ASSETS_TO_CACHE = [
   '/',

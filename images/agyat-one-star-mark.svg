@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 120" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">agyat.one with star A</title>
+  <desc id="logo-description">A burgundy letter A with a gold star replacing its bridge, followed by the Agyat.One wordmark.</desc>
+  <g fill="none" stroke="#510400" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+    <path d="M18 96 54 19q5-10 10 0l36 77"/>
+    <path d="M42 77h8m28 0h8"/>
+  </g>
+  <path d="m64 54 6.5 13.2 14.6 2.1-10.6 10.3 2.5 14.5L64 87.3 51 94.1l2.5-14.5L42.9 69.3l14.6-2.1z" fill="#D4AF37" stroke="#FAF7F7" stroke-linejoin="round" stroke-width="2"/>
+  <text x="128" y="84" fill="#510400" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="700" letter-spacing="-3">agyat</text>
+  <text x="318" y="84" fill="#D4AF37" font-family="Georgia, 'Times New Roman', serif" font-size="70" font-weight="700" letter-spacing="-3">.one</text>
+  <path d="M130 103H600" fill="none" stroke="#D4AF37" stroke-linecap="round" stroke-width="3"/>
+</svg>

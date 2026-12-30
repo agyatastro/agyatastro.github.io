@@ -1,0 +1,236 @@
+{
+    "request": {
+        "name": "Miguel Díaz-Canel",
+        "title": "President, Politician",
+        "year": 1960,
+        "month": 4,
+        "day": 20,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 22.31184,
+        "longitude": -79.6544,
+        "location": "Placetas",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "about": "<p>Miguel Díaz-Canel Bermúdez (Latin American Spanish: [miˈɣel ˈdi.as kaˈnel]; born 20 April 1960) is a Cuban politician and engineer who has served as the 8th first secretary of the Communist Party of Cuba and the leader of Cuba since 2021. In 2019 he became the 17th president of Cuba and was president of the Council of State from 2018 until 2019.</p><p>Díaz-Canel succeeded the brothers Fidel and Raúl Castro, becoming Cuba's first leader who was not a Castro since the Cuban Revolution ended in 1959, and its first head of state since 1976 not from the Castro family. He has been a member of the Cuban Politburo since 2003. He served as Minister of Higher Education from 2009 until 2012, when he was promoted to Vice President of the Council of Ministers. In 2013, he was elected as First Vice President of the Council of State.</p><p>In 2018, Díaz-Canel succeeded Raúl Castro as President of the Council. After a new constitution was enacted, he assumed the recreated office of President of Cuba. On 19 April 2021, he was appointed First Secretary of the Communist Party of Cuba following Raúl Castro's exit from the role.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 97.22781388942764,
+            "ascendant": 4
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 250.31350950039058,
+                "cusp_degree": 10.31350950039058,
+                "motion_speed": -0.0016136737203648623,
+                "zodiac": 9,
+                "house": 6,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 7.30460035294657,
+                "cusp_degree": 7.30460035294657,
+                "motion_speed": 0.9757830930907937,
+                "zodiac": 1,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 305.0599365674367,
+                "cusp_degree": 5.059936567436694,
+                "motion_speed": 13.504584501694222,
+                "zodiac": 11,
+                "house": 8,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 350.5642593133271,
+                "cusp_degree": 20.564259313327113,
+                "motion_speed": 1.230127666158141,
+                "zodiac": 12,
+                "house": 9,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 320.910159613769,
+                "cusp_degree": 20.910159613768997,
+                "motion_speed": 0.7697839161848397,
+                "zodiac": 11,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 343.1577166385253,
+                "cusp_degree": 13.1577166385253,
+                "motion_speed": 1.4737124915545434,
+                "zodiac": 12,
+                "house": 9,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 265.0885748249178,
+                "cusp_degree": 25.088574824917828,
+                "motion_speed": 0.011279622711582834,
+                "zodiac": 9,
+                "house": 6,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 150.91133240212125,
+                "cusp_degree": 0.9113324021212463,
+                "motion_speed": 0.025622590465486365,
+                "zodiac": 6,
+                "house": 3,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 149.5608200260167,
+                "cusp_degree": 29.5608200260167,
+                "motion_speed": -0.05299207596912657,
+                "zodiac": 5,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 329.5608200260167,
+                "motion_speed": -0.05299207596912657,
+                "cusp_degree": 29.5608200260167,
+                "zodiac": 11,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 330.9113324021213,
+                "motion_speed": 0.025622590465486365,
+                "cusp_degree": 0.9113324021212748,
+                "zodiac": 12,
+                "house": 9,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1960-04-20",
+        "latitude": 22.31184,
+        "longitude": -79.6544,
+        "time_zone": "America/Havana",
+        "offset": -5,
+        "julday": 2437044.5,
+        "solar_longitude": 6.61330690007144,
+        "lunar_longitude": 295.4338293419748,
+        "lunar_latitude": 3.0241382619094535,
+        "sunrise": [
+            2437044.748739857,
+            [
+                5,
+                58,
+                11
+            ],
+            [
+                1960,
+                4,
+                20,
+                5.969756573438644
+            ]
+        ],
+        "sunset": [
+            2437045.2757231444,
+            [
+                18,
+                37,
+                2
+            ],
+            [
+                1960,
+                4,
+                20,
+                18.617355465888977
+            ]
+        ],
+        "moonrise": [
+            2437044.60390633,
+            [
+                2,
+                29,
+                38
+            ],
+            [
+                1960,
+                4,
+                20,
+                2.493751924484968
+            ]
+        ],
+        "moonset": [
+            2437045.0906493166,
+            [
+                14,
+                10,
+                32
+            ],
+            [
+                1960,
+                4,
+                20,
+                14.175583597272635
+            ]
+        ],
+        "tithi": [
+            25,
+            [
+                27,
+                27,
+                49
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Ashadha",
+            21,
+            [
+                8,
+                52,
+                50
+            ],
+            "Shravana",
+            [
+                32,
+                43,
+                37
+            ]
+        ],
+        "yoga": [
+            "Shukla",
+            23
+        ],
+        "karana": [
+            49,
+            -0.5998254987628684,
+            50,
+            [
+                27,
+                53,
+                29
+            ]
+        ],
+        "vaara": "Budhvara",
+        "lunar_phase": 288.82052244190334,
+        "masa": [
+            "Chaitra",
+            1,
+            false
+        ],
+        "ahargana": 1848579,
+        "ritu": "Hemant Ritu (Pre-Winter)",
+        "samvatsara": 33,
+        "day_duration": [
+            12.647598892450333,
+            [
+                12,
+                38,
+                51
+            ]
+        ]
+    }
+}

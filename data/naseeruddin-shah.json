@@ -13,8 +13,8 @@
         "location": "Barabanki",
         "gender": "male",
         "agyat_rating": "AX",
-        "related": ["actor"],
-        "advanced": "Padma Bhushan, Padma Shree, prolonged career",
+        "related": ["padma-bhushan-awardee", "padma-shri-awardee", "actor"],
+        "advanced": "Padma Bhushan, Padma Shri, prolonged career",
         "about": "<p>Naseeruddin Shah (Hindustani pronunciation: [nəsiːɾʊd̪ːiːn ʃɑːɦ]; born 20 July 1950) is an Indian actor who works primarily in Hindi films. One of the most prolific actors of Indian cinema, especially in the parallel cinema movement, he has also starred in various international productions. He is the recipient of several accolades, including three National Film Awards, three Filmfare Awards and the Volpi Cup for Best Actor at the Venice Film Festival. The Government of India honoured him with the Padma Shri in 1987 and the Padma Bhushan in 2003 for his contributions to Indian cinema.</p><p>In 1982, he married his second wife, actress Ratna Pathak, daughter of actress Dina Pathak, with whom he has two sons. His sister-in-law is actress Supriya Pathak, who is married to actor Pankaj Kapur.</p>"
     },
     "response": {

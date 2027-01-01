@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Gaurav Munjal",
+        "title": "Businessperson (Unacademy), Engineer",
+        "year": 1990,
+        "month": 9,
+        "day": 8,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 26.91962,
+        "longitude": 75.78781,
+        "location": "Jaipur",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["bussinessperson"],
+        "advanced": "failed career",
+        "about": "Gaurav Munjal was born on September 8, 1990, in Rajasthan, India, with some sources specifying Jaipur as his birthplace. He grew up in a middle-class family that valued education, attending St. Xavier’s Senior Secondary School in Jaipur before pursuing a B.Tech in Computer Engineering at NMIMS University, Mumbai"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 217.81091792829034,
+            "ascendant": 8
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 100.53709474776159,
+                "cusp_degree": 10.537094747761586,
+                "motion_speed": 0.1930659534210692,
+                "zodiac": 4,
+                "house": 9,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 141.62866574873146,
+                "cusp_degree": 21.628665748731464,
+                "motion_speed": 0.9705941088881815,
+                "zodiac": 5,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 3.6338457137653273,
+                "cusp_degree": 3.6338457137653273,
+                "motion_speed": 14.351270841761691,
+                "zodiac": 1,
+                "house": 6,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 127.41059443180895,
+                "cusp_degree": 7.410594431808946,
+                "motion_speed": 1.2359500358340547,
+                "zodiac": 5,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 39.96930346654896,
+                "cusp_degree": 9.969303466548958,
+                "motion_speed": 0.45101743911191594,
+                "zodiac": 2,
+                "house": 7,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 141.42359117829525,
+                "cusp_degree": 21.423591178295254,
+                "motion_speed": -0.9815913249981238,
+                "zodiac": 5,
+                "house": 10,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 265.1558188120991,
+                "cusp_degree": 25.155818812099085,
+                "motion_speed": -0.024140557281176613,
+                "zodiac": 9,
+                "house": 2,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 282.9339975136542,
+                "cusp_degree": 12.93399751365422,
+                "motion_speed": -0.09083340876836046,
+                "zodiac": 10,
+                "house": 3,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 281.4783732875656,
+                "cusp_degree": 11.478373287565603,
+                "motion_speed": -0.052992046690109394,
+                "zodiac": 10,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 101.4783732875656,
+                "motion_speed": -0.052992046690109394,
+                "cusp_degree": 11.478373287565603,
+                "zodiac": 4,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 102.93399751365422,
+                "motion_speed": -0.09083340876836046,
+                "cusp_degree": 12.93399751365422,
+                "zodiac": 4,
+                "house": 9,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1990-09-08",
+        "latitude": 26.91962,
+        "longitude": 75.78781,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2448142.5,
+        "solar_longitude": 141.36581666858885,
+        "lunar_longitude": 359.74966336412183,
+        "lunar_latitude": 5.0271941727158875,
+        "sunrise": [
+            2448142.7588895485,
+            [
+                6,
+                12,
+                48
+            ],
+            [
+                1990,
+                9,
+                8,
+                6.213349163532257
+            ]
+        ],
+        "sunset": [
+            2448143.275090014,
+            [
+                18,
+                36,
+                8
+            ],
+            [
+                1990,
+                9,
+                8,
+                18.602160338312387
+            ]
+        ],
+        "moonrise": [
+            2448143.3703996213,
+            [
+                20,
+                53,
+                23
+            ],
+            [
+                1990,
+                9,
+                8,
+                20.88959091156721
+            ]
+        ],
+        "moonset": [
+            2448142.8852647603,
+            [
+                9,
+                14,
+                47
+            ],
+            [
+                1990,
+                9,
+                8,
+                9.2463542483747
+            ]
+        ],
+        "tithi": [
+            19,
+            [
+                23,
+                27,
+                17
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Bhadrapada",
+            26,
+            [
+                23,
+                17,
+                43
+            ],
+            "Revati",
+            [
+                45,
+                33,
+                38
+            ]
+        ],
+        "yoga": [
+            "Vriddhi",
+            10,
+            "Dhruva",
+            [
+                35,
+                3,
+                27
+            ]
+        ],
+        "karana": [
+            36,
+            -2.7809943180546384,
+            37,
+            [
+                22,
+                44,
+                36
+            ]
+        ],
+        "vaara": "Shanivara",
+        "lunar_phase": 218.38384669553298,
+        "masa": [
+            "Bhadrapada",
+            6,
+            false
+        ],
+        "ahargana": 1859677,
+        "ritu": "Shishir Ritu (Winter)",
+        "samvatsara": 4,
+        "day_duration": [
+            12.38881117478013,
+            [
+                12,
+                23,
+                20
+            ]
+        ]
+    }
+}

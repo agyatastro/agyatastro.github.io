@@ -1,0 +1,250 @@
+{
+    "request": {
+        "name": "Jwala Gutta",
+        "title": "Sportsperson (Badminton)",
+        "year": 1983,
+        "month": 8,
+        "day": 7,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 20.73933,
+        "longitude": 78.59784,
+        "location": "Wardha",
+        "gender": "female",
+        "agyat_rating": "AA",
+        "related": ["sportsperson"],
+        "advanced": "marriage",
+        "about": "<p>Jwala Gutta (born 7 September 1983) is an Indian badminton player. Beginning in the late 1990s, she represented India at international events in both mixed and women's doubles formats. She has a total of 316 match wins in both the disciplines—the most by any Indian—and peaked at no. 6 in the world rankings. Gutta has won medals at numerous tournaments on the BWF circuit including a silver at the 2009 Superseries Masters Finals and a bronze at the 2011 World Championships.</p><p>Born in Wardha to a Chinese mother and a Telugu father, she began playing badminton at a young age. A fourteen-time National Champion, Gutta played with Shruti Kurien earlier in her career, but found greater international success with Ashwini Ponnappa. The pair consistently figured among the top-twenty in the BWF World Ranking reaching as high as no. 10 in 2015. Gutta is the first badminton player of Indian origin to qualify for two events in the Olympics–women's doubles with Ponnappa and mixed doubles with V. Diju at London. Gutta is known for her skilled left-handed stroke-play and is one of the very few doubles players to use a forehand service.</p><p>Gutta has won numerous medals for Indian badminton including the bronze medal 2011 BWF World Championships in London and a gold and silver at 2010 and 2014 Commonwealth Games respectively in the women's doubles event which were the first for the country in the discipline. Other achievements include the historic bronze medal at the 2014 Thomas & Uber Cup held in New Delhi, a bronze medal at Badminton Asia Championships in the same year and final and semi-final appearances in many big international events most notably the finals appearance at the 2009 BWF Super Series Masters Finals, alongside Diju which was the first for the country in any discipline.</p><p>Gutta has been credited with bringing recognition for doubles badminton in India, first with her mixed doubles partner Diju with whom she peaked at no. 6 in 2010 becoming the first doubles partnership from the country to be ranked among the top-10 and later with her partnership with Ponnappa in women's doubles matches. She paired with Ponappa at the Rio 2016 Olympics where the pair crashed out in the group stage with two consecutive losses at the hands of opponents from Japan and Netherlands. Gutta has won medals at all major international badminton tournaments and multi-sport events, except for the Olympics.</p><p>In addition to her badminton career, Gutta has been vocal about social issues she advocates for, ranging from fair treatment of women in sports, health and education, to women's empowerment and gender equality.</p><p>She has been listed several times among the most inspiring sportswomen of India. She was awarded the Arjuna Award, India's second highest sporting award, for her achievements. Gutta was married to badminton player Chetan Anand from 2005 to 2011. She told ESPN that she was contemplating retirement, after entering negotiations for a coaching role for BAI in May 2017</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 194.55099512946674,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 217.56834007193729,
+                "cusp_degree": 7.5683400719372855,
+                "motion_speed": 0.02723674109579782,
+                "zodiac": 8,
+                "house": 2,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 110.57834485702908,
+                "cusp_degree": 20.57834485702908,
+                "motion_speed": 0.9584626082265313,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 88.7628007063351,
+                "cusp_degree": 28.7628007063351,
+                "motion_speed": 15.032993375302583,
+                "zodiac": 3,
+                "house": 9,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 135.64201232596815,
+                "cusp_degree": 15.642012325968153,
+                "motion_speed": -0.1345189510340974,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            },
+            "Mars": {
+                "degree": 92.20295715746151,
+                "cusp_degree": 2.202957157461512,
+                "motion_speed": 0.650625144871151,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 135.05991863433533,
+                "cusp_degree": 15.059918634335332,
+                "motion_speed": 1.4009602661233846,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 185.1870717529694,
+                "cusp_degree": 5.187071752969388,
+                "motion_speed": 0.05756463445944719,
+                "zodiac": 7,
+                "house": 1,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 60.41433483832942,
+                "cusp_degree": 0.41433483832941675,
+                "motion_speed": -0.06321099103195775,
+                "zodiac": 3,
+                "house": 9,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 58.674726785672256,
+                "cusp_degree": 28.674726785672256,
+                "motion_speed": -0.052992053429107525,
+                "zodiac": 2,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 238.67472678567225,
+                "motion_speed": -0.052992053429107525,
+                "cusp_degree": 28.67472678567225,
+                "zodiac": 8,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 240.4143348383294,
+                "motion_speed": -0.06321099103195775,
+                "cusp_degree": 0.41433483832940965,
+                "zodiac": 9,
+                "house": 3,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1983-08-07",
+        "latitude": 20.73933,
+        "longitude": 78.59784,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2445553.5,
+        "solar_longitude": 110.3187730299242,
+        "lunar_longitude": 84.70228219483006,
+        "lunar_latitude": 2.1109104575184583,
+        "sunrise": [
+            2445553.7468381175,
+            [
+                5,
+                55,
+                27
+            ],
+            [
+                1983,
+                8,
+                7,
+                5.924114819616079
+            ]
+        ],
+        "sunset": [
+            2445554.2827257128,
+            [
+                18,
+                47,
+                8
+            ],
+            [
+                1983,
+                8,
+                7,
+                18.78541710600257
+            ]
+        ],
+        "moonrise": [
+            2445553.6635117545,
+            [
+                3,
+                55,
+                27
+            ],
+            [
+                1983,
+                8,
+                7,
+                3.924282107502222
+            ]
+        ],
+        "moonset": [
+            2445554.2353009162,
+            [
+                17,
+                38,
+                50
+            ],
+            [
+                1983,
+                8,
+                7,
+                17.647221989929676
+            ]
+        ],
+        "tithi": [
+            28,
+            [
+                8,
+                41,
+                31
+            ],
+            29,
+            [
+                29,
+                3,
+                4
+            ]
+        ],
+        "nakshatra": [
+            "Mrigashira",
+            5,
+            [
+                14,
+                26,
+                36
+            ],
+            "Ardra",
+            [
+                35,
+                32,
+                58
+            ]
+        ],
+        "yoga": [
+            "Vajra",
+            14,
+            "Siddha",
+            [
+                32,
+                51,
+                41
+            ]
+        ],
+        "karana": [
+            55,
+            -4.630826321017139,
+            56,
+            [
+                18,
+                29,
+                22
+            ]
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 334.38350916490583,
+        "masa": [
+            "Shravana",
+            5,
+            true
+        ],
+        "ahargana": 1857088,
+        "ritu": "Shishir Ritu (Winter)",
+        "samvatsara": 57,
+        "day_duration": [
+            12.86130228638649,
+            [
+                12,
+                51,
+                41
+            ]
+        ]
+    }
+}

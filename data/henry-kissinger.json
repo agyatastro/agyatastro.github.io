@@ -1,7 +1,7 @@
 {
     "request": {
         "name": "Henry Kissinger",
-        "title": "Diplomat",
+        "title": "Diplomat, Nobel Laureate",
         "year": 1923,
         "month": 5,
         "day": 27,
@@ -16,6 +16,7 @@
         "dod": "29/11/2013",
         "advanced": "prolonged career",
         "related": [
+            "nobel-laureate",
             "diplomat",
             "adviser"
         ],

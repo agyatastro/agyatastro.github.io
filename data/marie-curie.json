@@ -1,0 +1,245 @@
+{
+    "request": {
+        "name": "Marie Curie",
+        "title": "Scientist, Physics & Chemistry, Nobel Laureate",
+        "year": 1867,
+        "month": 11,
+        "day": 7,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 52.22977,
+        "longitude": 21.01178,
+        "dod": "04/07/1934",
+        "location": "Warsaw",
+        "gender": "female",
+        "agyat_rating": "AA",
+        "related": ["nobel-laureate", "scientist"],
+        "advanced": "death by disease, aplastic anemia",
+        "about": "<p>Maria Salomea Skłodowska Curie (née Skłodowska; 7 November 1867 – 4 July 1934), better known as Marie Curie, was a Polish and naturalised-French physicist and chemist. She was the only person to win a Nobel Prize in two different scientific fields, sharing the 1903 Nobel Prize in Physics with her husband, Pierre Curie, \"for their joint researches on the radioactivity phenomena discovered by Professor Henri Becquerel\" and earning for herself the 1911 Nobel Prize in Chemistry \" the discovery of the elements radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element\".</p><p>Curie was the first woman to win a Nobel Prize, as well as the first person to win a Nobel Prize twice. She and Pierre were the first married couple to win the Nobel Prize. She was, in 1906, the first woman to become a professor at the University of Paris.</p><p>Curie was born in Warsaw, Russian Empire, where she studied at the clandestine Flying University and began her practical scientific training. In 1891, Curie followed her elder sister Bronisława to study in Paris, where she earned her higher degrees and conducted her subsequent scientific work. In 1895, Curie married Pierre, with whom she conducted pioneering research on radioactivity—a term she coined. Pierre died in 1906 in a Paris street accident.</p><p>Under Curie's direction, the world's first studies were conducted into the treatment of neoplasms by the use of radioactive isotopes. She founded the Curie Institute in Paris in 1920, and the Curie Institute in Warsaw in 1932; both remain major medical research centres. During the First World War, she developed mobile radiography units to provide X-ray services to field hospitals.</p><p>While a French citizen, Curie, who used both surnames, never lost her sense of Polish identity. She taught her daughters the Polish language and took them on visits to Poland. She named the first chemical element she and Pierre discovered polonium, after her native country.</p><p>Curie died in 1934, aged 66, at the Sancellemoz sanatorium in Passy, Haute-Savoie, France, of aplastic anaemia likely from exposure to radiation in the course of her scientific research and in the course of her radiological work at field hospitals during the First World War. In addition to her Nobel Prizes, she received numerous other honours and tributes; in 1995, she became the first woman to be entombed on her own merits in the Paris Panthéon, and Poland declared 2011 the Year of Marie Curie during the International Year of Chemistry. Curie is the subject of numerous biographies, including Madame Curie by her daughter Ève. The synthetic element curium is named in her honour.</p>"
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 260.0664706232729,
+            "ascendant": 9
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 305.9953357045411,
+                "cusp_degree": 5.995335704541105,
+                "motion_speed": 0.04750345442007226,
+                "zodiac": 11,
+                "house": 3,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 202.5662415629395,
+                "cusp_degree": 22.566241562939496,
+                "motion_speed": 1.0042611292048278,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 324.4707685258751,
+                "cusp_degree": 24.470768525875087,
+                "motion_speed": 12.665190331144185,
+                "zodiac": 11,
+                "house": 3,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 213.564679419425,
+                "cusp_degree": 3.564679419425005,
+                "motion_speed": 1.2515748844834287,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 217.60691271084454,
+                "cusp_degree": 7.60691271084454,
+                "motion_speed": 0.7194796275040918,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 224.62439097457533,
+                "cusp_degree": 14.624390974575334,
+                "motion_speed": 0.5243466009842029,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 213.26530345149402,
+                "cusp_degree": 3.2653034514940202,
+                "motion_speed": 0.11775323502610954,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 140.35363542095646,
+                "cusp_degree": 20.353635420956465,
+                "motion_speed": -0.007942179267903379,
+                "zodiac": 5,
+                "house": 9,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 138.95902166718022,
+                "cusp_degree": 18.959021667180224,
+                "motion_speed": -0.052992132011289474,
+                "zodiac": 5,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 318.9590216671802,
+                "motion_speed": -0.052992132011289474,
+                "cusp_degree": 18.959021667180195,
+                "zodiac": 11,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 320.3536354209565,
+                "motion_speed": -0.007942179267903379,
+                "cusp_degree": 20.353635420956493,
+                "zodiac": 11,
+                "house": 3,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1867-11-07",
+        "latitude": 52.22977,
+        "longitude": 21.01178,
+        "time_zone": "Europe/Warsaw",
+        "offset": 1,
+        "julday": 2403277.5,
+        "solar_longitude": 202.1227334461194,
+        "lunar_longitude": 318.91217310042754,
+        "lunar_latitude": 0.12864115978902219,
+        "sunrise": [
+            2403277.783051577,
+            [
+                6,
+                47,
+                36
+            ],
+            [
+                1867,
+                11,
+                7,
+                6.793237846344709
+            ]
+        ],
+        "sunset": [
+            2403278.1605776777,
+            [
+                15,
+                51,
+                14
+            ],
+            [
+                1867,
+                11,
+                7,
+                15.853864263743162
+            ]
+        ],
+        "moonrise": [
+            2403278.0910437894,
+            [
+                14,
+                11,
+                6
+            ],
+            [
+                1867,
+                11,
+                7,
+                14.185050945729017
+            ]
+        ],
+        "moonset": [
+            2403277.5297408593,
+            [
+                0,
+                42,
+                50
+            ],
+            [
+                1867,
+                11,
+                7,
+                0.7137806229293346
+            ]
+        ],
+        "tithi": [
+            10,
+            [
+                13,
+                24,
+                50
+            ]
+        ],
+        "nakshatra": [
+            "Dhanishta",
+            23,
+            [
+                19,
+                32,
+                2
+            ],
+            "Shatabhisha",
+            [
+                44,
+                8,
+                56
+            ]
+        ],
+        "yoga": [
+            "Vyaghata",
+            12,
+            "Harshana",
+            [
+                45,
+                22,
+                26
+            ]
+        ],
+        "karana": [
+            19,
+            -5.576389664004807,
+            20,
+            [
+                19,
+                58,
+                54
+            ]
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 116.78943965430813,
+        "masa": [
+            "Ashwin",
+            7,
+            false
+        ],
+        "ahargana": 1814812,
+        "ritu": "Shishir Ritu (Winter)",
+        "samvatsara": 1,
+        "day_duration": [
+            9.060626417398453,
+            [
+                9,
+                3,
+                38
+            ]
+        ]
+    }
+}

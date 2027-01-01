@@ -1,0 +1,238 @@
+{
+    "request": {
+        "name": "Suhana Khan",
+        "title": "Actor, Model",
+        "year": 2000,
+        "month": 5,
+        "day": 23,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "female",
+        "agyat_rating": "AX",
+        "related": ["shahrukh-khan-family", "actor"],
+        "advanced": "criticism, fame, career",
+        "about": "Suhana Khan (born 22 May 2000) is an Indian actress who works in Hindi films. She began her career with the short film The Grey Part of Blue (2019), and made her debut in the Netflix feature film The Archies (2023) as Veronica Lodge. In 2026, she starred along with her father Shah Rukh Khan in the theatrical release King."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 120.15759881716795,
+            "ascendant": 5
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 27.598002005320893,
+                "cusp_degree": 27.598002005320893,
+                "motion_speed": 0.23530651834998664,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 38.57325061790576,
+                "cusp_degree": 8.573250617905757,
+                "motion_speed": 0.9609365637137177,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 272.95177375426755,
+                "cusp_degree": 2.951773754267549,
+                "motion_speed": 11.79659064409434,
+                "zodiac": 10,
+                "house": 6,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 33.390544158485426,
+                "cusp_degree": 3.390544158485426,
+                "motion_speed": 1.2289276499725026,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 49.66786578360552,
+                "cusp_degree": 19.66786578360552,
+                "motion_speed": 0.6875061052180923,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 54.3804413532438,
+                "cusp_degree": 24.380441353243803,
+                "motion_speed": 1.864948314476348,
+                "zodiac": 2,
+                "house": 10,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 28.178977010886896,
+                "cusp_degree": 28.178977010886896,
+                "motion_speed": 0.12740315541120031,
+                "zodiac": 1,
+                "house": 9,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 91.95263643691227,
+                "cusp_degree": 1.9526364369122717,
+                "motion_speed": 0.0019326032297605422,
+                "zodiac": 4,
+                "house": 12,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 93.62167073495566,
+                "cusp_degree": 3.621670734955657,
+                "motion_speed": -0.052992019122399786,
+                "zodiac": 4,
+                "house": 12,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 273.62167073495567,
+                "motion_speed": -0.052992019122399786,
+                "cusp_degree": 3.6216707349556714,
+                "zodiac": 10,
+                "house": 6,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 271.95263643691226,
+                "motion_speed": 0.0019326032297605422,
+                "cusp_degree": 1.9526364369122575,
+                "zodiac": 10,
+                "house": 6,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "2000-05-23",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2451687.5,
+        "solar_longitude": 38.31298616166171,
+        "lunar_longitude": 269.7582082374177,
+        "lunar_latitude": 0.1978702224875951,
+        "sunrise": [
+            2451687.753679711,
+            [
+                6,
+                5,
+                18
+            ],
+            [
+                2000,
+                5,
+                23,
+                6.088313061743975
+            ]
+        ],
+        "sunset": [
+            2451688.295307485,
+            [
+                19,
+                5,
+                15
+            ],
+            [
+                2000,
+                5,
+                23,
+                19.08737963810563
+            ]
+        ],
+        "moonrise": [
+            2451688.4713794594,
+            [
+                23,
+                18,
+                47
+            ],
+            [
+                2000,
+                5,
+                23,
+                23.313107024878263
+            ]
+        ],
+        "moonset": [
+            2451687.912944359,
+            [
+                9,
+                54,
+                38
+            ],
+            [
+                2000,
+                5,
+                23,
+                9.910664610564709
+            ]
+        ],
+        "tithi": [
+            20,
+            [
+                25,
+                1,
+                13
+            ]
+        ],
+        "nakshatra": [
+            "Moola",
+            19,
+            [
+                20,
+                37,
+                40
+            ],
+            "Purva Ashadha",
+            [
+                47,
+                34,
+                42
+            ]
+        ],
+        "yoga": [
+            "Shukla",
+            23
+        ],
+        "karana": [
+            38,
+            -3.7106205243213424,
+            39,
+            [
+                24,
+                26,
+                3
+            ]
+        ],
+        "vaara": "Mangalvara",
+        "lunar_phase": 231.445222075756,
+        "masa": [
+            "Vaisakha",
+            2,
+            false
+        ],
+        "ahargana": 1863222,
+        "ritu": "Shishir Ritu (Winter)",
+        "samvatsara": 14,
+        "day_duration": [
+            12.999066576361656,
+            [
+                12,
+                59,
+                57
+            ]
+        ]
+    }
+}

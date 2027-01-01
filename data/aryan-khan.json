@@ -1,0 +1,242 @@
+{
+    "request": {
+        "name": "Aryan Khan",
+        "title": "Actor, Cinema Director",
+        "year": 1997,
+        "month": 11,
+        "day": 13,
+        "hour": 11,
+        "minute": 20,
+        "second": 0,
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "location": "Mumbai",
+        "gender": "male",
+        "agyat_rating": "AC",
+        "about": "Aryan Khan (born 12 November 1997) is an Indian entrepreneur and filmmaker. He is the son of actor Shah Rukh Khan and producer Gauri Khan. After graduating from the University of Southern California, he co-founded the company Slab Ventures in 2022, under which he launched a luxury lifestyle and beverage brand. Khan ventured into the film business with the satirical series The Ba***ds of Bollywood (2025)."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 269.2988923880111,
+            "ascendant": 9
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 290.3471326112721,
+                "cusp_degree": 20.347132611272116,
+                "motion_speed": 0.111515966015873,
+                "zodiac": 10,
+                "house": 2,
+                "motion": "D"
+            },
+            "Sun": {
+                "degree": 207.06121322647294,
+                "cusp_degree": 27.061213226472944,
+                "motion_speed": 1.0060083800083153,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 8.691203515316207,
+                "cusp_degree": 8.691203515316207,
+                "motion_speed": 14.718692603572329,
+                "zodiac": 1,
+                "house": 5,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 253.90146759020232,
+                "cusp_degree": 13.901467590202316,
+                "motion_speed": 0.9512159092558741,
+                "zodiac": 9,
+                "house": 1,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 249.19779987849702,
+                "cusp_degree": 9.197799878497023,
+                "motion_speed": 0.7554276052177152,
+                "zodiac": 9,
+                "house": 1,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 224.22522837513736,
+                "cusp_degree": 14.225228375137362,
+                "motion_speed": 1.4372865627478462,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 350.669047984547,
+                "cusp_degree": 20.669047984546978,
+                "motion_speed": -0.05503783565123708,
+                "zodiac": 12,
+                "house": 4,
+                "motion": "R"
+            },
+            "Rahu True": {
+                "degree": 143.96896482876969,
+                "cusp_degree": 23.968964828769685,
+                "motion_speed": -0.12114681289809484,
+                "zodiac": 5,
+                "house": 9,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 142.48177899597073,
+                "cusp_degree": 22.48177899597073,
+                "motion_speed": -0.05299202106538411,
+                "zodiac": 5,
+                "house": 9,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 322.4817789959707,
+                "motion_speed": -0.05299202106538411,
+                "cusp_degree": 22.48177899597073,
+                "zodiac": 11,
+                "house": 3,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 323.9689648287697,
+                "motion_speed": -0.12114681289809484,
+                "cusp_degree": 23.968964828769685,
+                "zodiac": 11,
+                "house": 3,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1997-11-13",
+        "latitude": 19.07283,
+        "longitude": 72.88261,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2450765.5,
+        "solar_longitude": 206.81670994745767,
+        "lunar_longitude": 5.112226407569089,
+        "lunar_latitude": -3.34022820545135,
+        "sunrise": [
+            2450765.783607481,
+            [
+                6,
+                48,
+                24
+            ],
+            [
+                1997,
+                11,
+                13,
+                6.806579545140266
+            ]
+        ],
+        "sunset": [
+            2450766.247845995,
+            [
+                17,
+                56,
+                54
+            ],
+            [
+                1997,
+                11,
+                13,
+                17.948303874582052
+            ]
+        ],
+        "moonrise": [
+            2450766.2109136656,
+            [
+                17,
+                3,
+                43
+            ],
+            [
+                1997,
+                11,
+                13,
+                17.06192797422409
+            ]
+        ],
+        "moonset": [
+            2450765.7168345763,
+            [
+                5,
+                12,
+                15
+            ],
+            [
+                1997,
+                11,
+                13,
+                5.204029832035303
+            ]
+        ],
+        "tithi": [
+            14,
+            [
+                23,
+                48,
+                35
+            ]
+        ],
+        "nakshatra": [
+            "Uttara Bhadrapada",
+            26,
+            [
+                14,
+                16,
+                25
+            ],
+            "Revati",
+            [
+                36,
+                6,
+                24
+            ]
+        ],
+        "yoga": [
+            "Siddha",
+            15,
+            "Vyatipata",
+            [
+                28,
+                1,
+                30
+            ]
+        ],
+        "karana": [
+            26,
+            -3.042614476731643,
+            27,
+            [
+                22,
+                29,
+                52
+            ]
+        ],
+        "vaara": "Guruvara",
+        "lunar_phase": 158.29551646011143,
+        "masa": [
+            "Ashwin",
+            7,
+            false
+        ],
+        "ahargana": 1862300,
+        "ritu": "Shishir Ritu (Winter)",
+        "samvatsara": 11,
+        "day_duration": [
+            11.141724329441786,
+            [
+                11,
+                8,
+                30
+            ]
+        ]
+    }
+}

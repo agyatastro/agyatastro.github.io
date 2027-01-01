@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Shiv Kumar Sarin",
+        "title": "Renowned Doctor, Gastroenterologist, Hepatologist",
+        "year": 1951,
+        "month": 8,
+        "day": 20,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 28.65195,
+        "longitude": 77.23149,
+        "location": "Delhi",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["doctor", "padma-bhushan-awardee"],
+        "advanced": "prolonged career, fame",
+        "about": "Shiv Kumar Sarin is an Indian physician; a hepatologist and, gastroenterologist. Under of Delhi Government, he set up the Institute of Liver and Biliary Sciences (ILBS); the largest liver hospital and a deemed Liver University, and a WHO Centre in Vasant Kunj, Delhi. He has received Shanti Swarup Bhatnagar Prize. The World Academy of Science Prize, and Padma Bhushan in 2007. He served as Chairman Board of Governors of Medical Council of India and shaped the New Medical Education Vision, including NEET and NEXT exams. He is a leader in science and served as the President of the Asian Pacific Association for study of Liver and is currently the President of the National Academy of Medical Sciences (NAMS) of India (2021-2024)."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 202.47194159132158,
+            "ascendant": 7
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 350.57667677117377,
+                "cusp_degree": 20.576676771173766,
+                "motion_speed": -0.05204527170940839,
+                "zodiac": 12,
+                "house": 6,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 123.25478916504692,
+                "cusp_degree": 3.2547891650469154,
+                "motion_speed": 0.9622260828991251,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 344.4657212346361,
+                "cusp_degree": 14.465721234636078,
+                "motion_speed": 13.44517505398865,
+                "zodiac": 12,
+                "house": 6,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 144.19745588357938,
+                "cusp_degree": 24.19745588357938,
+                "motion_speed": -0.27470266800369547,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            },
+            "Mars": {
+                "degree": 97.98713020691986,
+                "cusp_degree": 7.987130206919858,
+                "motion_speed": 0.6439174329731299,
+                "zodiac": 4,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 141.6309541498978,
+                "cusp_degree": 21.630954149897804,
+                "motion_speed": -0.25325995136529666,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 157.51899936252835,
+                "cusp_degree": 7.518999362528348,
+                "motion_speed": 0.10921886790395095,
+                "zodiac": 6,
+                "house": 12,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 316.6750967115285,
+                "cusp_degree": 16.67509671152851,
+                "motion_speed": 0.01697760162649721,
+                "zodiac": 11,
+                "house": 5,
+                "motion": "D"
+            },
+            "Rahu Mean": {
+                "degree": 317.35685018249956,
+                "cusp_degree": 17.356850182499556,
+                "motion_speed": -0.05299208437314669,
+                "zodiac": 11,
+                "house": 5,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 137.35685018249956,
+                "motion_speed": -0.05299208437314669,
+                "cusp_degree": 17.356850182499556,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 136.6750967115285,
+                "motion_speed": 0.01697760162649721,
+                "cusp_degree": 16.67509671152851,
+                "zodiac": 5,
+                "house": 11,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1951-08-20",
+        "latitude": 28.65195,
+        "longitude": 77.23149,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2433878.5,
+        "solar_longitude": 122.9942023622263,
+        "lunar_longitude": 340.809251685901,
+        "lunar_latitude": 2.159850805973838,
+        "sunrise": [
+            2433878.747333603,
+            [
+                5,
+                56,
+                10
+            ],
+            [
+                1951,
+                8,
+                20,
+                5.936006471514702
+            ]
+        ],
+        "sunset": [
+            2433879.286549823,
+            [
+                18,
+                52,
+                38
+            ],
+            [
+                1951,
+                8,
+                20,
+                18.87719574943185
+            ]
+        ],
+        "moonrise": [
+            2433879.377872117,
+            [
+                21,
+                4,
+                8
+            ],
+            [
+                1951,
+                8,
+                20,
+                21.06893080472946
+            ]
+        ],
+        "moonset": [
+            2433878.873171198,
+            [
+                8,
+                57,
+                22
+            ],
+            [
+                1951,
+                8,
+                20,
+                8.956108756363392
+            ]
+        ],
+        "tithi": [
+            19,
+            [
+                25,
+                37,
+                9
+            ]
+        ],
+        "nakshatra": [
+            "Shatabhisha",
+            24,
+            [
+                9,
+                42,
+                40
+            ],
+            "Purva Bhadrapada",
+            [
+                33,
+                48,
+                27
+            ]
+        ],
+        "yoga": [
+            "Dhriti",
+            7,
+            "Shula",
+            [
+                32,
+                42,
+                26
+            ]
+        ],
+        "karana": [
+            36,
+            -2.0437838744011856,
+            37,
+            [
+                25,
+                10,
+                17
+            ]
+        ],
+        "vaara": "Somavara",
+        "lunar_phase": 217.8150493236747,
+        "masa": [
+            "Shravana",
+            5,
+            false
+        ],
+        "ahargana": 1845413,
+        "ritu": "Shishir Ritu (Winter)",
+        "samvatsara": 25,
+        "day_duration": [
+            12.941189277917147,
+            [
+                12,
+                56,
+                28
+            ]
+        ]
+    }
+}

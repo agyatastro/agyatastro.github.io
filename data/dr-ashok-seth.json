@@ -1,0 +1,244 @@
+{
+    "request": {
+        "name": "Ashok Seth",
+        "title": "Renowned Doctor (Cardiologist)",
+        "year": 1953,
+        "month": 10,
+        "day": 25,
+        "hour": 12,
+        "minute": 0,
+        "second": 0,
+        "latitude": 27.88145,
+        "longitude": 78.07464,
+        "location": "Aligarh",
+        "gender": "male",
+        "agyat_rating": "AX",
+        "related": ["doctor", "padma-bhushan-awardee"],
+        "advanced": "prolonged career, fame",
+        "about": "Ashok Seth (born 25 October 1954) is an Indian interventional cardiologist, credited with the performance of over 50,000 angiograms and 20,000 angioplasties, which has been included in the Limca Book of Records, a book for achievements and records from an Indian perspective. He is a Fellow of the Royal Colleges of Physicians of London, Edinburgh and Ireland and serves as the chief cardiologist, holding the chairs of the department of cardiovascular sciences and cardiology council at the Fortis Healthcare. Seth, a recipient of the Order of Isabella the Catholic, was honored by the Government of India with the fourth highest Indian civilian award of Padma Shri, in 2003, followed by Padma Bhushan, the third highest Indian civilian award, in 2015."
+    },
+    "response": {
+        "ascendant": {
+            "asc_deg": 261.70711563910277,
+            "ascendant": 9
+        },
+        "planets": {
+            "Jupiter": {
+                "degree": 63.089562494937965,
+                "cusp_degree": 3.089562494937965,
+                "motion_speed": -0.03392431471492974,
+                "zodiac": 3,
+                "house": 7,
+                "motion": "R"
+            },
+            "Sun": {
+                "degree": 188.33696914980806,
+                "cusp_degree": 8.336969149808056,
+                "motion_speed": 0.9966803899616755,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Moon": {
+                "degree": 46.046155967487145,
+                "cusp_degree": 16.046155967487145,
+                "motion_speed": 14.242293405885937,
+                "zodiac": 2,
+                "house": 6,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 164.99231828148572,
+                "cusp_degree": 14.992318281485723,
+                "motion_speed": 1.2408738697533217,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 152.2245967704577,
+                "cusp_degree": 2.2245967704577083,
+                "motion_speed": 0.62318155393425,
+                "zodiac": 6,
+                "house": 10,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 212.40754962782438,
+                "cusp_degree": 2.4075496278243804,
+                "motion_speed": 0.9096071568362717,
+                "zodiac": 8,
+                "house": 12,
+                "motion": "D"
+            },
+            "Saturn": {
+                "degree": 187.10184932233847,
+                "cusp_degree": 7.101849322338467,
+                "motion_speed": 0.12109605059339092,
+                "zodiac": 7,
+                "house": 11,
+                "motion": "D"
+            },
+            "Rahu True": {
+                "degree": 274.9421887685105,
+                "cusp_degree": 4.942188768510505,
+                "motion_speed": -0.12356644707392725,
+                "zodiac": 10,
+                "house": 2,
+                "motion": "R"
+            },
+            "Rahu Mean": {
+                "degree": 275.12217980106095,
+                "cusp_degree": 5.122179801060952,
+                "motion_speed": -0.05299204911686376,
+                "zodiac": 10,
+                "house": 2,
+                "motion": "R"
+            },
+            "Ketu Mean": {
+                "degree": 95.12217980106095,
+                "motion_speed": -0.05299204911686376,
+                "cusp_degree": 5.122179801060952,
+                "zodiac": 4,
+                "house": 8,
+                "motion": "R"
+            },
+            "Ketu True": {
+                "degree": 94.9421887685105,
+                "motion_speed": -0.12356644707392725,
+                "cusp_degree": 4.942188768510505,
+                "zodiac": 4,
+                "house": 8,
+                "motion": "R"
+            }
+        }
+    },
+    "panchang": {
+        "date": "1953-10-25",
+        "latitude": 27.88145,
+        "longitude": 78.07464,
+        "time_zone": "Asia/Kolkata",
+        "offset": 5.5,
+        "julday": 2434675.5,
+        "solar_longitude": 188.0670569073834,
+        "lunar_longitude": 42.171223552192096,
+        "lunar_latitude": 3.996763983926975,
+        "sunrise": [
+            2434675.7691571605,
+            [
+                6,
+                27,
+                35
+            ],
+            [
+                1953,
+                10,
+                25,
+                6.459771852940321
+            ]
+        ],
+        "sunset": [
+            2434676.2331925035,
+            [
+                17,
+                35,
+                48
+            ],
+            [
+                1953,
+                10,
+                25,
+                17.596620082855225
+            ]
+        ],
+        "moonrise": [
+            2434676.335390236,
+            [
+                20,
+                2,
+                58
+            ],
+            [
+                1953,
+                10,
+                25,
+                20.049365669488907
+            ]
+        ],
+        "moonset": [
+            2434675.8864313494,
+            [
+                9,
+                16,
+                28
+            ],
+            [
+                1953,
+                10,
+                25,
+                9.274352386593819
+            ]
+        ],
+        "tithi": [
+            18,
+            [
+                9,
+                52,
+                30
+            ]
+        ],
+        "nakshatra": [
+            "Bharani",
+            2,
+            [
+                18,
+                29,
+                18
+            ],
+            "Krittika",
+            [
+                41,
+                33,
+                49
+            ]
+        ],
+        "yoga": [
+            "Variyan",
+            17,
+            "Parigha",
+            [
+                42,
+                28,
+                37
+            ]
+        ],
+        "karana": [
+            35,
+            -4.638680284192759,
+            36,
+            [
+                19,
+                49,
+                19
+            ]
+        ],
+        "vaara": "Ravivara",
+        "lunar_phase": 214.10416664480869,
+        "masa": [
+            "Ashwin",
+            7,
+            false
+        ],
+        "ahargana": 1846210,
+        "ritu": "Shishir Ritu (Winter)",
+        "samvatsara": 27,
+        "day_duration": [
+            11.136848229914904,
+            [
+                11,
+                8,
+                13
+            ]
+        ]
+    }
+}

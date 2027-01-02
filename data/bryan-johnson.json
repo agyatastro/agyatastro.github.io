@@ -5,14 +5,14 @@
         "year": 1977,
         "month": 8,
         "day": 22,
-        "hour": 12,
-        "minute": 0,
+        "hour": 14,
+        "minute": 10,
         "second": 0,
         "latitude": 40.23384,
         "longitude": -111.65853,
         "location": "Provo",
         "gender": "male",
-        "agyat_rating": "AX",
+        "agyat_rating": "AA",
         "related": ["businessperson"],
         "advanced": "anti-aging champion, auto-immune disease, gastritis",
         "about": "<p>Bryan Johnson (born August 22, 1977) is an American entrepreneur, venture capitalist, writer and author. He is the founder and former CEO of Kernel, a company creating devices that monitor and record brain activity, and OS Fund, a venture capital firm that invests in early-stage science and technology companies.</p><p>Johnson was also the founder, chairman and CEO of Braintree, a company specializing in mobile and web payment systems for e-commerce companies. Braintree acquired Venmo in 2012 for $26.2 million; the combined entity was acquired by PayPal for $800 million in 2013.</p><p>Johnson has received media attention for his anti-aging attempt that he refers to as \"Project Blueprint\". He refers to the philosophy as \"don't die\". In 2026 Johnson announced he was diagnosed with an incurable autoimmune disease</p>",
@@ -65,96 +65,96 @@
     },
     "response": {
         "ascendant": {
-            "asc_deg": 187.61132029875762,
-            "ascendant": 7
+            "asc_deg": 213.23652254076598,
+            "ascendant": 8
         },
         "planets": {
             "Jupiter": {
-                "degree": 66.82730314332483,
-                "cusp_degree": 6.827303143324826,
-                "motion_speed": 0.16630041261152792,
+                "degree": 66.8423091522099,
+                "cusp_degree": 6.842309152209907,
+                "motion_speed": 0.1661403524938436,
                 "zodiac": 3,
-                "house": 9,
+                "house": 8,
                 "motion": "D"
             },
             "Sun": {
-                "degree": 125.9720164539331,
-                "cusp_degree": 5.972016453933094,
-                "motion_speed": 0.9636224185674096,
+                "degree": 126.05901147739394,
+                "cusp_degree": 6.059011477393938,
+                "motion_speed": 0.9636506565877108,
                 "zodiac": 5,
-                "house": 11,
-                "motion": "D"
-            },
-            "Moon": {
-                "degree": 225.3044712610204,
-                "cusp_degree": 15.30447126102041,
-                "motion_speed": 14.229549412508279,
-                "zodiac": 8,
-                "house": 2,
-                "motion": "D"
-            },
-            "Venus": {
-                "degree": 89.52443601786169,
-                "cusp_degree": 29.52443601786169,
-                "motion_speed": 1.173631163421915,
-                "zodiac": 3,
-                "house": 9,
-                "motion": "D"
-            },
-            "Mars": {
-                "degree": 60.63057655972108,
-                "cusp_degree": 0.630576559721078,
-                "motion_speed": 0.6378588050457983,
-                "zodiac": 3,
-                "house": 9,
-                "motion": "D"
-            },
-            "Mercury": {
-                "degree": 147.2297218485071,
-                "cusp_degree": 27.229721848507097,
-                "motion_speed": -0.014554516946289398,
-                "zodiac": 5,
-                "house": 11,
-                "motion": "R"
-            },
-            "Saturn": {
-                "degree": 118.06115735721181,
-                "cusp_degree": 28.061157357211812,
-                "motion_speed": 0.1271866881597153,
-                "zodiac": 4,
                 "house": 10,
                 "motion": "D"
             },
+            "Moon": {
+                "degree": 226.58956059920675,
+                "cusp_degree": 16.58956059920675,
+                "motion_speed": 14.240067205411451,
+                "zodiac": 8,
+                "house": 1,
+                "motion": "D"
+            },
+            "Venus": {
+                "degree": 89.63039510242967,
+                "cusp_degree": 29.630395102429674,
+                "motion_speed": 1.1737715125354213,
+                "zodiac": 3,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mars": {
+                "degree": 60.688152981747244,
+                "cusp_degree": 0.688152981747244,
+                "motion_speed": 0.637680726125377,
+                "zodiac": 3,
+                "house": 8,
+                "motion": "D"
+            },
+            "Mercury": {
+                "degree": 147.228023114112,
+                "cusp_degree": 27.228023114112005,
+                "motion_speed": -0.023083038192776326,
+                "zodiac": 5,
+                "house": 10,
+                "motion": "R"
+            },
+            "Saturn": {
+                "degree": 118.0726387719596,
+                "cusp_degree": 28.072638771959603,
+                "motion_speed": 0.12717067188653244,
+                "zodiac": 4,
+                "house": 9,
+                "motion": "D"
+            },
             "Rahu True": {
-                "degree": 172.7573209079789,
-                "cusp_degree": 22.757320907978908,
-                "motion_speed": -0.01872084361371533,
+                "degree": 172.75550958997408,
+                "cusp_degree": 22.755509589974082,
+                "motion_speed": -0.021416641744303234,
                 "zodiac": 6,
-                "house": 12,
+                "house": 11,
                 "motion": "R"
             },
             "Rahu Mean": {
-                "degree": 173.95999804600365,
-                "cusp_degree": 23.959998046003648,
-                "motion_speed": -0.05299204269210542,
+                "degree": 173.95521404272833,
+                "cusp_degree": 23.95521404272833,
+                "motion_speed": -0.05299204269210545,
                 "zodiac": 6,
-                "house": 12,
+                "house": 11,
                 "motion": "R"
             },
             "Ketu Mean": {
-                "degree": 353.95999804600365,
-                "motion_speed": -0.05299204269210542,
-                "cusp_degree": 23.959998046003648,
+                "degree": 353.95521404272836,
+                "motion_speed": -0.05299204269210545,
+                "cusp_degree": 23.955214042728358,
                 "zodiac": 12,
-                "house": 6,
+                "house": 5,
                 "motion": "R"
             },
             "Ketu True": {
-                "degree": 352.7573209079789,
-                "motion_speed": -0.01872084361371533,
-                "cusp_degree": 22.757320907978908,
+                "degree": 352.75550958997405,
+                "motion_speed": -0.021416641744303234,
+                "cusp_degree": 22.755509589974054,
                 "zodiac": 12,
-                "house": 6,
+                "house": 5,
                 "motion": "R"
             }
         }
@@ -164,15 +164,15 @@
         "latitude": 40.23384,
         "longitude": -111.65853,
         "time_zone": "America/Denver",
-        "offset": -6,
+        "offset": -7,
         "julday": 2443377.5,
         "solar_longitude": 125.2493864110417,
         "lunar_longitude": 214.66765991938698,
         "lunar_latitude": 3.44378775065256,
         "sunrise": [
-            2443377.784085462,
+            2443377.742418796,
             [
-                6,
+                5,
                 49,
                 5
             ],
@@ -180,13 +180,13 @@
                 1977,
                 8,
                 22,
-                6.8180510848760605
+                5.818051099777222
             ]
         ],
         "sunset": [
-            2443378.3396519227,
+            2443378.297985256,
             [
-                20,
+                19,
                 9,
                 6
             ],
@@ -194,13 +194,13 @@
                 1977,
                 8,
                 22,
-                20.15164614468813
+                19.15164614841342
             ]
         ],
         "moonrise": [
-            2443378.1385751665,
+            2443378.09690852,
             [
-                15,
+                14,
                 19,
                 33
             ],
@@ -208,33 +208,33 @@
                 1977,
                 8,
                 22,
-                15.325803995132446
+                14.325804479420185
             ]
         ],
         "moonset": [
-            2443377.506905374,
+            2443378.499461741,
             [
-                0,
-                9,
-                57
+                23,
+                59,
+                13
             ],
             [
                 1977,
                 8,
                 22,
-                0.16572897881269455
+                23.987081788480282
             ]
         ],
         "tithi": [
             8,
             [
-                18,
+                17,
                 43,
                 20
             ],
             9,
             [
-                40,
+                39,
                 18,
                 41
             ]
@@ -243,31 +243,43 @@
             "Swati",
             15,
             [
-                9,
+                8,
                 1,
                 50
+            ],
+            "Vishakha",
+            [
+                30,
+                27,
+                39
             ]
         ],
         "yoga": [
-            "Indra",
-            25
+            "Vaidhṛta",
+            26
         ],
         "karana": [
-            15,
-            -3.1649820875281307
+            16,
+            -0.47094746817097644,
+            17,
+            [
+                26,
+                38,
+                19
+            ]
         ],
         "vaara": "Somavara",
         "lunar_phase": 89.41827350834528,
         "masa": [
-            "Bhadrapada",
-            6,
+            "Shravana",
+            5,
             false
         ],
         "ahargana": 1854912,
-        "ritu": "Varsha Ritu (Monsoon)",
+        "ritu": "Shishir Ritu (Winter)",
         "samvatsara": 51,
         "day_duration": [
-            13.333595059812069,
+            13.333595048636198,
             [
                 13,
                 20,

@@ -13,6 +13,8 @@
         "location": "Mumbai",
         "gender": "male",
         "agyat_rating": "AC",
+        "related": ["cinema-director", "shahrukh-khan-family"],
+        "advanced": "detention, substance-abuse",
         "about": "Aryan Khan (born 12 November 1997) is an Indian entrepreneur and filmmaker. He is the son of actor Shah Rukh Khan and producer Gauri Khan. After graduating from the University of Southern California, he co-founded the company Slab Ventures in 2022, under which he launched a luxury lifestyle and beverage brand. Khan ventured into the film business with the satirical series The Ba***ds of Bollywood (2025)."
     },
     "response": {
